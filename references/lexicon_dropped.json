@@ -1,0 +1,7749 @@
+[
+{
+"word": "key",
+"src": [
+"AD",
+"BL",
+"KH"
+],
+"why": "too common in human English"
+},
+{
+"word": "amid",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "hint",
+"src": [
+"HP",
+"KH"
+],
+"why": "too common in human English"
+},
+{
+"word": "just",
+"src": [
+"HP",
+"KH",
+"PG"
+],
+"why": "too common in human English"
+},
+{
+"word": "rich",
+"src": [
+"AD",
+"BL",
+"HD",
+"KH"
+],
+"why": "too common in human English"
+},
+{
+"word": "rich (figurative)",
+"src": [
+"JP"
+],
+"why": "too common in human English"
+},
+{
+"word": "very",
+"src": [
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "every",
+"src": [
+"HP",
+"KH"
+],
+"why": "too common in human English"
+},
+{
+"word": "marks",
+"src": [
+"HD",
+"JP"
+],
+"why": "too common in human English"
+},
+{
+"word": "never",
+"src": [
+"HP",
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "quite",
+"src": [
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "truly",
+"src": [
+"HP",
+"KH",
+"MS",
+"PG"
+],
+"why": "too common in human English"
+},
+{
+"word": "aligns",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "always",
+"src": [
+"HP",
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "boasts",
+"src": [
+"HD",
+"JP",
+"KJ",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "deeply",
+"src": [
+"HP",
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "evolve",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "fueled",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "hinder",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "indeed",
+"src": [
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "nobody",
+"src": [
+"HP",
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "offers",
+"src": [
+"HD",
+"JP"
+],
+"why": "too common in human English"
+},
+{
+"word": "period",
+"src": [
+"HP",
+"KH"
+],
+"why": "too common in human English"
+},
+{
+"word": "really",
+"src": [
+"HP",
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "rooted",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "simply",
+"src": [
+"HP",
+"KH",
+"MS",
+"PG"
+],
+"why": "too common in human English"
+},
+{
+"word": "subtly",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "broader",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "ensures",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "footgun",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W08"
+},
+{
+"word": "notably",
+"src": [
+"HD",
+"KH",
+"KJ",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "overall",
+"src": [
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "persist",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "quietly",
+"src": [
+"BL",
+"CB",
+"KJ"
+],
+"why": "too common in human English"
+},
+{
+"word": "reliant",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "shaping",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "spoiler",
+"src": [
+"HP",
+"KH"
+],
+"why": "too common in human English"
+},
+{
+"word": "actually",
+"src": [
+"AD",
+"BL",
+"HP",
+"KH",
+"KJ",
+"MS",
+"PG"
+],
+"why": "too common in human English"
+},
+{
+"word": "aligning",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "arguably",
+"src": [
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "blending",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "boasts a",
+"src": [
+"AD",
+"JP"
+],
+"why": "covered by pattern W01"
+},
+{
+"word": "commence",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W02"
+},
+{
+"word": "diminish",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "dynamics",
+"src": [
+"CB",
+"KJ"
+],
+"why": "too common in human English"
+},
+{
+"word": "enhances",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "ensuring",
+"src": [
+"HD",
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "everyone",
+"src": [
+"HP",
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "evolving",
+"src": [
+"JP",
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "explores",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "features",
+"src": [
+"HD",
+"JP"
+],
+"why": "too common in human English"
+},
+{
+"word": "features (verb)",
+"src": [
+"KJ"
+],
+"why": "too common in human English"
+},
+{
+"word": "honestly",
+"src": [
+"HP",
+"KH",
+"MS",
+"PG"
+],
+"why": "too common in human English"
+},
+{
+"word": "inherent",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "insights",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "presents",
+"src": [
+"CB"
+],
+"why": "too common in human English"
+},
+{
+"word": "presents (inflated)",
+"src": [
+"KJ"
+],
+"why": "too common in human English"
+},
+{
+"word": "systemic",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "valuable",
+"src": [
+"AD",
+"BL",
+"HD",
+"JP"
+],
+"why": "too common in human English"
+},
+{
+"word": "amplified",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "ascertain",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W02"
+},
+{
+"word": "basically",
+"src": [
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "buckle up",
+"src": [
+"MS"
+],
+"why": "covered by pattern S26"
+},
+{
+"word": "certainly",
+"src": [
+"JP",
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "crucially",
+"src": [
+"HP",
+"KH",
+"MS",
+"PG",
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "effective",
+"src": [
+"CB",
+"KH",
+"KJ"
+],
+"why": "too common in human English"
+},
+{
+"word": "enhancing",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "everybody",
+"src": [
+"HP",
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "evidenced",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "exceeding",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "genuinely",
+"src": [
+"HP",
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "highlight",
+"src": [
+"AD",
+"BL",
+"KH"
+],
+"why": "too common in human English"
+},
+{
+"word": "literally",
+"src": [
+"HP",
+"KH",
+"MS",
+"PG"
+],
+"why": "too common in human English"
+},
+{
+"word": "marks [a]",
+"src": [
+"AD",
+"BL"
+],
+"why": "template placeholder"
+},
+{
+"word": "practical",
+"src": [
+"CB",
+"KH"
+],
+"why": "too common in human English"
+},
+{
+"word": "refers to",
+"src": [
+"BL",
+"HD"
+],
+"why": "too common in human English"
+},
+{
+"word": "serves as",
+"src": [
+"BL",
+"HD",
+"JP",
+"KH",
+"KJ"
+],
+"why": "too common in human English"
+},
+{
+"word": "stands as",
+"src": [
+"BL",
+"CB",
+"HD",
+"JP"
+],
+"why": "too common in human English"
+},
+{
+"word": "that said",
+"src": [
+"JP",
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "to sum up",
+"src": [
+"JP",
+"KH",
+"MS"
+],
+"why": "covered by pattern S22"
+},
+{
+"word": "absolutely",
+"src": [
+"JP",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "all in all",
+"src": [
+"MS"
+],
+"why": "covered by pattern S22"
+},
+{
+"word": "boasts [a]",
+"src": [
+"AD",
+"BL"
+],
+"why": "template placeholder"
+},
+{
+"word": "complexity",
+"src": [
+"KH"
+],
+"why": "too common in human English"
+},
+{
+"word": "conversely",
+"src": [
+"KH",
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "emphasizes",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "encourages",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "guardrails",
+"src": [
+"KH",
+"KJ"
+],
+"why": "covered by pattern W08"
+},
+{
+"word": "in essence",
+"src": [
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "in reality",
+"src": [
+"AD",
+"BL"
+],
+"why": "too common in human English"
+},
+{
+"word": "in summary",
+"src": [
+"KH",
+"MS"
+],
+"why": "covered by pattern S22"
+},
+{
+"word": "many argue",
+"src": [
+"HD",
+"MS",
+"PG"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "must-visit",
+"src": [
+"AD",
+"BL",
+"JP"
+],
+"why": "covered by pattern I03"
+},
+{
+"word": "offers [a]",
+"src": [
+"AD",
+"BL"
+],
+"why": "template placeholder"
+},
+{
+"word": "prioritize",
+"src": [
+"KH",
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "remarkably",
+"src": [
+"CB",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "represents",
+"src": [
+"CB",
+"HD",
+"JP"
+],
+"why": "too common in human English"
+},
+{
+"word": "simplistic",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "simply put",
+"src": [
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "to be fair",
+"src": [
+"BL",
+"JP"
+],
+"why": "too common in human English"
+},
+{
+"word": "transforms",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "ultimately",
+"src": [
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "unsettling",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "any and all",
+"src": [
+"MS"
+],
+"why": "covered by pattern W06"
+},
+{
+"word": "cultivating",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "do the work",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "effectively",
+"src": [
+"CB",
+"KJ",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "emphasizing",
+"src": [
+"AD",
+"HD",
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "encompasses",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "essentially",
+"src": [
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "experts say",
+"src": [
+"HD",
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "importantly",
+"src": [
+"HD",
+"HP",
+"KH",
+"KJ",
+"MS",
+"PG"
+],
+"why": "too common in human English"
+},
+{
+"word": "in order to",
+"src": [
+"AD",
+"JP",
+"KJ",
+"MS",
+"PG"
+],
+"why": "covered by pattern W02"
+},
+{
+"word": "in terms of",
+"src": [
+"PG"
+],
+"why": "covered by pattern X02"
+},
+{
+"word": "integrating",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "most people",
+"src": [
+"MS"
+],
+"why": "covered by pattern A02"
+},
+{
+"word": "nonetheless",
+"src": [
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "recognizing",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "reinforcing",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "significant",
+"src": [
+"CB",
+"KH",
+"KJ"
+],
+"why": "too common in human English"
+},
+{
+"word": "substantial",
+"src": [
+"KH"
+],
+"why": "too common in human English"
+},
+{
+"word": "the pull of",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "undoubtedly",
+"src": [
+"KH",
+"KJ",
+"MS"
+],
+"why": "covered by pattern W05"
+},
+{
+"word": "we all know",
+"src": [
+"MS"
+],
+"why": "covered by pattern A02"
+},
+{
+"word": "world-class",
+"src": [
+"CB",
+"HD",
+"KH",
+"KJ",
+"MS"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "as we'll see",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S27"
+},
+{
+"word": "breathtaking",
+"src": [
+"AD",
+"BL",
+"JP"
+],
+"why": "covered by pattern I03"
+},
+{
+"word": "consequently",
+"src": [
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "cutting-edge",
+"src": [
+"CB",
+"HD",
+"JP",
+"KH",
+"KJ",
+"MS",
+"PG"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "encompassing",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "every single",
+"src": [
+"MS"
+],
+"why": "covered by pattern W06"
+},
+{
+"word": "facilitating",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "failure mode",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W08"
+},
+{
+"word": "features [a]",
+"src": [
+"AD",
+"BL"
+],
+"why": "template placeholder"
+},
+{
+"word": "functions as",
+"src": [
+"BL",
+"HD",
+"JP"
+],
+"why": "too common in human English"
+},
+{
+"word": "future-proof",
+"src": [
+"KH"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "ground truth",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W08"
+},
+{
+"word": "highlighting",
+"src": [
+"HD",
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "implications",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "in an era of",
+"src": [
+"JP",
+"MS"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "let's unpack",
+"src": [
+"KH"
+],
+"why": "covered by pattern S26"
+},
+{
+"word": "load-bearing",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W08"
+},
+{
+"word": "many believe",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "matters most",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "nevertheless",
+"src": [
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "prioritizing",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "real-time ai",
+"src": [
+"KH"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "rich history",
+"src": [
+"HD"
+],
+"why": "covered by pattern I03"
+},
+{
+"word": "studies show",
+"src": [
+"HD",
+"MS",
+"PG"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "surface area",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W08"
+},
+{
+"word": "surprisingly",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W05"
+},
+{
+"word": "surveys show",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "the truth is",
+"src": [
+"CB",
+"HP",
+"KH",
+"MS",
+"PG"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "this matters",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "to summarize",
+"src": [
+"KH",
+"MS"
+],
+"why": "covered by pattern S22"
+},
+{
+"word": "worth a look",
+"src": [
+"CB"
+],
+"why": "covered by pattern X04"
+},
+{
+"word": "best-in-class",
+"src": [
+"CB",
+"HD",
+"KH",
+"KJ",
+"MS"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "characterized",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "copilot for x",
+"src": [
+"KJ"
+],
+"why": "template placeholder"
+},
+{
+"word": "data suggests",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "deeply rooted",
+"src": [
+"AD",
+"HD",
+"JP"
+],
+"why": "covered by pattern W07"
+},
+{
+"word": "dressed up as",
+"src": [
+"HP",
+"KH"
+],
+"why": "too common in human English"
+},
+{
+"word": "ever-evolving",
+"src": [
+"CB",
+"KJ",
+"MS",
+"PG"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "experts agree",
+"src": [
+"MS",
+"PG"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "game-changing",
+"src": [
+"CB",
+"KH",
+"KJ"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "going forward",
+"src": [
+"MS",
+"PG"
+],
+"why": "too common in human English"
+},
+{
+"word": "in conclusion",
+"src": [
+"JP",
+"KH",
+"MS"
+],
+"why": "covered by pattern S22"
+},
+{
+"word": "in the age of",
+"src": [
+"MS",
+"PG"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "in this guide",
+"src": [
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "interestingly",
+"src": [
+"HP",
+"KH",
+"KJ",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "let's dive in",
+"src": [
+"KH",
+"MS",
+"PG"
+],
+"why": "covered by pattern S26,C01"
+},
+{
+"word": "let's explore",
+"src": [
+"KH"
+],
+"why": "covered by pattern S26"
+},
+{
+"word": "maintains [a]",
+"src": [
+"BL"
+],
+"why": "template placeholder"
+},
+{
+"word": "rich tapestry",
+"src": [
+"JP",
+"KH"
+],
+"why": "covered by pattern I03"
+},
+{
+"word": "serves as [a]",
+"src": [
+"AD"
+],
+"why": "template placeholder"
+},
+{
+"word": "significantly",
+"src": [
+"CB",
+"KH",
+"KJ",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "stands as [a]",
+"src": [
+"AD"
+],
+"why": "template placeholder"
+},
+{
+"word": "strategically",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "user-friendly",
+"src": [
+"KH"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "why x matters",
+"src": [
+"KJ"
+],
+"why": "template placeholder"
+},
+{
+"word": "worth reading",
+"src": [
+"CB"
+],
+"why": "covered by pattern X04"
+},
+{
+"word": "as we all know",
+"src": [
+"MS"
+],
+"why": "covered by pattern A02"
+},
+{
+"word": "as you can see",
+"src": [
+"PG"
+],
+"why": "covered by pattern S27"
+},
+{
+"word": "context window",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W08"
+},
+{
+"word": "everyone knows",
+"src": [
+"MS"
+],
+"why": "covered by pattern W06,A02"
+},
+{
+"word": "future outlook",
+"src": [
+"BL"
+],
+"why": "covered by pattern S21"
+},
+{
+"word": "here's why [x]",
+"src": [
+"HP",
+"KH"
+],
+"why": "template placeholder"
+},
+{
+"word": "hits different",
+"src": [
+"KJ"
+],
+"why": "covered by pattern V06"
+},
+{
+"word": "i'll be honest",
+"src": [
+"PG"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "in other words",
+"src": [
+"PG"
+],
+"why": "covered by pattern S27"
+},
+{
+"word": "in today's [x]",
+"src": [
+"HP",
+"KH"
+],
+"why": "template placeholder"
+},
+{
+"word": "might arguably",
+"src": [
+"BL"
+],
+"why": "covered by pattern H01"
+},
+{
+"word": "most companies",
+"src": [
+"MS"
+],
+"why": "covered by pattern A02"
+},
+{
+"word": "moving forward",
+"src": [
+"HP",
+"JP",
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "one must first",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "represents [a]",
+"src": [
+"AD",
+"BL"
+],
+"why": "template placeholder"
+},
+{
+"word": "research shows",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "the happy path",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W08"
+},
+{
+"word": "why it matters",
+"src": [
+"KH"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "with regard to",
+"src": [
+"PG"
+],
+"why": "covered by pattern W02"
+},
+{
+"word": "with that said",
+"src": [
+"KH",
+"MS"
+],
+"why": "too common in human English"
+},
+{
+"word": "a wide range of",
+"src": [
+"MS"
+],
+"why": "covered by pattern W02"
+},
+{
+"word": "built different",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "here's that [x]",
+"src": [
+"HP",
+"KH"
+],
+"why": "template placeholder"
+},
+{
+"word": "here's this [x]",
+"src": [
+"HP",
+"KH"
+],
+"why": "template placeholder"
+},
+{
+"word": "here's what [x]",
+"src": [
+"HP",
+"KH"
+],
+"why": "template placeholder"
+},
+{
+"word": "hit differently",
+"src": [
+"KJ"
+],
+"why": "covered by pattern V06"
+},
+{
+"word": "in the heart of",
+"src": [
+"AD",
+"BL",
+"HD",
+"JP"
+],
+"why": "covered by pattern I03"
+},
+{
+"word": "in the world of",
+"src": [
+"MS",
+"PG"
+],
+"why": "too common in human English"
+},
+{
+"word": "it's like a [x]",
+"src": [
+"KH"
+],
+"why": "template placeholder"
+},
+{
+"word": "let me be clear",
+"src": [
+"HP",
+"KH",
+"PG"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "let's dive into",
+"src": [
+"MS"
+],
+"why": "covered by pattern S26"
+},
+{
+"word": "needless to say",
+"src": [
+"HD",
+"KH",
+"MS"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "next-generation",
+"src": [
+"KH",
+"MS"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "send the signal",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "the real [x] is",
+"src": [
+"HP",
+"KH"
+],
+"why": "template placeholder"
+},
+{
+"word": "think of [x] as",
+"src": [
+"KH"
+],
+"why": "template placeholder"
+},
+{
+"word": "worth exploring",
+"src": [
+"CB"
+],
+"why": "covered by pattern X04"
+},
+{
+"word": "x is the y of z",
+"src": [
+"BL"
+],
+"why": "template placeholder"
+},
+{
+"word": "x rather than y",
+"src": [
+"HD"
+],
+"why": "template placeholder"
+},
+{
+"word": "actually matters",
+"src": [
+"HP",
+"KH"
+],
+"why": "too common in human English"
+},
+{
+"word": "community-driven",
+"src": [
+"KH"
+],
+"why": "covered by pattern X05"
+},
+{
+"word": "here's the thing",
+"src": [
+"HP",
+"KH",
+"PG"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "in a world where",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "in the age of ai",
+"src": [
+"KH"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "let that sink in",
+"src": [
+"HP",
+"KH",
+"MS"
+],
+"why": "covered by pattern I06"
+},
+{
+"word": "let's delve into",
+"src": [
+"KH"
+],
+"why": "covered by pattern S26"
+},
+{
+"word": "mission-critical",
+"src": [
+"KH"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "not surprisingly",
+"src": [
+"KH"
+],
+"why": "covered by pattern W05"
+},
+{
+"word": "plays a key role",
+"src": [
+"BL",
+"KH",
+"MS"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "quietly becoming",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W09"
+},
+{
+"word": "quietly powering",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W09"
+},
+{
+"word": "reflects broader",
+"src": [
+"AD",
+"JP"
+],
+"why": "too common in human English"
+},
+{
+"word": "reports indicate",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "some would argue",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "stands/serves as",
+"src": [
+"AD",
+"JP"
+],
+"why": "template placeholder"
+},
+{
+"word": "state-of-the-art",
+"src": [
+"CB",
+"HD",
+"KH",
+"KJ",
+"MS"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "the deeper issue",
+"src": [
+"AD",
+"BL"
+],
+"why": "too common in human English"
+},
+{
+"word": "the key point is",
+"src": [
+"PG"
+],
+"why": "covered by pattern S27"
+},
+{
+"word": "watershed moment",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "when it comes to",
+"src": [
+"HD",
+"HP",
+"JP",
+"KH",
+"MS",
+"PG"
+],
+"why": "covered by pattern X02"
+},
+{
+"word": "x becomes a trap",
+"src": [
+"BL"
+],
+"why": "template placeholder"
+},
+{
+"word": "can we talk about",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "confidently wrong",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W08"
+},
+{
+"word": "could potentially",
+"src": [
+"BL"
+],
+"why": "covered by pattern H01"
+},
+{
+"word": "evidence suggests",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "i want to explore",
+"src": [
+"HP",
+"KH"
+],
+"why": "too common in human English"
+},
+{
+"word": "in the event that",
+"src": [
+"AD",
+"JP"
+],
+"why": "covered by pattern W02"
+},
+{
+"word": "it's worth noting",
+"src": [
+"HD",
+"HP",
+"KH",
+"MS",
+"PG"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "just as important",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "play a vital role",
+"src": [
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "research suggests",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "what sets x apart",
+"src": [
+"KH"
+],
+"why": "template placeholder"
+},
+{
+"word": "decisions compound",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "has the ability to",
+"src": [
+"AD",
+"JP"
+],
+"why": "covered by pattern W02"
+},
+{
+"word": "in today's digital",
+"src": [
+"MS"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "it is worth noting",
+"src": [
+"KH",
+"MS"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "it should be noted",
+"src": [
+"KH"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "nobody talks about",
+"src": [
+"MS"
+],
+"why": "covered by pattern W06,A02"
+},
+{
+"word": "plays a vital role",
+"src": [
+"MS",
+"PG",
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "research indicates",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "some critics argue",
+"src": [
+"AD",
+"HD"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "studies have shown",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "what if i told you",
+"src": [
+"MS"
+],
+"why": "covered by pattern S16"
+},
+{
+"word": "widely regarded as",
+"src": [
+"MS",
+"PG"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "worth checking out",
+"src": [
+"CB"
+],
+"why": "covered by pattern X04"
+},
+{
+"word": "it is believed that",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "marking/shaping the",
+"src": [
+"AD",
+"JP"
+],
+"why": "template placeholder"
+},
+{
+"word": "only time will tell",
+"src": [
+"KJ",
+"MS"
+],
+"why": "covered by pattern S23"
+},
+{
+"word": "play a crucial role",
+"src": [
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "play a pivotal role",
+"src": [
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "what really matters",
+"src": [
+"AD",
+"BL"
+],
+"why": "too common in human English"
+},
+{
+"word": "according to experts",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "but here's the catch",
+"src": [
+"KH"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "cannot be overstated",
+"src": [
+"KH"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "due to the fact that",
+"src": [
+"AD",
+"JP",
+"KJ"
+],
+"why": "covered by pattern W02"
+},
+{
+"word": "exciting times ahead",
+"src": [
+"BL"
+],
+"why": "covered by pattern S23"
+},
+{
+"word": "in the ever-evolving",
+"src": [
+"MS"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "independent coverage",
+"src": [
+"AD",
+"BL"
+],
+"why": "covered by pattern A03"
+},
+{
+"word": "observers have cited",
+"src": [
+"AD",
+"BL",
+"HD",
+"JP"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "observers have noted",
+"src": [
+"HD"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "plays a central role",
+"src": [
+"KH"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "plays a crucial role",
+"src": [
+"MS",
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "plays a pivotal role",
+"src": [
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "this matters because",
+"src": [
+"HP",
+"KH",
+"KJ"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "you've probably seen",
+"src": [
+"MS"
+],
+"why": "covered by pattern A02"
+},
+{
+"word": "all things considered",
+"src": [
+"KH"
+],
+"why": "covered by pattern X02"
+},
+{
+"word": "at the end of the day",
+"src": [
+"HP",
+"JP",
+"KH",
+"MS",
+"PG"
+],
+"why": "covered by pattern X02"
+},
+{
+"word": "at this point in time",
+"src": [
+"AD",
+"JP"
+],
+"why": "covered by pattern W02"
+},
+{
+"word": "challenges and legacy",
+"src": [
+"BL"
+],
+"why": "covered by pattern S21"
+},
+{
+"word": "data-driven decisions",
+"src": [
+"KH"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "here's what stood out",
+"src": [
+"CB"
+],
+"why": "covered by pattern X03"
+},
+{
+"word": "imagine a world where",
+"src": [
+"KH"
+],
+"why": "covered by pattern S19"
+},
+{
+"word": "in today's fast-paced",
+"src": [
+"MS"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "it is widely believed",
+"src": [
+"HD",
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "played a pivotal role",
+"src": [
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "plays a critical role",
+"src": [
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "serves as a testament",
+"src": [
+"HD"
+],
+"why": "covered by pattern W01,I01"
+},
+{
+"word": "stands as a testament",
+"src": [
+"BL",
+"MS",
+"PG"
+],
+"why": "covered by pattern W01,I01"
+},
+{
+"word": "i'm going to be honest",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S13,W04"
+},
+{
+"word": "in this section, we'll",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S27"
+},
+{
+"word": "in today's competitive",
+"src": [
+"MS"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "in today's digital age",
+"src": [
+"KH"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "it goes without saying",
+"src": [
+"MS"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "it's important to note",
+"src": [
+"HD",
+"JP",
+"MS",
+"PG"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "it's worth noting that",
+"src": [
+"JP"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "marks a pivotal moment",
+"src": [
+"HD",
+"MS",
+"PG"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "operating system for x",
+"src": [
+"KJ"
+],
+"why": "template placeholder"
+},
+{
+"word": "researchers treat x as",
+"src": [
+"HD"
+],
+"why": "template placeholder"
+},
+{
+"word": "rich cultural heritage",
+"src": [
+"HD"
+],
+"why": "covered by pattern I03"
+},
+{
+"word": "this is genuinely hard",
+"src": [
+"HP",
+"KH"
+],
+"why": "too common in human English"
+},
+{
+"word": "you have probably seen",
+"src": [
+"MS"
+],
+"why": "covered by pattern A02"
+},
+{
+"word": "address the root causes",
+"src": [
+"SP"
+],
+"why": "too common in human English"
+},
+{
+"word": "but that's another post",
+"src": [
+"HP",
+"KH"
+],
+"why": "too common in human English"
+},
+{
+"word": "cutting-edge technology",
+"src": [
+"KH"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "here's why that matters",
+"src": [
+"HP",
+"KH"
+],
+"why": "too common in human English"
+},
+{
+"word": "is a testament/reminder",
+"src": [
+"AD",
+"JP"
+],
+"why": "template placeholder"
+},
+{
+"word": "it is important to note",
+"src": [
+"KH",
+"MS"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "let me walk you through",
+"src": [
+"HP",
+"KH"
+],
+"why": "too common in human English"
+},
+{
+"word": "solidifies its position",
+"src": [
+"MS",
+"PG"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "the future looks bright",
+"src": [
+"AD",
+"BL",
+"KJ"
+],
+"why": "covered by pattern S23"
+},
+{
+"word": "exciting times lie ahead",
+"src": [
+"AD"
+],
+"why": "covered by pattern S23"
+},
+{
+"word": "industry reports suggest",
+"src": [
+"MS",
+"PG"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "leaves an indelible mark",
+"src": [
+"HD"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "marking a pivotal moment",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "more important than ever",
+"src": [
+"KH"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "plays a significant role",
+"src": [
+"MS",
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "represents/marks a shift",
+"src": [
+"AD",
+"JP"
+],
+"why": "template placeholder"
+},
+{
+"word": "here's the problem though",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "here's what caught my eye",
+"src": [
+"CB"
+],
+"why": "covered by pattern X03"
+},
+{
+"word": "here's what's interesting",
+"src": [
+"CB"
+],
+"why": "covered by pattern X03"
+},
+{
+"word": "in an ever-evolving world",
+"src": [
+"KH"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "studies consistently find",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "the fact of the matter is",
+"src": [
+"MS"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "x is a feature, not a bug",
+"src": [
+"HP",
+"KH"
+],
+"why": "template placeholder"
+},
+{
+"word": "future-proof your business",
+"src": [
+"KH"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "plays a vital/crucial role",
+"src": [
+"HD"
+],
+"why": "template placeholder"
+},
+{
+"word": "the uncomfortable truth is",
+"src": [
+"HP",
+"KH",
+"PG"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "underscores its importance",
+"src": [
+"BL"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "you already know this, but",
+"src": [
+"HP",
+"KH"
+],
+"why": "too common in human English"
+},
+{
+"word": "here's the interesting part",
+"src": [
+"CB"
+],
+"why": "covered by pattern X03"
+},
+{
+"word": "in today's fast-paced world",
+"src": [
+"JP",
+"KH"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "it's important to note that",
+"src": [
+"JP"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "written by a leading expert",
+"src": [
+"AD"
+],
+"why": "covered by pattern A03"
+},
+{
+"word": "active social media presence",
+"src": [
+"AD",
+"BL"
+],
+"why": "covered by pattern A03"
+},
+{
+"word": "cited in [a list of outlets]",
+"src": [
+"BL"
+],
+"why": "template placeholder"
+},
+{
+"word": "in today's digital landscape",
+"src": [
+"JP"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "it is important to note that",
+"src": [
+"AD",
+"JP"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "underscores its significance",
+"src": [
+"MS",
+"PG"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "x is not a tool but a mirror",
+"src": [
+"BL"
+],
+"why": "template placeholder"
+},
+{
+"word": "a step in the right direction",
+"src": [
+"BL"
+],
+"why": "covered by pattern S23"
+},
+{
+"word": "in today's competitive market",
+"src": [
+"JP"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "industry observers have noted",
+"src": [
+"AD"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "the possibilities are endless",
+"src": [
+"MS"
+],
+"why": "covered by pattern S23"
+},
+{
+"word": "that's the number i care about",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "featured in [a list of outlets]",
+"src": [
+"BL"
+],
+"why": "template placeholder"
+},
+{
+"word": "profiled in [a list of outlets]",
+"src": [
+"BL"
+],
+"why": "template placeholder"
+},
+{
+"word": "stands/serves as a testament to",
+"src": [
+"JP"
+],
+"why": "template placeholder"
+},
+{
+"word": "the rest of this essay explains",
+"src": [
+"HP",
+"KH"
+],
+"why": "too common in human English"
+},
+{
+"word": "here's where it gets interesting",
+"src": [
+"KH"
+],
+"why": "covered by pattern X03"
+},
+{
+"word": "the glue that holds [x] together",
+"src": [
+"KH"
+],
+"why": "template placeholder"
+},
+{
+"word": "this is what x actually looks like",
+"src": [
+"HP",
+"KH"
+],
+"why": "template placeholder"
+},
+{
+"word": "while there are certainly challenges",
+"src": [
+"JP"
+],
+"why": "covered by pattern W05"
+},
+{
+"word": "local/regional/national media outlets",
+"src": [
+"AD"
+],
+"why": "template placeholder"
+},
+{
+"word": "underscores/highlights its importance",
+"src": [
+"JP"
+],
+"why": "template placeholder"
+},
+{
+"word": "symbolizing its ongoing/enduring/lasting",
+"src": [
+"AD",
+"JP"
+],
+"why": "template placeholder"
+},
+{
+"word": "map",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "use",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "dive",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "earn",
+"src": [
+"KJ"
+],
+"why": "single source"
+},
+{
+"word": "full",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "gate",
+"src": [
+"BL"
+],
+"why": "single source"
+},
+{
+"word": "hold",
+"src": [
+"KJ"
+],
+"why": "single source"
+},
+{
+"word": "huge",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "land",
+"src": [
+"KJ"
+],
+"why": "single source"
+},
+{
+"word": "pull",
+"src": [
+"KJ"
+],
+"why": "single source"
+},
+{
+"word": "real",
+"src": [
+"KJ"
+],
+"why": "single source"
+},
+{
+"word": "thus",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "vast",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "adopt",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "agile",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "apply",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "arena",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "boast",
+"src": [
+"HD"
+],
+"why": "single source"
+},
+{
+"word": "build",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "chart",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "drive",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "frame",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "hence",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "layer",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "model",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "nexus",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "offer",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "often",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "safer",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "shape",
+"src": [
+"KJ"
+],
+"why": "single source"
+},
+{
+"word": "shift",
+"src": [
+"KJ"
+],
+"why": "single source"
+},
+{
+"word": "solve",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "stack",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "stark",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "trace",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "trust",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "value",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "anchor",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "better",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "bridge",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "canvas",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "causal",
+"src": [
+"HD"
+],
+"why": "single source"
+},
+{
+"word": "center",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "create",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "curate",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "decode",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "deploy",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "design",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "dna of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "easier",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "enable",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "enrich",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "ensure",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "fabric",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "fairly",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "faster",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "ground",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "handle",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "highly",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "impact",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "likely",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "manage",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "mosaic",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "reduce",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "reveal",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "signal",
+"src": [
+"KJ"
+],
+"why": "single source"
+},
+{
+"word": "sphere",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "steady",
+"src": [
+"CB"
+],
+"why": "single source"
+},
+{
+"word": "tackle",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "unique",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "vision",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "address",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "agility",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "amplify",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "analyze",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "arsenal",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "balance",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "bespoke",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "broadly",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "clarity",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "cleaner",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "clearer",
+"src": [
+"CB"
+],
+"why": "single source"
+},
+{
+"word": "clearly",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "complex",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "deliver",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "develop",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "distill",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "diverse",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "elegant",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "examine",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "execute",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "explore",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "horizon",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "however",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "improve",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "lens of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "massive",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "matters",
+"src": [
+"KJ"
+],
+"why": "single source"
+},
+{
+"word": "mission",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "no-code",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "notable",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "nurture",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "perhaps",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "precise",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "premier",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "process",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "produce",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "provide",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "reshape",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "results",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "simpler",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "smarter",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "support",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "surface",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "toolkit",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "uncover",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "usually",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "venture",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "adaptive",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "advanced",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "backdrop",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "can help",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "complete",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "compound",
+"src": [
+"KJ"
+],
+"why": "single source"
+},
+{
+"word": "consider",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "critical",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "crucible",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "dance of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "decrease",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "discover",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "endeavor",
+"src": [
+"KJ"
+],
+"why": "single source"
+},
+{
+"word": "engaging",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "exciting",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "flexible",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "flywheel",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "frontier",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "increase",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "keystone",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "level up",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "likewise",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "linchpin",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "low-code",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "maximize",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "minimize",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "outcomes",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "pipeline",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "playbook",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "polished",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "position",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "powerful",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "prism of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "pulse of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "redefine",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "remember",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "simplify",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "smoother",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "somewhat",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "stand as",
+"src": [
+"CB"
+],
+"why": "single source"
+},
+{
+"word": "strategy",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "stronger",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "tactical",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the work",
+"src": [
+"KJ"
+],
+"why": "single source"
+},
+{
+"word": "think of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "traverse",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "ultimate",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "unlocker",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "verbatim",
+"src": [
+"CB"
+],
+"why": "single source"
+},
+{
+"word": "workflow",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "ai-driven",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "ai-native",
+"src": [
+"KJ"
+],
+"why": "single source"
+},
+{
+"word": "alignment",
+"src": [
+"KJ"
+],
+"why": "single source"
+},
+{
+"word": "api-first",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "architect",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "beacon of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "captivate",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "correlate",
+"src": [
+"HD"
+],
+"why": "single source"
+},
+{
+"word": "demystify",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "dive into",
+"src": [
+"KJ"
+],
+"why": "single source"
+},
+{
+"word": "efficient",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "empirical",
+"src": [
+"HD"
+],
+"why": "single source"
+},
+{
+"word": "essential",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "evolution",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "extremely",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "fabric of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "featuring",
+"src": [
+"BL"
+],
+"why": "single source"
+},
+{
+"word": "forefront",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "generally",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "harnesses",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "helps you",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "immersive",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "implement",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "important",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "indelible",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "integrate",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "intuitive",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "labyrinth",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "launchpad",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "maintains",
+"src": [
+"HD"
+],
+"why": "single source"
+},
+{
+"word": "make sure",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "meanwhile",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "mosaic of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "note that",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "of course",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "potential",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "secure ai",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "similarly",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "spotlight",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "strategic",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "therefore",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "transform",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "typically",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "unmatched",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "unrivaled",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "veritable",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "with ease",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "accelerate",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "ai-enabled",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "ai-powered",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "automation",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "bedrock of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "can enable",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "crossroads",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "customized",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "definitely",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "definitive",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "dependable",
+"src": [
+"CB"
+],
+"why": "single source"
+},
+{
+"word": "disruption",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "disruptive",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "efficiency",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "effortless",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "embodiment",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "enablement",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "epitome of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "especially",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "essence of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "ethical ai",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "excellence",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "exhaustive",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "fast-paced",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "foreground",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "gateway to",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "here's how",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "here's why",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "imperative",
+"src": [
+"JP"
+],
+"why": "single source"
+},
+{
+"word": "impressive",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "incredibly",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "initiative",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "meaningful",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more agile",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "north star",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "pillars of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "put simply",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "relatively",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "revolution",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "simplicity",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "synthesize",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the art of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the key is",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the key to",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "thoughtful",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "threads of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "to be sure",
+"src": [
+"JP"
+],
+"why": "single source"
+},
+{
+"word": "touch base",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "ubiquitous",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "unwavering",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "welcome to",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "woven into",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "zero-touch",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "accordingly",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "backdrop of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "demonstrate",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "empowerment",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "fascinating",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "hallmark of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "intentional",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "interactive",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "investigate",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "lower costs",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "marking the",
+"src": [
+"BL"
+],
+"why": "single source"
+},
+{
+"word": "melting pot",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more robust",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more secure",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "next-gen ai",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "operates as",
+"src": [
+"BL"
+],
+"why": "single source"
+},
+{
+"word": "opportunity",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "orchestrate",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "possibility",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "represent a",
+"src": [
+"CB"
+],
+"why": "single source"
+},
+{
+"word": "scalable ai",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "shaping the",
+"src": [
+"BL"
+],
+"why": "single source"
+},
+{
+"word": "springboard",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "symphony of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "synergistic",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "tapestry of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the goal is",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the rise of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the role of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "to be clear",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "turbocharge",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "window into",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "a new era of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "acceleration",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "bear in mind",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "breakthrough",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "catalyst for",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "cloud-native",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "considerable",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "create value",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "data-centric",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "drive growth",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "drive impact",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "foundational",
+"src": [
+"SP"
+],
+"why": "slop-forensics single word, common in human essays"
+},
+{
+"word": "frictionless",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "glimpse into",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "heartbeat of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "in this post",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "keep in mind",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "lifeblood of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "magic bullet",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "maximize roi",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "mobile-first",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "on a journey",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "optimization",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "particularly",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "pave the way",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "people-first",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "personalized",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "plays a role",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "productivity",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "real results",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "reduced risk",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "rest assured",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "secret sauce",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "some critics",
+"src": [
+"BL"
+],
+"why": "single source"
+},
+{
+"word": "subsequently",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "successfully",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "table stakes",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the magic of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the power of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the value of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "this is huge",
+"src": [
+"PG"
+],
+"why": "single source"
+},
+{
+"word": "trailblazing",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "transparency",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "unlock value",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "user journey",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "value-driven",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "a common goal",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "a new wave of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "a symphony of",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "allows you to",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "alternatively",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "collaboration",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "consider this",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "context-aware",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "contextualize",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "create impact",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "customization",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "dedication to",
+"src": [
+"HD"
+],
+"why": "single source"
+},
+{
+"word": "deliver value",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "embodiment of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "empower teams",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "empower users",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "ever-changing",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "extraordinary",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "feedback loop",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "game changing",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "generative ai",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "golden thread",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "less friction",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "modernization",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more engaging",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more flexible",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more powerful",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more reliable",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more scalable",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more seamless",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "open the door",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "privacy-first",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "purpose-built",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "sets it apart",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "silver bullet",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "sounds simple",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "substantially",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "the beauty of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the future of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the impact of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "this is where",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "a game changer",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "a new frontier",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "a new paradigm",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "a shift toward",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "bridge between",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "bridge the gap",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "built to scale",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "cornerstone of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "deep dive into",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "deliver impact",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "dive deep into",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "enables you to",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "ensure success",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "explainable ai",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "future of work",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "higher quality",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "insight-driven",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "lasting legacy",
+"src": [
+"BL"
+],
+"why": "single source"
+},
+{
+"word": "more effective",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more efficient",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more impactful",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more inclusive",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more intuitive",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more resilient",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more strategic",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "operationalize",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "outcome-driven",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "pivotal moment",
+"src": [
+"AD"
+],
+"why": "single source"
+},
+{
+"word": "proven results",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "resonates with",
+"src": [
+"KJ"
+],
+"why": "single source"
+},
+{
+"word": "responsible ai",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "security-first",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "sheds light on",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "speaks volumes",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "stepping stone",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the modern era",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "the problem is",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the promise of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the science of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "thought leader",
+"src": [
+"KJ"
+],
+"why": "single source"
+},
+{
+"word": "treasure trove",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "trustworthy ai",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "unsurprisingly",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "weave together",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "a shared vision",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "achieve success",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "as we have seen",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "at the heart of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "building blocks",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "built for scale",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "cultivate trust",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "deliver results",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "enduring legacy",
+"src": [
+"BL"
+],
+"why": "single source"
+},
+{
+"word": "fewer headaches",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "hyperautomation",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "imagine a world",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "less complexity",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "look no further",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "more accessible",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more meaningful",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more productive",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "personalization",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "quietly shipped",
+"src": [
+"KJ"
+],
+"why": "single source"
+},
+{
+"word": "rich experience",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "robust solution",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "that being said",
+"src": [
+"JP"
+],
+"why": "single source"
+},
+{
+"word": "the benefits of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the bottom line",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the currency of",
+"src": [
+"BL"
+],
+"why": "single source"
+},
+{
+"word": "the digital age",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "the language of",
+"src": [
+"BL"
+],
+"why": "single source"
+},
+{
+"word": "with confidence",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "worth your time",
+"src": [
+"CB"
+],
+"why": "single source"
+},
+{
+"word": "your journey to",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "a clear focus on",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "a crucial moment",
+"src": [
+"BL"
+],
+"why": "single source"
+},
+{
+"word": "a paradigm shift",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "a pivotal moment",
+"src": [
+"BL"
+],
+"why": "single source"
+},
+{
+"word": "boost engagement",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "break down silos",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "complex tapestry",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "customer journey",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "customer-centric",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "drive efficiency",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "drive innovation",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "engine of growth",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "enterprise-grade",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "enterprise-ready",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "force multiplier",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "having said that",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "industry-leading",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "inflection point",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "modern workplace",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more sustainable",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more transparent",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "over n followers",
+"src": [
+"BL"
+],
+"why": "single source"
+},
+{
+"word": "paints a picture",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "passionate about",
+"src": [
+"HD"
+],
+"why": "single source"
+},
+{
+"word": "rapidly-evolving",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "secure by design",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "shape the future",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "take a deep dive",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "tangible results",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the challenge is",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the challenge of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the evolution of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the good news is",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the key takeaway",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the magic bullet",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the potential of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "unlock potential",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "unlock the power",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "vibrant tapestry",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "vital importance",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "we're excited to",
+"src": [
+"HD"
+],
+"why": "single source"
+},
+{
+"word": "a strong focus on",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "and that's a wrap",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "business-critical",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "complex landscape",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "connective tissue",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "cultural heritage",
+"src": [
+"HD"
+],
+"why": "single source"
+},
+{
+"word": "digital landscape",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "digital workplace",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "dynamic ecosystem",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "engine for change",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "foster innovation",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "from a high level",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "fundamental shift",
+"src": [
+"JP"
+],
+"why": "single source"
+},
+{
+"word": "hard to overstate",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "harness the power",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "here's what i did",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "holistic approach",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "human-centered ai",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "in the modern era",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "low-hanging fruit",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "meaningful impact",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more personalized",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "moving the needle",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "no stone unturned",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "privacy by design",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "scalable solution",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the importance of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the perfect blend",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "the silver bullet",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "under the hood of",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "value proposition",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "with that in mind",
+"src": [
+"JP"
+],
+"why": "single source"
+},
+{
+"word": "a diverse array of",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "a growing focus on",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "a growing need for",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "a renewed focus on",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "boost productivity",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "double-edged sword",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "elevate your brand",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "enduring testament",
+"src": [
+"HD"
+],
+"why": "single source"
+},
+{
+"word": "enhance efficiency",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "first and foremost",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "flexible framework",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "growing importance",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "here's what i mean",
+"src": [
+"PG"
+],
+"why": "single source"
+},
+{
+"word": "higher performance",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "in the digital era",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "intelligence layer",
+"src": [
+"KJ"
+],
+"why": "single source"
+},
+{
+"word": "intricate tapestry",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "it's also possible",
+"src": [
+"BL"
+],
+"why": "single source"
+},
+{
+"word": "last but not least",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "measurable results",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "no longer optional",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "optimize workflows",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "reduced complexity",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "represents a shift",
+"src": [
+"HD"
+],
+"why": "single source"
+},
+{
+"word": "strategic approach",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the answer lies in",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the bottom line is",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "the idea is simple",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the opportunity is",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "this is not merely",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "this made me think",
+"src": [
+"AD"
+],
+"why": "single source"
+},
+{
+"word": "tip of the iceberg",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "trade publications",
+"src": [
+"BL"
+],
+"why": "single source"
+},
+{
+"word": "a growing number of",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "a new generation of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "actionable insights",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "comprehensive guide",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "connecting the dots",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "contributing to the",
+"src": [
+"AD"
+],
+"why": "single source"
+},
+{
+"word": "critical importance",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "embark on a journey",
+"src": [
+"JP"
+],
+"why": "single source"
+},
+{
+"word": "enterprise-grade ai",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "improved efficiency",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "increase visibility",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "innovative solution",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "intuitive interface",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "it bears mentioning",
+"src": [
+"JP"
+],
+"why": "single source"
+},
+{
+"word": "it cannot be denied",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "leverage technology",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "production-ready ai",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "simplify complexity",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the architecture of",
+"src": [
+"BL"
+],
+"why": "single source"
+},
+{
+"word": "there is no denying",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "uncharted territory",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "user-centric design",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "a double-edged sword",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "a growing demand for",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "as discussed earlier",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "at the crossroads of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "built for the future",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "enhance productivity",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "enhanced performance",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "foster collaboration",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "human-centric design",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "immersive experience",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "improved performance",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "in some cases it may",
+"src": [
+"BL"
+],
+"why": "single source"
+},
+{
+"word": "increased efficiency",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "paramount importance",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "peel back the layers",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "seamless integration",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "several publications",
+"src": [
+"BL"
+],
+"why": "single source"
+},
+{
+"word": "the sky is the limit",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "the solution lies in",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "this is an inference",
+"src": [
+"BL"
+],
+"why": "single source"
+},
+{
+"word": "unlock opportunities",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "unlock the potential",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "we've all been there",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "without compromising",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "adaptive intelligence",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "competitive advantage",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "competitive landscape",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "cut through the noise",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "easier said than done",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "from chaos to clarity",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "it remains to be seen",
+"src": [
+"JP"
+],
+"why": "single source"
+},
+{
+"word": "it's worth mentioning",
+"src": [
+"JP"
+],
+"why": "single source"
+},
+{
+"word": "multifaceted approach",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "nuanced understanding",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "seamlessly connecting",
+"src": [
+"HD"
+],
+"why": "single source"
+},
+{
+"word": "streamline operations",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "this article explores",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "transformative impact",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "a shared understanding",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "awards and recognition",
+"src": [
+"BL"
+],
+"why": "single source"
+},
+{
+"word": "digital transformation",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "increased productivity",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "intelligent automation",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "navigating the maze of",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "spiritual significance",
+"src": [
+"HD"
+],
+"why": "single source"
+},
+{
+"word": "strategically speaking",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "the evolving landscape",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "the takeaway is simple",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "what makes this unique",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "you might be wondering",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "as previously mentioned",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "business transformation",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "elevate your experience",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "enhance user experience",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "frictionless experience",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "gain a competitive edge",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "it is vital to consider",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "more critical than ever",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "personalized experience",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "reflects broader trends",
+"src": [
+"JP"
+],
+"why": "single source"
+},
+{
+"word": "stay ahead of the curve",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "this changes everything",
+"src": [
+"PG"
+],
+"why": "single source"
+},
+{
+"word": "this guide will explore",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "transform your business",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "turn chaos into clarity",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "what makes it different",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "building bridges between",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "let's take a closer look",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "machine learning-powered",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "stand out from the crowd",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "symbolizing its enduring",
+"src": [
+"HD"
+],
+"why": "single source"
+},
+{
+"word": "this distinction matters",
+"src": [
+"PG"
+],
+"why": "single source"
+},
+{
+"word": "unlock new possibilities",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "journey toward excellence",
+"src": [
+"AD"
+],
+"why": "single source"
+},
+{
+"word": "when all is said and done",
+"src": [
+"JP"
+],
+"why": "single source"
+},
+{
+"word": "worth paying attention to",
+"src": [
+"CB"
+],
+"why": "single source"
+},
+{
+"word": "it is crucial to recognize",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "it's crucial to understand",
+"src": [
+"JP"
+],
+"why": "single source"
+},
+{
+"word": "robotic process automation",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "navigating the complexities",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "set yourself up for success",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "challenges and opportunities",
+"src": [
+"MS"
+],
+"why": "single source"
+},
+{
+"word": "treating servers like cattle",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "it is essential to understand",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "in a rapidly changing landscape",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "in an increasingly complex world",
+"src": [
+"KH"
+],
+"why": "single source"
+},
+{
+"word": "this is not without its drawbacks",
+"src": [
+"JP"
+],
+"why": "single source"
+},
+{
+"word": "this is not without its challenges",
+"src": [
+"JP"
+],
+"why": "single source"
+},
+{
+"word": "a major step in the right direction",
+"src": [
+"AD"
+],
+"why": "single source"
+},
+{
+"word": "here are the parts i found interesting",
+"src": [
+"CB"
+],
+"why": "single source"
+},
+{
+"word": "align with",
+"src": [
+"AD",
+"BL",
+"HD"
+],
+"why": "contains entry align"
+},
+{
+"word": "delve into",
+"src": [
+"JP",
+"KJ"
+],
+"why": "contains entry delve"
+},
+{
+"word": "testament to",
+"src": [
+"AD",
+"KH",
+"KJ"
+],
+"why": "contains entry testament"
+},
+{
+"word": "enhancing its",
+"src": [
+"AD",
+"JP"
+],
+"why": "contains entry enhance"
+},
+{
+"word": "paradigm shift",
+"src": [
+"JP",
+"PG"
+],
+"why": "contains entry paradigm"
+},
+{
+"word": "in the realm of",
+"src": [
+"KH",
+"MS"
+],
+"why": "contains entry realm"
+},
+{
+"word": "evolving landscape",
+"src": [
+"AD",
+"BL",
+"HD",
+"JP",
+"KH"
+],
+"why": "contains entry landscape"
+},
+{
+"word": "compelling case study",
+"src": [
+"SP"
+],
+"why": "contains entry compelling"
+},
+{
+"word": "revolutionize the way",
+"src": [
+"KH",
+"MS"
+],
+"why": "contains entry revolutionize"
+},
+{
+"word": "left an indelible mark",
+"src": [
+"SP"
+],
+"why": "contains entry indelible mark"
+},
+{
+"word": "crucial role in shaping",
+"src": [
+"SP"
+],
+"why": "contains entry crucial"
+},
+{
+"word": "pivotal role in shaping",
+"src": [
+"SP"
+],
+"why": "contains entry pivotal"
+},
+{
+"word": "rapidly evolving landscape",
+"src": [
+"SP"
+],
+"why": "contains entry landscape"
+},
+{
+"word": "landscape continues to evolve",
+"src": [
+"SP"
+],
+"why": "contains entry landscape"
+},
+{
+"word": "fostering a sense of community",
+"src": [
+"SP"
+],
+"why": "contains entry foster"
+},
+{
+"word": "essay explores the multifaceted",
+"src": [
+"SP"
+],
+"why": "contains entry multifaceted"
+},
+{
+"word": "testament to the enduring power",
+"src": [
+"SP"
+],
+"why": "contains entry enduring"
+},
+{
+"word": "requires a multifaceted approach",
+"src": [
+"SP"
+],
+"why": "contains entry multifaceted"
+},
+{
+"word": "increasingly interconnected world",
+"src": [
+"SP"
+],
+"why": "contains entry interconnected"
+}
+]

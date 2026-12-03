@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "english-humanizer",
+  "owner": { "name": "Sunlitkoreakorea", "url": "https://github.com/Sunlitkoreakorea" },
+  "description": "Install english-humanizer as a Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "english-humanizer",
+      "source": "./",
+      "description": "Edit AI-sounding English so it reads like the writer without changing what it says.",
+      "license": "MIT",
+      "keywords": ["writing", "editing", "humanize", "ai-writing", "prose"]
+    }
+  ]
+}

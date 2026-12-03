@@ -1,0 +1,6130 @@
+[
+{
+"src": "AD",
+"src_id": "1",
+"name": "Undue Emphasis on Significance, Legacy, and Broader Trends",
+"kind": "wordlist",
+"category": "inflation",
+"text": "The Statistical Institute of Catalonia was officially established in 1989, marking a pivotal moment in the evolution of regional statistics in Spain."
+},
+{
+"src": "AD",
+"src_id": "2",
+"name": "Undue Emphasis on Notability and Media Coverage",
+"kind": "wordlist",
+"category": "authority",
+"text": "Her views have been cited in The New York Times, BBC, Financial Times, and The Hindu."
+},
+{
+"src": "AD",
+"src_id": "2",
+"name": "Undue Emphasis on Notability and Media Coverage",
+"kind": "wordlist",
+"category": "authority",
+"text": "She maintains an active social media presence with over 500,000 followers."
+},
+{
+"src": "AD",
+"src_id": "3",
+"name": "Superficial Analyses with -ing Endings",
+"kind": "regex",
+"category": "inflation",
+"text": "symbolizing Texas bluebonnets, the Gulf of Mexico, and the diverse Texan landscapes, reflecting the community's deep connection to the land."
+},
+{
+"src": "AD",
+"src_id": "4",
+"name": "Promotional and Advertisement-like Language",
+"kind": "wordlist",
+"category": "inflation",
+"text": "Nestled within the breathtaking region of Gonder in Ethiopia, Alamata Raya Kobo stands as a vibrant town with a rich cultural heritage and stunning natural beauty."
+},
+{
+"src": "AD",
+"src_id": "5",
+"name": "Vague Attributions and Weasel Words",
+"kind": "wordlist",
+"category": "authority",
+"text": "Experts believe it plays a crucial role in the regional ecosystem."
+},
+{
+"src": "AD",
+"src_id": "6",
+"name": "Outline-like \"Challenges and Future Prospects\" Sections",
+"kind": "wordlist",
+"category": "structure",
+"text": "Despite its industrial prosperity, Korattur faces challenges typical of urban areas, including traffic congestion and water scarcity."
+},
+{
+"src": "AD",
+"src_id": "7",
+"name": "Overused \"AI Vocabulary\" Words",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "Additionally, a distinctive feature of Somali cuisine is the incorporation of camel meat."
+},
+{
+"src": "AD",
+"src_id": "7",
+"name": "Overused \"AI Vocabulary\" Words",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "An enduring testament to Italian colonial influence is the widespread adoption of pasta in the local culinary landscape"
+},
+{
+"src": "AD",
+"src_id": "8",
+"name": "Avoidance of \"is\"/\"are\" (Copula Avoidance)",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "Gallery 825 serves as LAAA's exhibition space for contemporary art. The gallery features four separate spaces and boasts over 3,000 square feet."
+},
+{
+"src": "AD",
+"src_id": "9",
+"name": "Negative Parallelisms and Tailing Negations",
+"kind": "regex",
+"category": "structure",
+"text": "It's not merely a song, it's a statement."
+},
+{
+"src": "AD",
+"src_id": "9",
+"name": "Negative Parallelisms and Tailing Negations",
+"kind": "regex",
+"category": "structure",
+"text": "The options come from the selected item, no guessing."
+},
+{
+"src": "AD",
+"src_id": "10",
+"name": "Rule of Three Overuse",
+"kind": "judgment",
+"category": "rhythm",
+"text": "Attendees can expect innovation, inspiration, and industry insights."
+},
+{
+"src": "AD",
+"src_id": "11",
+"name": "Elegant Variation (Synonym Cycling)",
+"kind": "judgment",
+"category": "word-choice",
+"text": "The protagonist faces many challenges. The main character must overcome obstacles. The central figure eventually triumphs. The hero returns home."
+},
+{
+"src": "AD",
+"src_id": "12",
+"name": "False Ranges",
+"kind": "judgment",
+"category": "structure",
+"text": "Our journey through the universe has taken us from the singularity of the Big Bang to the grand cosmic web"
+},
+{
+"src": "AD",
+"src_id": "13",
+"name": "Passive Voice and Subjectless Fragments",
+"kind": "judgment",
+"category": "structure",
+"text": "No configuration file needed. The results are preserved automatically."
+},
+{
+"src": "AD",
+"src_id": "14",
+"name": "Em Dash Overuse",
+"kind": "regex",
+"category": "punctuation",
+"text": "The term is primarily promoted by Dutch institutions—not by the people themselves."
+},
+{
+"src": "AD",
+"src_id": "15",
+"name": "Overuse of Boldface",
+"kind": "regex",
+"category": "formatting",
+"text": "It blends **OKRs (Objectives and Key Results)**, **KPIs (Key Performance Indicators)**, and visual strategy tools"
+},
+{
+"src": "AD",
+"src_id": "16",
+"name": "Inline-Header Vertical Lists",
+"kind": "regex",
+"category": "formatting",
+"text": "- **User Experience:** The user experience has been significantly improved with a new interface."
+},
+{
+"src": "AD",
+"src_id": "16",
+"name": "Inline-Header Vertical Lists",
+"kind": "regex",
+"category": "formatting",
+"text": "- **Security:** Security has been strengthened with end-to-end encryption."
+},
+{
+"src": "AD",
+"src_id": "17",
+"name": "Title Case in Headings",
+"kind": "regex",
+"category": "formatting",
+"text": "## Strategic Negotiations And Global Partnerships"
+},
+{
+"src": "AD",
+"src_id": "18",
+"name": "Emojis",
+"kind": "regex",
+"category": "formatting",
+"text": "🚀 **Launch Phase:** The product launches in Q3"
+},
+{
+"src": "AD",
+"src_id": "18",
+"name": "Emojis",
+"kind": "regex",
+"category": "formatting",
+"text": "✅ **Next Steps:** Schedule follow-up meeting"
+},
+{
+"src": "AD",
+"src_id": "19",
+"name": "Curly Quotation Marks",
+"kind": "regex",
+"category": "punctuation",
+"text": "He said “the project is on track” but others disagreed."
+},
+{
+"src": "AD",
+"src_id": "20",
+"name": "Collaborative Communication Artifacts",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "Here is an overview of the French Revolution. I hope this helps! Let me know if you'd like me to expand on any section."
+},
+{
+"src": "AD",
+"src_id": "21",
+"name": "Knowledge-Cutoff Disclaimers",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "While specific details about the company's founding are not extensively documented in readily available sources, it appears to have been established sometime in the 1990s."
+},
+{
+"src": "AD",
+"src_id": "22",
+"name": "Sycophantic/Servile Tone",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "Great question! You're absolutely right that this is a complex topic. That's an excellent point about the economic factors."
+},
+{
+"src": "AD",
+"src_id": "23",
+"name": "Filler Phrases",
+"kind": "wordlist",
+"category": "filler",
+"text": "In order to achieve this goal"
+},
+{
+"src": "AD",
+"src_id": "23",
+"name": "Filler Phrases",
+"kind": "wordlist",
+"category": "filler",
+"text": "Due to the fact that it was raining"
+},
+{
+"src": "AD",
+"src_id": "23",
+"name": "Filler Phrases",
+"kind": "wordlist",
+"category": "filler",
+"text": "It is important to note that the data shows"
+},
+{
+"src": "AD",
+"src_id": "24",
+"name": "Excessive Hedging",
+"kind": "judgment",
+"category": "hedging",
+"text": "It could potentially possibly be argued that the policy might have some effect on outcomes."
+},
+{
+"src": "AD",
+"src_id": "25",
+"name": "Generic Positive Conclusions",
+"kind": "wordlist",
+"category": "inflation",
+"text": "The future looks bright for the company. Exciting times lie ahead as they continue their journey toward excellence."
+},
+{
+"src": "AD",
+"src_id": "26",
+"name": "Hyphenated Word Pair Overuse",
+"kind": "wordlist",
+"category": "punctuation",
+"text": "The cross-functional team delivered a high-quality, data-driven report on our client-facing tools."
+},
+{
+"src": "AD",
+"src_id": "27",
+"name": "Persuasive Authority Tropes",
+"kind": "wordlist",
+"category": "inflation",
+"text": "The real question is whether teams can adapt. At its core, what really matters is organizational readiness."
+},
+{
+"src": "AD",
+"src_id": "28",
+"name": "Signposting and Announcements",
+"kind": "wordlist",
+"category": "structure",
+"text": "Let's dive into how caching works in Next.js. Here's what you need to know."
+},
+{
+"src": "AD",
+"src_id": "29",
+"name": "Fragmented Headers",
+"kind": "judgment",
+"category": "structure",
+"text": "## Performance\n\nSpeed matters."
+},
+{
+"src": "AD",
+"src_id": "soul-1",
+"name": "Every sentence is the same length and structure",
+"kind": "judgment",
+"category": "rhythm",
+"text": "The experiment produced interesting results. The agents generated 3 million lines of code. Some developers were impressed while others were skeptical. The implications remain unclear."
+},
+{
+"src": "AD",
+"src_id": "soul-2",
+"name": "No opinions, just neutral reporting",
+"kind": "judgment",
+"category": "voice",
+"text": "The experiment produced interesting results. The agents generated 3 million lines of code. Some developers were impressed while others were skeptical. The implications remain unclear."
+},
+{
+"src": "AD",
+"src_id": "soul-3",
+"name": "No acknowledgment of uncertainty or mixed feelings",
+"kind": "judgment",
+"category": "voice",
+"text": "This is impressive."
+},
+{
+"src": "AD",
+"src_id": "soul-6",
+"name": "Reads like a Wikipedia article or press release",
+"kind": "judgment",
+"category": "voice",
+"text": "this is concerning"
+},
+{
+"src": "BL",
+"src_id": "1",
+"name": "Not X but Y",
+"kind": "regex",
+"category": "structure",
+"text": "It's not merely a song, it's a statement."
+},
+{
+"src": "BL",
+"src_id": "1",
+"name": "Not X but Y",
+"kind": "regex",
+"category": "structure",
+"text": "This does not mean every choice is equal. It means there is no external system that confirms which choice is right."
+},
+{
+"src": "BL",
+"src_id": "1",
+"name": "Not X but Y",
+"kind": "regex",
+"category": "structure",
+"text": "The options come from the selected item, no guessing."
+},
+{
+"src": "BL",
+"src_id": "2",
+"name": "One-line closers and dramatic fragments",
+"kind": "judgment",
+"category": "structure",
+"text": "It had no preference for symmetry. No aesthetic prior. No nostalgia for human taste. The old rules were gone."
+},
+{
+"src": "BL",
+"src_id": "2",
+"name": "One-line closers and dramatic fragments",
+"kind": "judgment",
+"category": "structure",
+"text": "That is the real win."
+},
+{
+"src": "BL",
+"src_id": "2",
+"name": "One-line closers and dramatic fragments",
+"kind": "judgment",
+"category": "structure",
+"text": "Let that sink in."
+},
+{
+"src": "BL",
+"src_id": "3",
+"name": "Sayings that sound deep",
+"kind": "wordlist",
+"category": "inflation",
+"text": "The real question is whether teams can adapt. At its core, what really matters is organizational readiness."
+},
+{
+"src": "BL",
+"src_id": "3",
+"name": "Sayings that sound deep",
+"kind": "wordlist",
+"category": "inflation",
+"text": "Symmetry is the language of trust. Efficiency becomes a trap when teams forget the human layer."
+},
+{
+"src": "BL",
+"src_id": "4",
+"name": "Staged run-up before the point",
+"kind": "wordlist",
+"category": "structure",
+"text": "Let's dive into how caching works in Next.js. Here's what you need to know."
+},
+{
+"src": "BL",
+"src_id": "4",
+"name": "Staged run-up before the point",
+"kind": "wordlist",
+"category": "structure",
+"text": "Is it worth the price? Honestly? It depends on how often you'll use it."
+},
+{
+"src": "BL",
+"src_id": "4",
+"name": "Staged run-up before the point",
+"kind": "wordlist",
+"category": "structure",
+"text": "This post is about the part that doesn't. The slow part is the dependencies."
+},
+{
+"src": "BL",
+"src_id": "5",
+"name": "Arguing with no one",
+"kind": "wordlist",
+"category": "structure",
+"text": "This isn't mainly about prompt length, and I'm not arguing that documentation doesn't matter."
+},
+{
+"src": "BL",
+"src_id": "5",
+"name": "Arguing with no one",
+"kind": "wordlist",
+"category": "structure",
+"text": "A tempting approach would be to rotate them by restarting the auth service on a cron job, but that would drop every active session."
+},
+{
+"src": "BL",
+"src_id": "6",
+"name": "Forced triads",
+"kind": "judgment",
+"category": "rhythm",
+"text": "Attendees can expect innovation, inspiration, and industry insights."
+},
+{
+"src": "BL",
+"src_id": "6",
+"name": "Forced triads",
+"kind": "judgment",
+"category": "rhythm",
+"text": "A career can look promising and fail. A relationship can feel important and end. A skill can take years and remain useless."
+},
+{
+"src": "BL",
+"src_id": "7",
+"name": "Repeated sentence openings",
+"kind": "judgment",
+"category": "rhythm",
+"text": "She noted the door. She noted the lock on it. She filed both away."
+},
+{
+"src": "BL",
+"src_id": "8",
+"name": "Dashes as the universal connector",
+"kind": "regex",
+"category": "punctuation",
+"text": "The new policy — announced without warning — affects thousands of workers."
+},
+{
+"src": "BL",
+"src_id": "8",
+"name": "Dashes as the universal connector",
+"kind": "regex",
+"category": "punctuation",
+"text": "The changes -- long overdue according to critics -- will take effect immediately."
+},
+{
+"src": "BL",
+"src_id": "9",
+"name": "Stacked qualifiers",
+"kind": "wordlist",
+"category": "hedging",
+"text": "It could potentially possibly be argued that the policy might have some effect on outcomes."
+},
+{
+"src": "BL",
+"src_id": "10",
+"name": "Hyphenated pairs everywhere",
+"kind": "regex",
+"category": "punctuation",
+"text": "The report is high-quality, the process is well-documented, and the plan is long-term."
+},
+{
+"src": "BL",
+"src_id": "11",
+"name": "Passive voice and missing subjects",
+"kind": "judgment",
+"category": "structure",
+"text": "No configuration file needed. The results are preserved automatically."
+},
+{
+"src": "BL",
+"src_id": "12",
+"name": "Overused AI words",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "Additionally, a distinctive feature of Somali cuisine is the incorporation of camel meat."
+},
+{
+"src": "BL",
+"src_id": "12",
+"name": "Overused AI words",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "An enduring testament to Italian colonial influence is the widespread adoption of pasta in the local culinary landscape"
+},
+{
+"src": "BL",
+"src_id": "13",
+"name": "Inflated significance",
+"kind": "wordlist",
+"category": "inflation",
+"text": "The Statistical Institute of Catalonia was officially established in 1989, marking a pivotal moment in the evolution of regional statistics in Spain."
+},
+{
+"src": "BL",
+"src_id": "13",
+"name": "Inflated significance",
+"kind": "wordlist",
+"category": "inflation",
+"text": "Despite these challenges, with its strategic location and ongoing initiatives, Korattur continues to thrive as an integral part of Chennai's growth."
+},
+{
+"src": "BL",
+"src_id": "13",
+"name": "Inflated significance",
+"kind": "wordlist",
+"category": "inflation",
+"text": "The future looks bright for the company."
+},
+{
+"src": "BL",
+"src_id": "14",
+"name": "Vague connection or association",
+"kind": "wordlist",
+"category": "content",
+"text": "He is associated with the Rajhans Orchestra, which he founded and conducts."
+},
+{
+"src": "BL",
+"src_id": "14",
+"name": "Vague connection or association",
+"kind": "wordlist",
+"category": "content",
+"text": "The concerts were organised in connection with the celebrations of Pakistan's 50th anniversary."
+},
+{
+"src": "BL",
+"src_id": "15",
+"name": "Shallow -ing phrases",
+"kind": "regex",
+"category": "inflation",
+"text": "symbolizing Texas bluebonnets, the Gulf of Mexico, and the diverse Texan landscapes, reflecting the community's deep connection to the land."
+},
+{
+"src": "BL",
+"src_id": "16",
+"name": "Sales language",
+"kind": "wordlist",
+"category": "inflation",
+"text": "Nestled within the breathtaking region of Gonder in Ethiopia, Alamata Raya Kobo stands as a vibrant town with a rich cultural heritage and stunning natural beauty."
+},
+{
+"src": "BL",
+"src_id": "17",
+"name": "Borrowed authority",
+"kind": "wordlist",
+"category": "authority",
+"text": "Experts believe it plays a crucial role in the regional ecosystem."
+},
+{
+"src": "BL",
+"src_id": "17",
+"name": "Borrowed authority",
+"kind": "wordlist",
+"category": "authority",
+"text": "Her views have been cited in The New York Times, BBC, Financial Times, and The Hindu."
+},
+{
+"src": "BL",
+"src_id": "17",
+"name": "Borrowed authority",
+"kind": "wordlist",
+"category": "authority",
+"text": "She maintains an active social media presence with over 500,000 followers."
+},
+{
+"src": "BL",
+"src_id": "18",
+"name": "Avoiding is, are, and has",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "Gallery 825 serves as LAAA's exhibition space for contemporary art. The gallery features four separate spaces and boasts over 3,000 square feet."
+},
+{
+"src": "BL",
+"src_id": "19",
+"name": "Bold as decoration",
+"kind": "regex",
+"category": "formatting",
+"text": "It blends **OKRs (Objectives and Key Results)**, **KPIs (Key Performance Indicators)**, and visual strategy tools"
+},
+{
+"src": "BL",
+"src_id": "19",
+"name": "Bold as decoration",
+"kind": "regex",
+"category": "formatting",
+"text": "- **Performance:** Performance has been enhanced through optimized algorithms."
+},
+{
+"src": "BL",
+"src_id": "20",
+"name": "Decorative headings",
+"kind": "regex",
+"category": "formatting",
+"text": "## Strategic Negotiations And Global Partnerships"
+},
+{
+"src": "BL",
+"src_id": "20",
+"name": "Decorative headings",
+"kind": "regex",
+"category": "formatting",
+"text": "🚀 **Launch Phase:** The product launches in Q3"
+},
+{
+"src": "BL",
+"src_id": "20",
+"name": "Decorative headings",
+"kind": "regex",
+"category": "formatting",
+"text": "The decision, on one screen"
+},
+{
+"src": "BL",
+"src_id": "21",
+"name": "Curly quotation marks",
+"kind": "regex",
+"category": "punctuation",
+"text": "He said “the project is on track” but others disagreed."
+},
+{
+"src": "BL",
+"src_id": "22",
+"name": "Chatbot residue",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "Great question! Here is an overview of the French Revolution."
+},
+{
+"src": "BL",
+"src_id": "22",
+"name": "Chatbot residue",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "I hope this helps! Let me know if you'd like me to expand on any section."
+},
+{
+"src": "BL",
+"src_id": "23",
+"name": "Knowledge-limit disclaimers and guesses",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "While specific details about the company's founding are not extensively documented in readily available sources, it appears to have been established sometime in the 1990s."
+},
+{
+"src": "BL",
+"src_id": "23",
+"name": "Knowledge-limit disclaimers and guesses",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "Information about her early life is not publicly available, suggesting she maintains a low profile."
+},
+{
+"src": "BL",
+"src_id": "23",
+"name": "Knowledge-limit disclaimers and guesses",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "She likely grew up in a middle-class household, which shaped her later interest in education reform."
+},
+{
+"src": "BL",
+"src_id": "24",
+"name": "A heading repeated in the first sentence",
+"kind": "judgment",
+"category": "structure",
+"text": "## Performance\n\nSpeed matters."
+},
+{
+"src": "BL",
+"src_id": "25",
+"name": "Writing about the document instead of its subject",
+"kind": "judgment",
+"category": "content",
+"text": "This function was added to replace the previous approach of iterating through all items, which caused O(n²) performance."
+},
+{
+"src": "BL",
+"src_id": "25",
+"name": "Writing about the document instead of its subject",
+"kind": "judgment",
+"category": "content",
+"text": "The figures below are drawn from each vendor's published pricing; anything we could not confirm is flagged rather than guessed."
+},
+{
+"src": "BL",
+"src_id": "26",
+"name": "Re-explaining what the reader knows",
+"kind": "judgment",
+"category": "content",
+"text": "Yeah, you're right, this works around the issue rather than fixing it. The real fix is in `MergeService`"
+},
+{
+"src": "CB",
+"src_id": "tier1:words",
+"name": "Tier 1A AI vocabulary (single words)",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "We will delve into the results."
+},
+{
+"src": "CB",
+"src_id": "tier1:delve-into",
+"name": "\"delve into\"",
+"kind": "regex",
+"category": "word-choice",
+"text": "delve / delve into"
+},
+{
+"src": "CB",
+"src_id": "tier1:landscape",
+"name": "\"landscape\" (metaphor)",
+"kind": "regex",
+"category": "word-choice",
+"text": "landscape (metaphor)"
+},
+{
+"src": "CB",
+"src_id": "tier1:testament-to",
+"name": "\"testament to\"",
+"kind": "regex",
+"category": "inflation",
+"text": "testament to"
+},
+{
+"src": "CB",
+"src_id": "tier1:leverage",
+"name": "\"leverage\" (verb)",
+"kind": "regex",
+"category": "word-choice",
+"text": "leverage (verb)"
+},
+{
+"src": "CB",
+"src_id": "tier1:watershed-moment",
+"name": "\"watershed moment\"",
+"kind": "regex",
+"category": "inflation",
+"text": "watershed moment"
+},
+{
+"src": "CB",
+"src_id": "tier1:marking-a-pivotal-moment",
+"name": "\"marking a pivotal moment\"",
+"kind": "regex",
+"category": "inflation",
+"text": "marking a pivotal moment"
+},
+{
+"src": "CB",
+"src_id": "tier1:future-looks-bright",
+"name": "\"the future looks bright\"",
+"kind": "regex",
+"category": "filler",
+"text": "the future looks bright"
+},
+{
+"src": "CB",
+"src_id": "tier1:only-time-will-tell",
+"name": "\"only time will tell\"",
+"kind": "regex",
+"category": "filler",
+"text": "only time will tell"
+},
+{
+"src": "CB",
+"src_id": "tier1:despite-challenges-thrive",
+"name": "\"despite challenges ... continues to thrive\" (formulaic challenge)",
+"kind": "regex",
+"category": "filler",
+"text": "despite challenges… continues to thrive"
+},
+{
+"src": "CB",
+"src_id": "tier1:despite-challenges-thrive",
+"name": "\"despite challenges ... continues to thrive\" (formulaic challenge)",
+"kind": "regex",
+"category": "filler",
+"text": "Despite challenges, [subject] continues to thrive"
+},
+{
+"src": "CB",
+"src_id": "tier1:deep-dive",
+"name": "\"deep dive\"",
+"kind": "regex",
+"category": "word-choice",
+"text": "deep dive / dive into"
+},
+{
+"src": "CB",
+"src_id": "tier1:dive-into",
+"name": "\"dive into\"",
+"kind": "regex",
+"category": "word-choice",
+"text": "deep dive / dive into"
+},
+{
+"src": "CB",
+"src_id": "tier1:unpack",
+"name": "\"unpack / unpacking\"",
+"kind": "regex",
+"category": "word-choice",
+"text": "unpack / unpacking"
+},
+{
+"src": "CB",
+"src_id": "tier1:complexities",
+"name": "\"complexities\"",
+"kind": "regex",
+"category": "word-choice",
+"text": "complexities"
+},
+{
+"src": "CB",
+"src_id": "tier1:thought-leader",
+"name": "\"thought leader / thought leadership\"",
+"kind": "regex",
+"category": "word-choice",
+"text": "thought leader / thought leadership"
+},
+{
+"src": "CB",
+"src_id": "tier1:best-practices",
+"name": "\"best practices\"",
+"kind": "regex",
+"category": "word-choice",
+"text": "best practices"
+},
+{
+"src": "CB",
+"src_id": "tier1:at-its-core",
+"name": "\"at its core\"",
+"kind": "regex",
+"category": "filler",
+"text": "at its core"
+},
+{
+"src": "CB",
+"src_id": "tier1-clarity:in-order-to",
+"name": "\"in order to\" (Tier 1B clarity)",
+"kind": "regex",
+"category": "filler",
+"text": "in order to"
+},
+{
+"src": "CB",
+"src_id": "tier1-clarity:due-to-the-fact-that",
+"name": "\"due to the fact that\" (Tier 1B clarity)",
+"kind": "regex",
+"category": "filler",
+"text": "due to the fact that"
+},
+{
+"src": "CB",
+"src_id": "tier1-clarity:serves-as",
+"name": "\"serves as\" (Tier 1B clarity, copula avoidance)",
+"kind": "regex",
+"category": "word-choice",
+"text": "serves as"
+},
+{
+"src": "CB",
+"src_id": "tier1-clarity:features-verb",
+"name": "\"features\" as a verb (Tier 1B clarity, copula avoidance)",
+"kind": "regex",
+"category": "word-choice",
+"text": "The app features a dashboard."
+},
+{
+"src": "CB",
+"src_id": "tier1:showcase",
+"name": "\"showcase / showcasing\"",
+"kind": "regex",
+"category": "word-choice",
+"text": "showcasing"
+},
+{
+"src": "CB",
+"src_id": "tier1-clarity:commence",
+"name": "\"commence\" (Tier 1B clarity)",
+"kind": "regex",
+"category": "word-choice",
+"text": "commence"
+},
+{
+"src": "CB",
+"src_id": "tier1-clarity:ascertain",
+"name": "\"ascertain\" (Tier 1B clarity)",
+"kind": "regex",
+"category": "word-choice",
+"text": "ascertain"
+},
+{
+"src": "CB",
+"src_id": "tier1-clarity:endeavor",
+"name": "\"endeavor / endeavour\" (Tier 1B clarity)",
+"kind": "regex",
+"category": "word-choice",
+"text": "endeavor"
+},
+{
+"src": "CB",
+"src_id": "tier1:underscores",
+"name": "\"underscores / underscoring / underscored\"",
+"kind": "regex",
+"category": "word-choice",
+"text": "underscores"
+},
+{
+"src": "CB",
+"src_id": "tier1:load-bearing",
+"name": "\"load-bearing\" (metaphor, abstract-noun boundary)",
+"kind": "regex",
+"category": "word-choice",
+"text": "The whole load-bearing invariant rests on a cache that nobody has actually measured."
+},
+{
+"src": "CB",
+"src_id": "tier2:words",
+"name": "Tier 2 cluster words",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "navigate / navigating"
+},
+{
+"src": "CB",
+"src_id": "tier2:words",
+"name": "Tier 2 cluster words",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "paradigm-shifting"
+},
+{
+"src": "CB",
+"src_id": "tier2:deeply",
+"name": "\"deeply\" significance collocations (conditional Tier 2)",
+"kind": "regex",
+"category": "inflation",
+"text": "deeply integrated"
+},
+{
+"src": "CB",
+"src_id": "tier2:deeply",
+"name": "\"deeply\" significance collocations (conditional Tier 2)",
+"kind": "regex",
+"category": "inflation",
+"text": "deeply committed"
+},
+{
+"src": "CB",
+"src_id": "tier2:deeply",
+"name": "\"deeply\" significance collocations (conditional Tier 2)",
+"kind": "regex",
+"category": "inflation",
+"text": "deeply rooted"
+},
+{
+"src": "CB",
+"src_id": "tier3:words",
+"name": "Tier 3 density words",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "copies X verbatim"
+},
+{
+"src": "CB",
+"src_id": "tier3-phrase",
+"name": "Tier 3 boilerplate phrases (repeated)",
+"kind": "regex",
+"category": "word-choice",
+"text": "the intersection of (X and Y)"
+},
+{
+"src": "CB",
+"src_id": "tier3-phrase",
+"name": "Tier 3 boilerplate phrases (repeated)",
+"kind": "regex",
+"category": "word-choice",
+"text": "community-driven"
+},
+{
+"src": "CB",
+"src_id": "transition",
+"name": "AI transition phrases",
+"kind": "regex",
+"category": "filler",
+"text": "Moreover"
+},
+{
+"src": "CB",
+"src_id": "transition",
+"name": "AI transition phrases",
+"kind": "regex",
+"category": "filler",
+"text": "In today's [X]"
+},
+{
+"src": "CB",
+"src_id": "transition",
+"name": "AI transition phrases",
+"kind": "regex",
+"category": "filler",
+"text": "When it comes to"
+},
+{
+"src": "CB",
+"src_id": "chatbot",
+"name": "Chatbot artifacts",
+"kind": "regex",
+"category": "chat-residue",
+"text": "I hope this helps!"
+},
+{
+"src": "CB",
+"src_id": "chatbot",
+"name": "Chatbot artifacts",
+"kind": "regex",
+"category": "chat-residue",
+"text": "Feel free to reach out"
+},
+{
+"src": "CB",
+"src_id": "chatbot",
+"name": "Chatbot artifacts",
+"kind": "regex",
+"category": "chat-residue",
+"text": "In this article, we will explore…"
+},
+{
+"src": "CB",
+"src_id": "sycophantic",
+"name": "Sycophantic tone",
+"kind": "regex",
+"category": "chat-residue",
+"text": "Great question!"
+},
+{
+"src": "CB",
+"src_id": "sycophantic",
+"name": "Sycophantic tone",
+"kind": "regex",
+"category": "chat-residue",
+"text": "You're absolutely right!"
+},
+{
+"src": "CB",
+"src_id": "sycophantic",
+"name": "Sycophantic tone",
+"kind": "regex",
+"category": "chat-residue",
+"text": "That's a really insightful observation"
+},
+{
+"src": "CB",
+"src_id": "filler",
+"name": "Filler phrases",
+"kind": "regex",
+"category": "filler",
+"text": "It is important to note that"
+},
+{
+"src": "CB",
+"src_id": "filler",
+"name": "Filler phrases",
+"kind": "regex",
+"category": "filler",
+"text": "In terms of"
+},
+{
+"src": "CB",
+"src_id": "filler",
+"name": "Filler phrases",
+"kind": "regex",
+"category": "filler",
+"text": "The reality is that"
+},
+{
+"src": "CB",
+"src_id": "generic-conclusion",
+"name": "Generic conclusions",
+"kind": "regex",
+"category": "filler",
+"text": "The future looks bright"
+},
+{
+"src": "CB",
+"src_id": "generic-conclusion",
+"name": "Generic conclusions",
+"kind": "regex",
+"category": "filler",
+"text": "Only time will tell"
+},
+{
+"src": "CB",
+"src_id": "generic-conclusion",
+"name": "Generic conclusions",
+"kind": "regex",
+"category": "filler",
+"text": "One thing is certain"
+},
+{
+"src": "CB",
+"src_id": "lets-construction",
+"name": "\"Let's\" constructions",
+"kind": "regex",
+"category": "chat-residue",
+"text": "Let's explore"
+},
+{
+"src": "CB",
+"src_id": "lets-construction",
+"name": "\"Let's\" constructions",
+"kind": "regex",
+"category": "chat-residue",
+"text": "Let's take a look"
+},
+{
+"src": "CB",
+"src_id": "lets-construction",
+"name": "\"Let's\" constructions",
+"kind": "regex",
+"category": "chat-residue",
+"text": "Let's break this down"
+},
+{
+"src": "CB",
+"src_id": "reasoning-artifact",
+"name": "Reasoning chain artifacts",
+"kind": "regex",
+"category": "chat-residue",
+"text": "Let me think step by step"
+},
+{
+"src": "CB",
+"src_id": "reasoning-artifact",
+"name": "Reasoning chain artifacts",
+"kind": "regex",
+"category": "chat-residue",
+"text": "To approach this systematically"
+},
+{
+"src": "CB",
+"src_id": "reasoning-artifact",
+"name": "Reasoning chain artifacts",
+"kind": "regex",
+"category": "chat-residue",
+"text": "Here's my thought process"
+},
+{
+"src": "CB",
+"src_id": "significance-inflation",
+"name": "Significance inflation",
+"kind": "regex",
+"category": "inflation",
+"text": "marking a pivotal moment in the evolution of..."
+},
+{
+"src": "CB",
+"src_id": "significance-inflation",
+"name": "Significance inflation",
+"kind": "regex",
+"category": "inflation",
+"text": "a watershed moment for the industry"
+},
+{
+"src": "CB",
+"src_id": "vague-attribution",
+"name": "Vague attributions",
+"kind": "regex",
+"category": "authority",
+"text": "Experts believe"
+},
+{
+"src": "CB",
+"src_id": "vague-attribution",
+"name": "Vague attributions",
+"kind": "regex",
+"category": "authority",
+"text": "Studies show"
+},
+{
+"src": "CB",
+"src_id": "vague-attribution",
+"name": "Vague attributions",
+"kind": "regex",
+"category": "authority",
+"text": "Experts say retries help"
+},
+{
+"src": "CB",
+"src_id": "hollow-intensifier",
+"name": "Hollow intensifiers",
+"kind": "regex",
+"category": "filler",
+"text": "genuinely"
+},
+{
+"src": "CB",
+"src_id": "hollow-intensifier",
+"name": "Hollow intensifiers",
+"kind": "regex",
+"category": "filler",
+"text": "quite frankly"
+},
+{
+"src": "CB",
+"src_id": "hollow-intensifier",
+"name": "Hollow intensifiers",
+"kind": "regex",
+"category": "filler",
+"text": "to be honest"
+},
+{
+"src": "CB",
+"src_id": "emotional-flatline",
+"name": "Stock reaction framing (emotional flatline)",
+"kind": "regex",
+"category": "voice",
+"text": "What surprised me most"
+},
+{
+"src": "CB",
+"src_id": "emotional-flatline",
+"name": "Stock reaction framing (emotional flatline)",
+"kind": "regex",
+"category": "voice",
+"text": "I was fascinated to discover"
+},
+{
+"src": "CB",
+"src_id": "emotional-flatline",
+"name": "Stock reaction framing (emotional flatline)",
+"kind": "regex",
+"category": "voice",
+"text": "Interesting part of the project:"
+},
+{
+"src": "CB",
+"src_id": "lingering-attention",
+"name": "Lingering-attention claims",
+"kind": "regex",
+"category": "voice",
+"text": "the line I keep coming back to"
+},
+{
+"src": "CB",
+"src_id": "lingering-attention",
+"name": "Lingering-attention claims",
+"kind": "regex",
+"category": "voice",
+"text": "I can't stop thinking about this"
+},
+{
+"src": "CB",
+"src_id": "lingering-attention",
+"name": "Lingering-attention claims",
+"kind": "regex",
+"category": "voice",
+"text": "this has been rattling around in my head all week"
+},
+{
+"src": "CB",
+"src_id": "novelty-inflation",
+"name": "Novelty inflation (scarcity-of-knowledge framings)",
+"kind": "regex",
+"category": "inflation",
+"text": "the failure mode nobody's naming"
+},
+{
+"src": "CB",
+"src_id": "novelty-inflation",
+"name": "Novelty inflation (scarcity-of-knowledge framings)",
+"kind": "regex",
+"category": "inflation",
+"text": "a problem nobody talks about"
+},
+{
+"src": "CB",
+"src_id": "novelty-inflation",
+"name": "Novelty inflation (scarcity-of-knowledge framings)",
+"kind": "regex",
+"category": "inflation",
+"text": "what nobody tells you about"
+},
+{
+"src": "CB",
+"src_id": "cutoff-disclaimer",
+"name": "Cutoff disclaimers and AI self-identification",
+"kind": "regex",
+"category": "chat-residue",
+"text": "As of my last update"
+},
+{
+"src": "CB",
+"src_id": "cutoff-disclaimer",
+"name": "Cutoff disclaimers and AI self-identification",
+"kind": "regex",
+"category": "chat-residue",
+"text": "as an AI language model"
+},
+{
+"src": "CB",
+"src_id": "cutoff-disclaimer",
+"name": "Cutoff disclaimers and AI self-identification",
+"kind": "regex",
+"category": "chat-residue",
+"text": "I don't have access to real-time data"
+},
+{
+"src": "CB",
+"src_id": "ai-placeholder",
+"name": "Unfilled placeholders",
+"kind": "regex",
+"category": "chat-residue",
+"text": "[Your Name]"
+},
+{
+"src": "CB",
+"src_id": "ai-placeholder",
+"name": "Unfilled placeholders",
+"kind": "regex",
+"category": "chat-residue",
+"text": "[INSERT SOURCE URL]"
+},
+{
+"src": "CB",
+"src_id": "ai-placeholder",
+"name": "Unfilled placeholders",
+"kind": "regex",
+"category": "chat-residue",
+"text": "<!-- Add citation if available -->"
+},
+{
+"src": "CB",
+"src_id": "ai-citation-markup",
+"name": "Chatbot citation markup leaks",
+"kind": "regex",
+"category": "chat-residue",
+"text": "citeturn0search0"
+},
+{
+"src": "CB",
+"src_id": "ai-citation-markup",
+"name": "Chatbot citation markup leaks",
+"kind": "regex",
+"category": "chat-residue",
+"text": "contentReference[oaicite:0]{index=0}"
+},
+{
+"src": "CB",
+"src_id": "ai-citation-markup",
+"name": "Chatbot citation markup leaks",
+"kind": "regex",
+"category": "chat-residue",
+"text": "grok_card"
+},
+{
+"src": "CB",
+"src_id": "ai-utm-source",
+"name": "AI-tool URL parameters",
+"kind": "regex",
+"category": "chat-residue",
+"text": "utm_source=chatgpt.com"
+},
+{
+"src": "CB",
+"src_id": "ai-utm-source",
+"name": "AI-tool URL parameters",
+"kind": "regex",
+"category": "chat-residue",
+"text": "utm_source=claude.ai"
+},
+{
+"src": "CB",
+"src_id": "ai-utm-source",
+"name": "AI-tool URL parameters",
+"kind": "regex",
+"category": "chat-residue",
+"text": "referrer=grok.com"
+},
+{
+"src": "CB",
+"src_id": "template-phrase",
+"name": "Template phrases (slot-fill constructions)",
+"kind": "regex",
+"category": "filler",
+"text": "a [adjective] step forward for [noun]"
+},
+{
+"src": "CB",
+"src_id": "template-phrase",
+"name": "Template phrases (slot-fill constructions)",
+"kind": "regex",
+"category": "filler",
+"text": "Whether you're a startup founder or an enterprise architect"
+},
+{
+"src": "CB",
+"src_id": "template-phrase",
+"name": "Template phrases (slot-fill constructions)",
+"kind": "regex",
+"category": "filler",
+"text": "I recently had the pleasure of [verb]-ing"
+},
+{
+"src": "CB",
+"src_id": "false-concession",
+"name": "False concession structure",
+"kind": "regex",
+"category": "structure",
+"text": "While X is impressive, Y remains a challenge"
+},
+{
+"src": "CB",
+"src_id": "false-concession",
+"name": "False concession structure",
+"kind": "regex",
+"category": "structure",
+"text": "Although X has made strides, Y is still an open question"
+},
+{
+"src": "CB",
+"src_id": "rhetorical-question",
+"name": "Rhetorical question openers",
+"kind": "regex",
+"category": "structure",
+"text": "But what does this mean for developers?"
+},
+{
+"src": "CB",
+"src_id": "rhetorical-question",
+"name": "Rhetorical question openers",
+"kind": "regex",
+"category": "structure",
+"text": "So why should you care?"
+},
+{
+"src": "CB",
+"src_id": "rhetorical-question",
+"name": "Rhetorical question openers",
+"kind": "regex",
+"category": "structure",
+"text": "What's next?"
+},
+{
+"src": "CB",
+"src_id": "hedge-stack",
+"name": "Hedge-stacked predictions",
+"kind": "regex",
+"category": "hedging",
+"text": "could potentially create"
+},
+{
+"src": "CB",
+"src_id": "hedge-stack",
+"name": "Hedge-stacked predictions",
+"kind": "regex",
+"category": "hedging",
+"text": "may eventually unlock"
+},
+{
+"src": "CB",
+"src_id": "hedge-stack",
+"name": "Hedge-stacked predictions",
+"kind": "regex",
+"category": "hedging",
+"text": "might ultimately transform"
+},
+{
+"src": "CB",
+"src_id": "future-narrative",
+"name": "Generic future-narrative closers",
+"kind": "regex",
+"category": "inflation",
+"text": "May become one of the most important narratives of the next market cycle"
+},
+{
+"src": "CB",
+"src_id": "future-narrative",
+"name": "Generic future-narrative closers",
+"kind": "regex",
+"category": "inflation",
+"text": "could become the defining trend of the coming decade"
+},
+{
+"src": "CB",
+"src_id": "real-actual-inflation",
+"name": "\"Real/actual\" adjective inflation",
+"kind": "regex",
+"category": "inflation",
+"text": "Real on-chain tokenomics"
+},
+{
+"src": "CB",
+"src_id": "real-actual-inflation",
+"name": "\"Real/actual\" adjective inflation",
+"kind": "regex",
+"category": "inflation",
+"text": "actual reward sustainability"
+},
+{
+"src": "CB",
+"src_id": "real-actual-inflation",
+"name": "\"Real/actual\" adjective inflation",
+"kind": "regex",
+"category": "inflation",
+"text": "genuine utility"
+},
+{
+"src": "CB",
+"src_id": "social-cta-closer",
+"name": "Social endorsement / engagement-bait closers",
+"kind": "regex",
+"category": "chat-residue",
+"text": "This one is worth your time:"
+},
+{
+"src": "CB",
+"src_id": "social-cta-closer",
+"name": "Social endorsement / engagement-bait closers",
+"kind": "regex",
+"category": "chat-residue",
+"text": "Do yourself a favor and read this."
+},
+{
+"src": "CB",
+"src_id": "social-cta-closer",
+"name": "Social endorsement / engagement-bait closers",
+"kind": "regex",
+"category": "chat-residue",
+"text": "Thank me later."
+},
+{
+"src": "CB",
+"src_id": "performed-insight",
+"name": "Performed-insight phrases",
+"kind": "regex",
+"category": "inflation",
+"text": "sit with that for a moment"
+},
+{
+"src": "CB",
+"src_id": "performed-insight",
+"name": "Performed-insight phrases",
+"kind": "regex",
+"category": "inflation",
+"text": "that's not nothing"
+},
+{
+"src": "CB",
+"src_id": "performed-insight",
+"name": "Performed-insight phrases",
+"kind": "regex",
+"category": "inflation",
+"text": "the only metric that matters"
+},
+{
+"src": "CB",
+"src_id": "performed-insight:staged-discovery",
+"name": "Staged discovery (performed insight)",
+"kind": "regex",
+"category": "inflation",
+"text": "the recording turned out to be the least interesting part"
+},
+{
+"src": "CB",
+"src_id": "performed-insight:staged-discovery",
+"name": "Staged discovery (performed insight)",
+"kind": "regex",
+"category": "inflation",
+"text": "the real story was"
+},
+{
+"src": "CB",
+"src_id": "negation-chain",
+"name": "Negation chains",
+"kind": "regex",
+"category": "rhythm",
+"text": "No fluff, no filler, no jargon."
+},
+{
+"src": "CB",
+"src_id": "negation-chain",
+"name": "Negation chains",
+"kind": "regex",
+"category": "rhythm",
+"text": "It didn't ask. It didn't wait."
+},
+{
+"src": "CB",
+"src_id": "negation-chain",
+"name": "Negation chains",
+"kind": "regex",
+"category": "rhythm",
+"text": "Don't call it a pivot. Call it a correction."
+},
+{
+"src": "CB",
+"src_id": "negative-parallelism:reveal",
+"name": "Negative parallelism, minimizer reveal (\"isn't just X, it's Y\")",
+"kind": "regex",
+"category": "structure",
+"text": "It's not just a search index, it's a foundation for trust."
+},
+{
+"src": "CB",
+"src_id": "negative-parallelism:reveal",
+"name": "Negative parallelism, minimizer reveal (\"isn't just X, it's Y\")",
+"kind": "regex",
+"category": "structure",
+"text": "It is not just a dashboard, it is a foundation for trust."
+},
+{
+"src": "CB",
+"src_id": "negative-parallelism:contrast",
+"name": "Negative parallelism, plain contrast and split-sentence reveal",
+"kind": "regex",
+"category": "structure",
+"text": "This isn't about X, it's about Y"
+},
+{
+"src": "CB",
+"src_id": "negative-parallelism:contrast",
+"name": "Negative parallelism, plain contrast and split-sentence reveal",
+"kind": "regex",
+"category": "structure",
+"text": "isn't just X. It's Y."
+},
+{
+"src": "CB",
+"src_id": "negative-parallelism:minimizer",
+"name": "Minimizer contrast (\"rather than merely/simply/just\", \"is not simply\")",
+"kind": "regex",
+"category": "structure",
+"text": "The goal is to understand the system rather than simply patch it."
+},
+{
+"src": "CB",
+"src_id": "tradeoff-free-promise",
+"name": "Tradeoff-free promises (\"without sacrificing quality\")",
+"kind": "regex",
+"category": "inflation",
+"text": "Teams can ship faster without sacrificing quality."
+},
+{
+"src": "CB",
+"src_id": "tradeoff-free-promise",
+"name": "Tradeoff-free promises (\"without sacrificing quality\")",
+"kind": "regex",
+"category": "inflation",
+"text": "It scales to millions of users without compromising security."
+},
+{
+"src": "CB",
+"src_id": "trailing-significance-participle",
+"name": "Trailing significance participle (\", highlighting its commitment to...\")",
+"kind": "regex",
+"category": "content",
+"text": "The city opened a second rail line in 2019, highlighting its commitment to sustainable growth."
+},
+{
+"src": "CB",
+"src_id": "less-more-reframe",
+"name": "\"Less like X, more like Y\" reframes",
+"kind": "regex",
+"category": "structure",
+"text": "The new dashboard feels less like a report and more like a conversation."
+},
+{
+"src": "CB",
+"src_id": "less-more-reframe",
+"name": "\"Less like X, more like Y\" reframes",
+"kind": "regex",
+"category": "structure",
+"text": "Think of it less as a tool and more as a teammate."
+},
+{
+"src": "CB",
+"src_id": "dev-blog-boilerplate",
+"name": "Dev-blog boilerplate",
+"kind": "regex",
+"category": "inflation",
+"text": "it just works"
+},
+{
+"src": "CB",
+"src_id": "dev-blog-boilerplate",
+"name": "Dev-blog boilerplate",
+"kind": "regex",
+"category": "inflation",
+"text": "zero config"
+},
+{
+"src": "CB",
+"src_id": "dev-blog-boilerplate",
+"name": "Dev-blog boilerplate",
+"kind": "regex",
+"category": "inflation",
+"text": "small enough to fit in your head"
+},
+{
+"src": "CB",
+"src_id": "formulaic-opener",
+"name": "Formulaic openers",
+"kind": "regex",
+"category": "structure",
+"text": "In the rapidly evolving world of..."
+},
+{
+"src": "CB",
+"src_id": "speculative-opener",
+"name": "Speculative scenario openers",
+"kind": "regex",
+"category": "structure",
+"text": "Imagine a world where…"
+},
+{
+"src": "CB",
+"src_id": "speculative-opener",
+"name": "Speculative scenario openers",
+"kind": "regex",
+"category": "structure",
+"text": "Picture a future in which…"
+},
+{
+"src": "CB",
+"src_id": "speculative-opener",
+"name": "Speculative scenario openers",
+"kind": "regex",
+"category": "structure",
+"text": "Envision a world where…"
+},
+{
+"src": "CB",
+"src_id": "launch-intro",
+"name": "Launch-copy dramatic introductions",
+"kind": "regex",
+"category": "structure",
+"text": "Meet Flowdesk, your new favorite treasury dashboard"
+},
+{
+"src": "CB",
+"src_id": "launch-intro",
+"name": "Launch-copy dramatic introductions",
+"kind": "regex",
+"category": "structure",
+"text": "Think Notion meets Figma"
+},
+{
+"src": "CB",
+"src_id": "crowd-contrast",
+"name": "Dramatized contrast against the crowd",
+"kind": "regex",
+"category": "inflation",
+"text": "shipped it in 2022, while everyone else was still debating timelines"
+},
+{
+"src": "CB",
+"src_id": "crowd-contrast",
+"name": "Dramatized contrast against the crowd",
+"kind": "regex",
+"category": "inflation",
+"text": "built it in a weekend, while the industry wrote thinkpieces"
+},
+{
+"src": "CB",
+"src_id": "fake-casual-prop",
+"name": "Fake-casual props (stage directions and wink asides)",
+"kind": "regex",
+"category": "voice",
+"text": "*checks notes*"
+},
+{
+"src": "CB",
+"src_id": "fake-casual-prop",
+"name": "Fake-casual props (stage directions and wink asides)",
+"kind": "regex",
+"category": "voice",
+"text": "*chef's kiss*"
+},
+{
+"src": "CB",
+"src_id": "fake-casual-prop",
+"name": "Fake-casual props (stage directions and wink asides)",
+"kind": "regex",
+"category": "voice",
+"text": "(yes, really)"
+},
+{
+"src": "CB",
+"src_id": "parenthetical-hedge",
+"name": "Parenthetical hedging asides",
+"kind": "regex",
+"category": "hedging",
+"text": "(and, increasingly, Z)"
+},
+{
+"src": "CB",
+"src_id": "parenthetical-hedge",
+"name": "Parenthetical hedging asides",
+"kind": "regex",
+"category": "hedging",
+"text": "(or, more precisely, Y)"
+},
+{
+"src": "CB",
+"src_id": "parenthetical-hedge",
+"name": "Parenthetical hedging asides",
+"kind": "regex",
+"category": "hedging",
+"text": "(and perhaps more importantly, W)"
+},
+{
+"src": "CB",
+"src_id": "title-case-header",
+"name": "Title Case section headers",
+"kind": "regex",
+"category": "formatting",
+"text": "Strategic Negotiations And Key Partnerships"
+},
+{
+"src": "CB",
+"src_id": "title-case-header",
+"name": "Title Case section headers",
+"kind": "regex",
+"category": "formatting",
+"text": "## Benefits And Strategic Considerations"
+},
+{
+"src": "CB",
+"src_id": "confidence-calibration",
+"name": "Confidence calibration phrases (emphasis stacking)",
+"kind": "regex",
+"category": "authority",
+"text": "Interestingly"
+},
+{
+"src": "CB",
+"src_id": "confidence-calibration",
+"name": "Confidence calibration phrases (emphasis stacking)",
+"kind": "regex",
+"category": "authority",
+"text": "Undoubtedly"
+},
+{
+"src": "CB",
+"src_id": "confidence-calibration",
+"name": "Confidence calibration phrases (emphasis stacking)",
+"kind": "regex",
+"category": "authority",
+"text": "Without a doubt"
+},
+{
+"src": "CB",
+"src_id": "unnecessary-hyphenation:open",
+"name": "Unnecessary hyphenation: welded open noun phrases",
+"kind": "regex",
+"category": "punctuation",
+"text": "research-impact aggregator"
+},
+{
+"src": "CB",
+"src_id": "unnecessary-hyphenation:open",
+"name": "Unnecessary hyphenation: welded open noun phrases",
+"kind": "regex",
+"category": "punctuation",
+"text": "data-source strategy"
+},
+{
+"src": "CB",
+"src_id": "unnecessary-hyphenation:open",
+"name": "Unnecessary hyphenation: welded open noun phrases",
+"kind": "regex",
+"category": "punctuation",
+"text": "Python-package usage"
+},
+{
+"src": "CB",
+"src_id": "unnecessary-hyphenation:closed",
+"name": "Unnecessary hyphenation: compounds whose standard spelling is closed",
+"kind": "regex",
+"category": "punctuation",
+"text": "code-base"
+},
+{
+"src": "CB",
+"src_id": "unnecessary-hyphenation:closed",
+"name": "Unnecessary hyphenation: compounds whose standard spelling is closed",
+"kind": "regex",
+"category": "punctuation",
+"text": "data-set"
+},
+{
+"src": "CB",
+"src_id": "unnecessary-hyphenation:closed",
+"name": "Unnecessary hyphenation: compounds whose standard spelling is closed",
+"kind": "regex",
+"category": "punctuation",
+"text": "road-map"
+},
+{
+"src": "CB",
+"src_id": "unnecessary-hyphenation:attributive",
+"name": "Unnecessary hyphenation: attributive-only forms used adverbially or as nouns",
+"kind": "regex",
+"category": "punctuation",
+"text": "in real-time"
+},
+{
+"src": "CB",
+"src_id": "unnecessary-hyphenation:attributive",
+"name": "Unnecessary hyphenation: attributive-only forms used adverbially or as nouns",
+"kind": "regex",
+"category": "punctuation",
+"text": "works out-of-the-box"
+},
+{
+"src": "CB",
+"src_id": "unnecessary-hyphenation:attributive",
+"name": "Unnecessary hyphenation: attributive-only forms used adverbially or as nouns",
+"kind": "regex",
+"category": "punctuation",
+"text": "for the long-term"
+},
+{
+"src": "CB",
+"src_id": "hashtag-stuff",
+"name": "Hashtag stuffing",
+"kind": "regex",
+"category": "formatting",
+"text": "#AI #Crypto #Web3 #Innovation #FutureTech #Technology"
+},
+{
+"src": "CB",
+"src_id": "metric:bullet-np-list",
+"name": "Bullet lists of bare noun phrases",
+"kind": "judgment",
+"category": "formatting",
+"text": "Stable mining efficiency / Reliable pool connectivity / Optimized RandomX performance / Low failed share rates / Effective hardware utilization"
+},
+{
+"src": "CB",
+"src_id": "skill:aphorism-formulas",
+"name": "Aphorism formulas",
+"kind": "judgment",
+"category": "inflation",
+"text": "X is the language of Y"
+},
+{
+"src": "CB",
+"src_id": "skill:aphorism-formulas",
+"name": "Aphorism formulas",
+"kind": "judgment",
+"category": "inflation",
+"text": "the architecture of trust"
+},
+{
+"src": "CB",
+"src_id": "skill:aphorism-formulas",
+"name": "Aphorism formulas",
+"kind": "judgment",
+"category": "inflation",
+"text": "X is not a tool but a mirror"
+},
+{
+"src": "CB",
+"src_id": "skill:mannered-prose",
+"name": "Mannered prose (figure instead of a plain statement)",
+"kind": "judgment",
+"category": "word-choice",
+"text": "Temperature is a dial worth turning here"
+},
+{
+"src": "CB",
+"src_id": "skill:mannered-prose",
+"name": "Mannered prose (figure instead of a plain statement)",
+"kind": "judgment",
+"category": "word-choice",
+"text": "the caching layer earns its keep once the corpus grows"
+},
+{
+"src": "CB",
+"src_id": "skill:mannered-prose",
+"name": "Mannered prose (figure instead of a plain statement)",
+"kind": "judgment",
+"category": "word-choice",
+"text": "This flag is the lever that moves everything downstream."
+},
+{
+"src": "CB",
+"src_id": "skill:transformation-crutch",
+"name": "Transformation crutch (unexplained relabeling)",
+"kind": "judgment",
+"category": "content",
+"text": "the concern turns into panic"
+},
+{
+"src": "CB",
+"src_id": "skill:transformation-crutch",
+"name": "Transformation crutch (unexplained relabeling)",
+"kind": "judgment",
+"category": "content",
+"text": "a feature turns into a strategy"
+},
+{
+"src": "CB",
+"src_id": "skill:transformation-crutch",
+"name": "Transformation crutch (unexplained relabeling)",
+"kind": "judgment",
+"category": "content",
+"text": "the risk becomes real"
+},
+{
+"src": "CB",
+"src_id": "skill:subjectless-fragments",
+"name": "Subjectless fragments and agentless passives",
+"kind": "judgment",
+"category": "voice",
+"text": "No configuration file needed."
+},
+{
+"src": "CB",
+"src_id": "skill:subjectless-fragments",
+"name": "Subjectless fragments and agentless passives",
+"kind": "judgment",
+"category": "voice",
+"text": "The results are preserved automatically."
+},
+{
+"src": "CB",
+"src_id": "skill:subjectless-fragments",
+"name": "Subjectless fragments and agentless passives",
+"kind": "judgment",
+"category": "voice",
+"text": "Support for nested queries was added."
+},
+{
+"src": "CB",
+"src_id": "skill:false-agency",
+"name": "False agency (obscured decision-maker)",
+"kind": "judgment",
+"category": "voice",
+"text": "The decision emerged after the offsite"
+},
+{
+"src": "CB",
+"src_id": "skill:synonym-cycling",
+"name": "Synonym cycling",
+"kind": "judgment",
+"category": "word-choice",
+"text": "developers… engineers… practitioners… builders"
+},
+{
+"src": "CB",
+"src_id": "skill:notability-name-dropping",
+"name": "Notability name-dropping and historical analogy stacking",
+"kind": "judgment",
+"category": "authority",
+"text": "cited in The New York Times, BBC, Financial Times, and The Hindu"
+},
+{
+"src": "CB",
+"src_id": "skill:notability-name-dropping",
+"name": "Notability name-dropping and historical analogy stacking",
+"kind": "judgment",
+"category": "authority",
+"text": "like the printing press, the telegraph, and the internet before it"
+},
+{
+"src": "CB",
+"src_id": "skill:vague-third-party-validation",
+"name": "Vague third-party validation",
+"kind": "judgment",
+"category": "authority",
+"text": "independent testing confirms"
+},
+{
+"src": "CB",
+"src_id": "skill:vague-third-party-validation",
+"name": "Vague third-party validation",
+"kind": "judgment",
+"category": "authority",
+"text": "third-party benchmarks show we lead"
+},
+{
+"src": "CB",
+"src_id": "skill:vague-third-party-validation",
+"name": "Vague third-party validation",
+"kind": "judgment",
+"category": "authority",
+"text": "analysts agree"
+},
+{
+"src": "CB",
+"src_id": "skill:false-ranges",
+"name": "False ranges",
+"kind": "judgment",
+"category": "content",
+"text": "from the Big Bang to dark matter"
+},
+{
+"src": "CB",
+"src_id": "skill:false-ranges",
+"name": "False ranges",
+"kind": "judgment",
+"category": "content",
+"text": "from ancient civilizations to modern startups"
+},
+{
+"src": "CB",
+"src_id": "skill:inline-header-lists",
+"name": "Inline-header lists (label repeats itself)",
+"kind": "judgment",
+"category": "formatting",
+"text": "**Performance:** Performance improved by..."
+},
+{
+"src": "CB",
+"src_id": "skill:list-label-periods",
+"name": "List-label periods",
+"kind": "judgment",
+"category": "punctuation",
+"text": "- **Intros.** Years of conferences and operator network."
+},
+{
+"src": "CB",
+"src_id": "skill:hyphenated-modifier-stacking",
+"name": "Hyphenated modifier stacking",
+"kind": "judgment",
+"category": "word-choice",
+"text": "a high-quality, well-architected, future-proof solution"
+},
+{
+"src": "CB",
+"src_id": "skill:speculative-gap-filling",
+"name": "Speculative gap-filling",
+"kind": "judgment",
+"category": "content",
+"text": "maintains a relatively low public profile"
+},
+{
+"src": "CB",
+"src_id": "skill:speculative-gap-filling",
+"name": "Speculative gap-filling",
+"kind": "judgment",
+"category": "content",
+"text": "is believed to have"
+},
+{
+"src": "CB",
+"src_id": "skill:speculative-gap-filling",
+"name": "Speculative gap-filling",
+"kind": "judgment",
+"category": "content",
+"text": "likely began his career in"
+},
+{
+"src": "CB",
+"src_id": "skill:infomercial-hooks",
+"name": "Infomercial engagement hooks and fake-candid openers",
+"kind": "judgment",
+"category": "rhythm",
+"text": "The catch? It only works on weekends."
+},
+{
+"src": "CB",
+"src_id": "skill:infomercial-hooks",
+"name": "Infomercial engagement hooks and fake-candid openers",
+"kind": "judgment",
+"category": "rhythm",
+"text": "Plot twist:"
+},
+{
+"src": "CB",
+"src_id": "skill:infomercial-hooks",
+"name": "Infomercial engagement hooks and fake-candid openers",
+"kind": "judgment",
+"category": "rhythm",
+"text": "Real talk:"
+},
+{
+"src": "CB",
+"src_id": "skill:numbered-list-inflation",
+"name": "Numbered list inflation",
+"kind": "judgment",
+"category": "structure",
+"text": "Three key takeaways"
+},
+{
+"src": "CB",
+"src_id": "skill:numbered-list-inflation",
+"name": "Numbered list inflation",
+"kind": "judgment",
+"category": "structure",
+"text": "Five things to know"
+},
+{
+"src": "CB",
+"src_id": "skill:numbered-list-inflation",
+"name": "Numbered list inflation",
+"kind": "judgment",
+"category": "structure",
+"text": "Here are the top seven"
+},
+{
+"src": "CB",
+"src_id": "skill:narrated-candor",
+"name": "Narrated candor",
+"kind": "judgment",
+"category": "voice",
+"text": "I want to be upfront:"
+},
+{
+"src": "CB",
+"src_id": "skill:narrated-candor",
+"name": "Narrated candor",
+"kind": "judgment",
+"category": "voice",
+"text": "To be fully transparent:"
+},
+{
+"src": "CB",
+"src_id": "skill:narrated-candor",
+"name": "Narrated candor",
+"kind": "judgment",
+"category": "voice",
+"text": "Two caveats I would rather flag than let you discover later:"
+},
+{
+"src": "CB",
+"src_id": "skill:acknowledgment-loops",
+"name": "Acknowledgment loops (restating the prompt)",
+"kind": "judgment",
+"category": "chat-residue",
+"text": "You're asking about"
+},
+{
+"src": "CB",
+"src_id": "skill:acknowledgment-loops",
+"name": "Acknowledgment loops (restating the prompt)",
+"kind": "judgment",
+"category": "chat-residue",
+"text": "To answer your question"
+},
+{
+"src": "CB",
+"src_id": "skill:acknowledgment-loops",
+"name": "Acknowledgment loops (restating the prompt)",
+"kind": "judgment",
+"category": "chat-residue",
+"text": "That's a great question. The..."
+},
+{
+"src": "CB",
+"src_id": "skill:self-labeling-significance",
+"name": "Self-labeling significance",
+"kind": "judgment",
+"category": "inflation",
+"text": "That last move is the contrarian one"
+},
+{
+"src": "CB",
+"src_id": "skill:self-labeling-significance",
+"name": "Self-labeling significance",
+"kind": "judgment",
+"category": "inflation",
+"text": "This is the interesting part"
+},
+{
+"src": "CB",
+"src_id": "skill:self-labeling-significance",
+"name": "Self-labeling significance",
+"kind": "judgment",
+"category": "inflation",
+"text": "Here's where it gets clever"
+},
+{
+"src": "CB",
+"src_id": "skill:recap-flattery-opener",
+"name": "Recap-flattery opener",
+"kind": "judgment",
+"category": "chat-residue",
+"text": "Thanks for all the legwork here — the migration script and the rollback plan you worked through are what made this possible."
+},
+{
+"src": "CB",
+"src_id": "skill:formulaic-section-headers",
+"name": "Formulaic section headers",
+"kind": "wordlist",
+"category": "formatting",
+"text": "Overview"
+},
+{
+"src": "CB",
+"src_id": "skill:formulaic-section-headers",
+"name": "Formulaic section headers",
+"kind": "wordlist",
+"category": "formatting",
+"text": "Key Points"
+},
+{
+"src": "CB",
+"src_id": "skill:fragmented-headers",
+"name": "Fragmented headers (warm-up line restating the heading)",
+"kind": "judgment",
+"category": "structure",
+"text": "\"## Performance\", then \"Speed matters.\""
+},
+{
+"src": "CB",
+"src_id": "skill:diff-anchored-writing",
+"name": "Diff-anchored writing",
+"kind": "judgment",
+"category": "content",
+"text": "This function was added to replace the previous approach of iterating through all items."
+},
+{
+"src": "CB",
+"src_id": "skill:stacked-rhetorical-questions",
+"name": "Stacked rhetorical questions",
+"kind": "judgment",
+"category": "rhythm",
+"text": "Do I know how it works? Where it breaks? Which corners it cut?"
+},
+{
+"src": "CB",
+"src_id": "skill:same-opener-runs",
+"name": "Same-opener sentence runs",
+"kind": "judgment",
+"category": "rhythm",
+"text": "Maybe nobody needed it. Maybe it solved the wrong problem. Maybe the timing was off."
+},
+{
+"src": "CB",
+"src_id": "skill:stranded-auxiliary-contrast",
+"name": "Stranded auxiliary contrast",
+"kind": "judgment",
+"category": "rhythm",
+"text": "The tool died; the data didn't."
+},
+{
+"src": "CB",
+"src_id": "skill:stranded-auxiliary-contrast",
+"name": "Stranded auxiliary contrast",
+"kind": "judgment",
+"category": "rhythm",
+"text": "Reading mostly passed. Writing didn't."
+},
+{
+"src": "CB",
+"src_id": "skill:colon-into-triple",
+"name": "Colon into a triple",
+"kind": "judgment",
+"category": "structure",
+"text": "separate ports, processes, and local state."
+},
+{
+"src": "CB",
+"src_id": "skill:staccato-drama",
+"name": "Manufactured punchlines and staccato drama",
+"kind": "judgment",
+"category": "rhythm",
+"text": "It had no preference for symmetry. No aesthetic prior. No nostalgia for human taste. The old rules were gone."
+},
+{
+"src": "CB",
+"src_id": "skill:repeated-empty-concessions",
+"name": "Repeated empty concessions",
+"kind": "judgment",
+"category": "rhythm",
+"text": "Not always. Not perfectly."
+},
+{
+"src": "CB",
+"src_id": "skill:repeated-setup-reversal",
+"name": "Repeated setup/reversal punchlines",
+"kind": "judgment",
+"category": "rhythm",
+"text": "We planned for every failure mode. Except the one that happened."
+},
+{
+"src": "CB",
+"src_id": "skill:repeated-setup-reversal",
+"name": "Repeated setup/reversal punchlines",
+"kind": "judgment",
+"category": "rhythm",
+"text": "The migration went smoothly, which is how we knew something was wrong."
+},
+{
+"src": "CB",
+"src_id": "skill:emoji-in-headers",
+"name": "Emoji in headers",
+"kind": "regex",
+"category": "formatting",
+"text": "## 🚀 What This Means"
+},
+{
+"src": "CB",
+"src_id": "skill:hollow-actually-real",
+"name": "Context-dependent hollow intensifiers (\"actually\", \"real\")",
+"kind": "judgment",
+"category": "filler",
+"text": "This actually makes the process simpler."
+},
+{
+"src": "CB",
+"src_id": "skill:hollow-actually-real",
+"name": "Context-dependent hollow intensifiers (\"actually\", \"real\")",
+"kind": "judgment",
+"category": "filler",
+"text": "a real improvement"
+},
+{
+"src": "CB",
+"src_id": "skill:vague-endorsement-worth",
+"name": "Vague endorsement (\"worth [verb]ing\")",
+"kind": "wordlist",
+"category": "filler",
+"text": "worth reading"
+},
+{
+"src": "CB",
+"src_id": "skill:vague-endorsement-worth",
+"name": "Vague endorsement (\"worth [verb]ing\")",
+"kind": "wordlist",
+"category": "filler",
+"text": "worth a look"
+},
+{
+"src": "CB",
+"src_id": "skill:vague-endorsement-worth",
+"name": "Vague endorsement (\"worth [verb]ing\")",
+"kind": "wordlist",
+"category": "filler",
+"text": "worth checking out"
+},
+{
+"src": "CB",
+"src_id": "skill:negation-judgment-forms",
+"name": "Negation forms left to judgment (split-sentence, countdown, tailing negation, bare \"rather than\" / \"X, not Y\")",
+"kind": "judgment",
+"category": "structure",
+"text": "The headline isn't the speed. The real story is Y."
+},
+{
+"src": "CB",
+"src_id": "skill:negation-judgment-forms",
+"name": "Negation forms left to judgment (split-sentence, countdown, tailing negation, bare \"rather than\" / \"X, not Y\")",
+"kind": "judgment",
+"category": "structure",
+"text": "It's not the price. It's not the features. It's the trust."
+},
+{
+"src": "CB",
+"src_id": "skill:negation-judgment-forms",
+"name": "Negation forms left to judgment (split-sentence, countdown, tailing negation, bare \"rather than\" / \"X, not Y\")",
+"kind": "judgment",
+"category": "structure",
+"text": "The options come from the selected item, no guessing."
+},
+{
+"src": "CB",
+"src_id": "skill:reader-steering-frames",
+"name": "Reader-steering frames (\"Here's what's interesting\")",
+"kind": "wordlist",
+"category": "filler",
+"text": "Here's what's interesting"
+},
+{
+"src": "CB",
+"src_id": "skill:reader-steering-frames",
+"name": "Reader-steering frames (\"Here's what's interesting\")",
+"kind": "wordlist",
+"category": "filler",
+"text": "Here's what caught my eye"
+},
+{
+"src": "CB",
+"src_id": "skill:reader-steering-frames",
+"name": "Reader-steering frames (\"Here's what's interesting\")",
+"kind": "wordlist",
+"category": "filler",
+"text": "Here's what stood out"
+},
+{
+"src": "CB",
+"src_id": "skill:persuasive-authority-tropes",
+"name": "Persuasive-authority tropes",
+"kind": "wordlist",
+"category": "authority",
+"text": "the real question is"
+},
+{
+"src": "CB",
+"src_id": "skill:persuasive-authority-tropes",
+"name": "Persuasive-authority tropes",
+"kind": "wordlist",
+"category": "authority",
+"text": "make no mistake"
+},
+{
+"src": "CB",
+"src_id": "skill:persuasive-authority-tropes",
+"name": "Persuasive-authority tropes",
+"kind": "wordlist",
+"category": "authority",
+"text": "the truth is"
+},
+{
+"src": "CB",
+"src_id": "skill:consequence-free-explanation",
+"name": "Consequence-free \"This matters because\"",
+"kind": "judgment",
+"category": "filler",
+"text": "This matters because it is important."
+},
+{
+"src": "CB",
+"src_id": "skill:source-availability-hedges",
+"name": "Source-availability hedges (cutoff disclaimer, uncovered by the detector)",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "While specific details are limited based on available information"
+},
+{
+"src": "CB",
+"src_id": "skill:source-availability-hedges",
+"name": "Source-availability hedges (cutoff disclaimer, uncovered by the detector)",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "is not widely documented"
+},
+{
+"src": "CB",
+"src_id": "skill:source-availability-hedges",
+"name": "Source-availability hedges (cutoff disclaimer, uncovered by the detector)",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "in the available sources"
+},
+{
+"src": "CB",
+"src_id": "skill:novelty-coined-claims",
+"name": "Novelty claims (\"coined the phrase\", \"introduced a term\")",
+"kind": "judgment",
+"category": "inflation",
+"text": "He introduced a term"
+},
+{
+"src": "CB",
+"src_id": "skill:novelty-coined-claims",
+"name": "Novelty claims (\"coined the phrase\", \"introduced a term\")",
+"kind": "judgment",
+"category": "inflation",
+"text": "She coined the phrase"
+},
+{
+"src": "CB",
+"src_id": "skill:invented-labels",
+"name": "Invented labels and undefined compound labels",
+"kind": "judgment",
+"category": "word-choice",
+"text": "the supervision paradox"
+},
+{
+"src": "CB",
+"src_id": "skill:invented-labels",
+"name": "Invented labels and undefined compound labels",
+"kind": "judgment",
+"category": "word-choice",
+"text": "a coordination tax"
+},
+{
+"src": "CB",
+"src_id": "skill:invented-labels",
+"name": "Invented labels and undefined compound labels",
+"kind": "judgment",
+"category": "word-choice",
+"text": "run the exact-head checks before merging"
+},
+{
+"src": "CB",
+"src_id": "skill:launch-intro-judgment",
+"name": "Launch-copy intros left to judgment (\"Enter X.\", \"Say hello to X\")",
+"kind": "judgment",
+"category": "structure",
+"text": "Enter Flowdesk."
+},
+{
+"src": "CB",
+"src_id": "skill:launch-intro-judgment",
+"name": "Launch-copy intros left to judgment (\"Enter X.\", \"Say hello to X\")",
+"kind": "judgment",
+"category": "structure",
+"text": "Say hello to Flowdesk"
+},
+{
+"src": "CB",
+"src_id": "skill:fake-casual-judgment",
+"name": "Fake-casual register devices left to judgment",
+"kind": "judgment",
+"category": "voice",
+"text": "Is it fast? Yes. Is it cheap? Also yes."
+},
+{
+"src": "CB",
+"src_id": "skill:fake-casual-judgment",
+"name": "Fake-casual register devices left to judgment",
+"kind": "judgment",
+"category": "voice",
+"text": "because of course it does"
+},
+{
+"src": "CB",
+"src_id": "skill:lingering-attention-bare",
+"name": "Bare \"I keep coming back to X\"",
+"kind": "judgment",
+"category": "voice",
+"text": "I keep coming back to X"
+},
+{
+"src": "CB",
+"src_id": "skill:crowd-teaser",
+"name": "Crowd teaser form (invented lagging crowd without \"while\")",
+"kind": "judgment",
+"category": "inflation",
+"text": "the call most leaders still won't make"
+},
+{
+"src": "CB",
+"src_id": "skill:crowd-teaser",
+"name": "Crowd teaser form (invented lagging crowd without \"while\")",
+"kind": "judgment",
+"category": "inflation",
+"text": "the move most founders are too scared to make"
+},
+{
+"src": "CB",
+"src_id": "skill:cold-outreach-flattery",
+"name": "Cold-outreach flattery asks",
+"kind": "judgment",
+"category": "chat-residue",
+"text": "I'd value your take on this"
+},
+{
+"src": "CB",
+"src_id": "skill:cold-outreach-flattery",
+"name": "Cold-outreach flattery asks",
+"kind": "judgment",
+"category": "chat-residue",
+"text": "I'd love your perspective"
+},
+{
+"src": "CB",
+"src_id": "skill:cold-outreach-flattery",
+"name": "Cold-outreach flattery asks",
+"kind": "judgment",
+"category": "chat-residue",
+"text": "Curious to hear your thoughts"
+},
+{
+"src": "CB",
+"src_id": "skill:moral-adjective-category-errors",
+"name": "Moral-adjective category errors",
+"kind": "judgment",
+"category": "word-choice",
+"text": "An honest shape"
+},
+{
+"src": "CB",
+"src_id": "skill:moral-adjective-category-errors",
+"name": "Moral-adjective category errors",
+"kind": "judgment",
+"category": "word-choice",
+"text": "described honestly"
+},
+{
+"src": "CB",
+"src_id": "skill:moral-adjective-category-errors",
+"name": "Moral-adjective category errors",
+"kind": "judgment",
+"category": "word-choice",
+"text": "flagged honestly"
+},
+{
+"src": "CB",
+"src_id": "skill:ontological-slop-universal-quantifiers",
+"name": "Ontological slop on assumptions and gratuitous universal quantifiers",
+"kind": "judgment",
+"category": "content",
+"text": "The assumption stops being true."
+},
+{
+"src": "CB",
+"src_id": "skill:ontological-slop-universal-quantifiers",
+"name": "Ontological slop on assumptions and gratuitous universal quantifiers",
+"kind": "judgment",
+"category": "content",
+"text": "Taught in every first-year biochemistry course"
+},
+{
+"src": "CB",
+"src_id": "skill:invented-contrast-pair",
+"name": "Invented contrast-pair mirroring",
+"kind": "judgment",
+"category": "structure",
+"text": "False precision rather than genuine accuracy"
+},
+{
+"src": "CB",
+"src_id": "skill:performed-insight-judgment",
+"name": "Performed-insight forms left to judgment",
+"kind": "judgment",
+"category": "inflation",
+"text": "the punchline is"
+},
+{
+"src": "CB",
+"src_id": "skill:performed-insight-judgment",
+"name": "Performed-insight forms left to judgment",
+"kind": "judgment",
+"category": "inflation",
+"text": "worth naming"
+},
+{
+"src": "CB",
+"src_id": "skill:performed-insight-judgment",
+"name": "Performed-insight forms left to judgment",
+"kind": "judgment",
+"category": "inflation",
+"text": "X is dead; long live X"
+},
+{
+"src": "CB",
+"src_id": "skill:batteries-included",
+"name": "\"batteries included\" (dev-blog slogan, judgment)",
+"kind": "judgment",
+"category": "inflation",
+"text": "batteries included"
+},
+{
+"src": "CB",
+"src_id": "skill:superficial-ing-strings",
+"name": "Superficial -ing analysis strings and meaning-telling glosses",
+"kind": "judgment",
+"category": "content",
+"text": "symbolizing the region's commitment to progress, reflecting decades of investment, and showcasing a new era of collaboration"
+},
+{
+"src": "CB",
+"src_id": "skill:superficial-ing-strings",
+"name": "Superficial -ing analysis strings and meaning-telling glosses",
+"kind": "judgment",
+"category": "content",
+"text": "this represents a broader shift"
+},
+{
+"src": "CB",
+"src_id": "skill:superficial-ing-strings",
+"name": "Superficial -ing analysis strings and meaning-telling glosses",
+"kind": "judgment",
+"category": "content",
+"text": "it speaks to a larger trend in the industry"
+},
+{
+"src": "CB",
+"src_id": "skill:promotional-language",
+"name": "Promotional language (beyond the Tier 1 words)",
+"kind": "judgment",
+"category": "inflation",
+"text": "nestled within the breathtaking foothills"
+},
+{
+"src": "CB",
+"src_id": "skill:promotional-language",
+"name": "Promotional language (beyond the Tier 1 words)",
+"kind": "judgment",
+"category": "inflation",
+"text": "a vibrant hub of innovation"
+},
+{
+"src": "CB",
+"src_id": "skill:promotional-language",
+"name": "Promotional language (beyond the Tier 1 words)",
+"kind": "judgment",
+"category": "inflation",
+"text": "a thriving ecosystem"
+},
+{
+"src": "CB",
+"src_id": "skill:formulaic-challenges",
+"name": "Formulaic challenges (beyond \"despite challenges ... thrive\")",
+"kind": "judgment",
+"category": "filler",
+"text": "While facing headwinds, the organization remains resilient."
+},
+{
+"src": "CB",
+"src_id": "skill:copula-avoidance-uncovered",
+"name": "Copula avoidance verbs without a detector pattern",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "presents (inflated)"
+},
+{
+"src": "CB",
+"src_id": "skill:copula-avoidance-uncovered",
+"name": "Copula avoidance verbs without a detector pattern",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "represents"
+},
+{
+"src": "CB",
+"src_id": "skill:hit-differently",
+"name": "\"hit differently / hits different\"",
+"kind": "regex",
+"category": "voice",
+"text": "hit differently / hits different"
+},
+{
+"src": "CB",
+"src_id": "skill:keen-intensifier",
+"name": "\"keen\" (as intensifier)",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "keen (as intensifier)"
+},
+{
+"src": "CB",
+"src_id": "skill:domain-term-collision",
+"name": "Audience-fit domain-term collision (\"proof\" in cryptography writing)",
+"kind": "judgment",
+"category": "word-choice",
+"text": "The launch is our proof"
+},
+{
+"src": "CB",
+"src_id": "skill:domain-term-collision",
+"name": "Audience-fit domain-term collision (\"proof\" in cryptography writing)",
+"kind": "judgment",
+"category": "word-choice",
+"text": "This demo is our proof point"
+},
+{
+"src": "HD",
+"src_id": "rule1/banned-vocabulary",
+"name": "Banned vocabulary",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "This delve into the intricate tapestry underscores its pivotal role."
+},
+{
+"src": "HD",
+"src_id": "rule1/canned-phrases",
+"name": "Canned phrases",
+"kind": "wordlist",
+"category": "filler",
+"text": "In today's fast-paced world, our cutting-edge platform stands as a testament to innovation."
+},
+{
+"src": "HD",
+"src_id": "rule2/fake-significance",
+"name": "Fake significance / legacy / broader-trend padding",
+"kind": "wordlist",
+"category": "inflation",
+"text": "The library stands as a testament to the city's enduring commitment to learning."
+},
+{
+"src": "HD",
+"src_id": "rule3/present-participle-padding",
+"name": "Present-participle padding",
+"kind": "regex",
+"category": "content",
+"text": "The station opened in 1890, contributing to the region's growth."
+},
+{
+"src": "HD",
+"src_id": "rule3/present-participle-padding",
+"name": "Present-participle padding",
+"kind": "regex",
+"category": "content",
+"text": "…, enhancing its role as a dynamic hub,"
+},
+{
+"src": "HD",
+"src_id": "rule4/negative-parallelism",
+"name": "Negative parallelism",
+"kind": "regex",
+"category": "structure",
+"text": "It's not just a phone, it's a lifestyle."
+},
+{
+"src": "HD",
+"src_id": "rule4/negative-parallelism",
+"name": "Negative parallelism",
+"kind": "regex",
+"category": "structure",
+"text": "Not only fast but also reliable."
+},
+{
+"src": "HD",
+"src_id": "rule5/rule-of-three",
+"name": "Rule-of-three filler",
+"kind": "judgment",
+"category": "rhythm",
+"text": "Affordable, scalable, and future-proof."
+},
+{
+"src": "HD",
+"src_id": "rule5/rule-of-three",
+"name": "Rule-of-three filler",
+"kind": "judgment",
+"category": "rhythm",
+"text": "fast, reliable, and scalable"
+},
+{
+"src": "HD",
+"src_id": "rule6/em-dashes",
+"name": "Em dashes",
+"kind": "regex",
+"category": "punctuation",
+"text": "The tools you use — Slack, GitHub, Linear — sync automatically."
+},
+{
+"src": "HD",
+"src_id": "rule6/title-case-headings",
+"name": "Title Case In Headings",
+"kind": "regex",
+"category": "formatting",
+"text": "Title Case In Headings"
+},
+{
+"src": "HD",
+"src_id": "rule6/inline-header-lists",
+"name": "Inline-header vertical lists",
+"kind": "regex",
+"category": "formatting",
+"text": "**Standard Saws**: used for…"
+},
+{
+"src": "HD",
+"src_id": "rule7/promotional-tone",
+"name": "Promotional / puffery / press-release tone",
+"kind": "wordlist",
+"category": "inflation",
+"text": "Our cutting-edge platform is committed to delivering world-class, seamless experiences."
+},
+{
+"src": "HD",
+"src_id": "rule7/promotional-tone",
+"name": "Promotional / puffery / press-release tone",
+"kind": "wordlist",
+"category": "inflation",
+"text": "I wanted to reach out and underscore how excited we are to partner with you."
+},
+{
+"src": "HD",
+"src_id": "rule8/copula-avoidance",
+"name": "Avoidance of plain copulas",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "Gallery 825 serves as the association's exhibition space."
+},
+{
+"src": "HD",
+"src_id": "rule9/weasel-attribution",
+"name": "Weasel attribution",
+"kind": "wordlist",
+"category": "authority",
+"text": "Experts say the method is widely used."
+},
+{
+"src": "HD",
+"src_id": "tells/5-exaggerated-source-quantity",
+"name": "Exaggerated source quantity",
+"kind": "judgment",
+"category": "authority",
+"text": "such as X and Y"
+},
+{
+"src": "HD",
+"src_id": "rule9/media-coverage-lists",
+"name": "Notability padding: lists of media the subject appeared in",
+"kind": "judgment",
+"category": "authority",
+"text": "She has been profiled in major outlets"
+},
+{
+"src": "HD",
+"src_id": "rule9/active-social-media-presence",
+"name": "\"Active social media presence\"",
+"kind": "regex",
+"category": "authority",
+"text": "maintains an active social media presence"
+},
+{
+"src": "HD",
+"src_id": "rule9/active-social-media-presence",
+"name": "\"Active social media presence\"",
+"kind": "regex",
+"category": "authority",
+"text": "maintains a strong digital presence, particularly on Instagram."
+},
+{
+"src": "HD",
+"src_id": "rule10/hollow-conclusions",
+"name": "Hollow conclusions",
+"kind": "regex",
+"category": "structure",
+"text": "In conclusion, this tool offers many benefits and has a bright future ahead."
+},
+{
+"src": "HD",
+"src_id": "rule10/challenges-formula",
+"name": "\"Challenges\" formula and formula sections",
+"kind": "regex",
+"category": "structure",
+"text": "Despite its industrial prosperity, the town faces challenges typical of urban areas."
+},
+{
+"src": "HD",
+"src_id": "rule10/future-speculation",
+"name": "Future/potential speculation",
+"kind": "judgment",
+"category": "content",
+"text": "future investments could"
+},
+{
+"src": "HD",
+"src_id": "rule10/future-speculation",
+"name": "Future/potential speculation",
+"kind": "judgment",
+"category": "content",
+"text": "potential expansions might"
+},
+{
+"src": "HD",
+"src_id": "rule10/future-speculation",
+"name": "Future/potential speculation",
+"kind": "judgment",
+"category": "content",
+"text": "has shaped emerging policy discussions"
+},
+{
+"src": "HD",
+"src_id": "rule11/elegant-variation",
+"name": "Elegant variation (synonym cycling)",
+"kind": "judgment",
+"category": "word-choice",
+"text": "the author… the writer… the wordsmith"
+},
+{
+"src": "HD",
+"src_id": "tells/3-superficial-depth",
+"name": "Superficial depth",
+"kind": "judgment",
+"category": "content",
+"text": "broader implications,"
+},
+{
+"src": "HD",
+"src_id": "tells/3-superficial-depth",
+"name": "Superficial depth",
+"kind": "judgment",
+"category": "content",
+"text": "philosophical questions,"
+},
+{
+"src": "HD",
+"src_id": "tells/3-superficial-depth",
+"name": "Superficial depth",
+"kind": "judgment",
+"category": "content",
+"text": "what it means to…"
+},
+{
+"src": "HD",
+"src_id": "tells/9-historical-fading-tells",
+"name": "Historical / fading tells",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "As an AI, I…"
+},
+{
+"src": "HP",
+"src_id": "phrases/throat-clearing-openers",
+"name": "Throat-Clearing Openers",
+"kind": "wordlist",
+"category": "filler",
+"text": "Here's the thing: building products is hard."
+},
+{
+"src": "HP",
+"src_id": "phrases/throat-clearing-openers",
+"name": "Throat-Clearing Openers",
+"kind": "wordlist",
+"category": "filler",
+"text": "It turns out that most teams struggle with alignment."
+},
+{
+"src": "HP",
+"src_id": "phrases/emphasis-crutches",
+"name": "Emphasis Crutches",
+"kind": "wordlist",
+"category": "filler",
+"text": "Because people are complex. Let that sink in."
+},
+{
+"src": "HP",
+"src_id": "phrases/emphasis-crutches",
+"name": "Emphasis Crutches",
+"kind": "wordlist",
+"category": "filler",
+"text": "This matters because your competition isn't waiting."
+},
+{
+"src": "HP",
+"src_id": "phrases/business-jargon",
+"name": "Business Jargon",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "In today's fast-paced landscape, we need to lean into discomfort and navigate uncertainty with clarity."
+},
+{
+"src": "HP",
+"src_id": "phrases/filler-phrases",
+"name": "Filler phrases (\"Also cut these filler phrases\")",
+"kind": "wordlist",
+"category": "filler",
+"text": "In today's fast-paced landscape, we need to lean into discomfort and navigate uncertainty with clarity."
+},
+{
+"src": "HP",
+"src_id": "phrases/vague-declaratives",
+"name": "Vague Declaratives",
+"kind": "wordlist",
+"category": "content",
+"text": "The reasons are structural"
+},
+{
+"src": "HP",
+"src_id": "phrases/vague-declaratives",
+"name": "Vague Declaratives",
+"kind": "wordlist",
+"category": "content",
+"text": "The implications are significant"
+},
+{
+"src": "HP",
+"src_id": "structures/binary-contrasts",
+"name": "Binary Contrasts",
+"kind": "regex",
+"category": "structure",
+"text": "Not because the technology is complex. Because people are complex."
+},
+{
+"src": "HP",
+"src_id": "structures/binary-contrasts",
+"name": "Binary Contrasts",
+"kind": "regex",
+"category": "structure",
+"text": "The answer isn't X. It's Y."
+},
+{
+"src": "HP",
+"src_id": "structures/binary-contrasts",
+"name": "Binary Contrasts",
+"kind": "regex",
+"category": "structure",
+"text": "stops being X and starts being Y"
+},
+{
+"src": "HP",
+"src_id": "structures/negative-listing",
+"name": "Negative Listing",
+"kind": "regex",
+"category": "structure",
+"text": "Not a X... Not a Y... A Z."
+},
+{
+"src": "HP",
+"src_id": "structures/negative-listing",
+"name": "Negative Listing",
+"kind": "regex",
+"category": "structure",
+"text": "It wasn't X. It wasn't Y. It was Z."
+},
+{
+"src": "HP",
+"src_id": "structures/dramatic-fragmentation",
+"name": "Dramatic Fragmentation",
+"kind": "regex",
+"category": "rhythm",
+"text": "Speed. Quality. Cost. You can only pick two. That's it. That's the tradeoff."
+},
+{
+"src": "HP",
+"src_id": "structures/rhetorical-setups",
+"name": "Rhetorical Setups",
+"kind": "regex",
+"category": "structure",
+"text": "What if I told you that the best teams don't optimize for productivity? Here's what I mean: they optimize for learning. Think about it."
+},
+{
+"src": "HP",
+"src_id": "structures/rhetorical-setups",
+"name": "Rhetorical Setups",
+"kind": "regex",
+"category": "structure",
+"text": "And that's okay."
+},
+{
+"src": "HP",
+"src_id": "structures/formulaic-by-the-time",
+"name": "Formulaic Constructions: \"By the time X, I was Y.\"",
+"kind": "regex",
+"category": "structure",
+"text": "By the time X, I was Y."
+},
+{
+"src": "HP",
+"src_id": "structures/formulaic-x-that-isnt-y",
+"name": "Formulaic Constructions: \"X that isn't Y\"",
+"kind": "regex",
+"category": "structure",
+"text": "X that isn't Y"
+},
+{
+"src": "HP",
+"src_id": "structures/false-agency",
+"name": "False Agency",
+"kind": "judgment",
+"category": "voice",
+"text": "a complaint becomes a fix"
+},
+{
+"src": "HP",
+"src_id": "structures/false-agency",
+"name": "False Agency",
+"kind": "judgment",
+"category": "voice",
+"text": "the decision emerges"
+},
+{
+"src": "HP",
+"src_id": "structures/false-agency",
+"name": "False Agency",
+"kind": "judgment",
+"category": "voice",
+"text": "the data tells us"
+},
+{
+"src": "HP",
+"src_id": "structures/narrator-from-a-distance",
+"name": "Narrator-from-a-Distance",
+"kind": "judgment",
+"category": "voice",
+"text": "Nobody designed this."
+},
+{
+"src": "HP",
+"src_id": "structures/narrator-from-a-distance",
+"name": "Narrator-from-a-Distance",
+"kind": "judgment",
+"category": "voice",
+"text": "This happens because..."
+},
+{
+"src": "HP",
+"src_id": "structures/narrator-from-a-distance",
+"name": "Narrator-from-a-Distance",
+"kind": "judgment",
+"category": "voice",
+"text": "People tend to..."
+},
+{
+"src": "HP",
+"src_id": "structures/passive-voice",
+"name": "Passive Voice",
+"kind": "judgment",
+"category": "voice",
+"text": "X was created"
+},
+{
+"src": "HP",
+"src_id": "structures/passive-voice",
+"name": "Passive Voice",
+"kind": "judgment",
+"category": "voice",
+"text": "It is believed that"
+},
+{
+"src": "HP",
+"src_id": "structures/passive-voice",
+"name": "Passive Voice",
+"kind": "judgment",
+"category": "voice",
+"text": "Mistakes were made"
+},
+{
+"src": "HP",
+"src_id": "structures/wh-sentence-starters",
+"name": "Sentence Starters to Avoid: Wh- words",
+"kind": "regex",
+"category": "structure",
+"text": "What makes this hard is..."
+},
+{
+"src": "HP",
+"src_id": "structures/hedging-as-reassurance",
+"name": "\"Not always. Not perfectly.\" (hedging disguised as reassurance)",
+"kind": "regex",
+"category": "hedging",
+"text": "Not always. Not perfectly."
+},
+{
+"src": "JP",
+"src_id": "pass1/repeated-callouts",
+"name": "Repeated callout patterns",
+"kind": "regex",
+"category": "structure",
+"text": "What this means for you:"
+},
+{
+"src": "JP",
+"src_id": "pass1/repeated-callouts",
+"name": "Repeated callout patterns",
+"kind": "regex",
+"category": "structure",
+"text": "The takeaway:"
+},
+{
+"src": "JP",
+"src_id": "pass1/repeated-callouts",
+"name": "Repeated callout patterns",
+"kind": "regex",
+"category": "structure",
+"text": "Why it matters:"
+},
+{
+"src": "JP",
+"src_id": "pass1/challenges-future-outlook-formula",
+"name": "\"Despite... faces challenges\" loops and \"Future Outlook\" endings",
+"kind": "regex",
+"category": "structure",
+"text": "Despite its industrial prosperity, Korattur faces challenges typical of urban areas, including traffic congestion and water scarcity."
+},
+{
+"src": "JP",
+"src_id": "ai-tells/tricolon-close",
+"name": "The Tricolon Close",
+"kind": "judgment",
+"category": "structure",
+"text": "Start building, start learning, start growing."
+},
+{
+"src": "JP",
+"src_id": "ai-tells/balanced-conclusion",
+"name": "The Balanced Conclusion",
+"kind": "judgment",
+"category": "structure",
+"text": "The gap between X and Y is widening. The good news: [positive]. The challenge: [negative]. [Inspiring closer.]"
+},
+{
+"src": "JP",
+"src_id": "pass2/significance-inflation",
+"name": "Significance inflation",
+"kind": "wordlist",
+"category": "inflation",
+"text": "The Statistical Institute of Catalonia was officially established in 1989, marking a pivotal moment in the evolution of regional statistics in Spain."
+},
+{
+"src": "JP",
+"src_id": "pass2/promotional-language",
+"name": "Promotional language",
+"kind": "wordlist",
+"category": "inflation",
+"text": "these groundbreaking tools -- nestled at the intersection of research and practice"
+},
+{
+"src": "JP",
+"src_id": "pass3/tier1-vocabulary",
+"name": "AI vocabulary, Tier 1 (immediate red flags)",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "In today's rapidly evolving technological landscape"
+},
+{
+"src": "JP",
+"src_id": "pass3/tier1-vocabulary",
+"name": "AI vocabulary, Tier 1 (immediate red flags)",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "An enduring testament to Italian colonial influence is the widespread adoption of pasta in the local culinary landscape, showcasing how these dishes have integrated into the traditional diet."
+},
+{
+"src": "JP",
+"src_id": "pass3/tier2-vocabulary",
+"name": "AI vocabulary, Tier 2 (suspicious in clusters)",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "delivering seamless, intuitive, and powerful experiences to users"
+},
+{
+"src": "JP",
+"src_id": "pass4/copula-avoidance",
+"name": "Copula avoidance",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "Gallery 825 serves as LAAA's exhibition space. The gallery features four rooms and boasts 3,000 square feet."
+},
+{
+"src": "JP",
+"src_id": "pass4/superficial-ing-analyses",
+"name": "Superficial -ing analyses",
+"kind": "wordlist",
+"category": "content",
+"text": "showcases how AI can contribute to better outcomes, highlighting the intricate interplay between automation and human judgment"
+},
+{
+"src": "JP",
+"src_id": "pass4/superficial-ing-analyses",
+"name": "Superficial -ing analyses",
+"kind": "wordlist",
+"category": "content",
+"text": "highlighting the importance of..."
+},
+{
+"src": "JP",
+"src_id": "pass4/superficial-ing-analyses",
+"name": "Superficial -ing analyses",
+"kind": "wordlist",
+"category": "content",
+"text": "fostering a sense of..."
+},
+{
+"src": "JP",
+"src_id": "pass4/negative-parallelisms",
+"name": "Negative parallelisms",
+"kind": "regex",
+"category": "structure",
+"text": "It's not just about autocomplete; it's about unlocking creativity at scale"
+},
+{
+"src": "JP",
+"src_id": "pass4/rule-of-three",
+"name": "Rule of three overuse",
+"kind": "judgment",
+"category": "rhythm",
+"text": "innovation, inspiration, and insights."
+},
+{
+"src": "JP",
+"src_id": "pass4/synonym-cycling",
+"name": "Synonym cycling (elegant variation)",
+"kind": "judgment",
+"category": "word-choice",
+"text": "protagonist... main character... central figure... hero"
+},
+{
+"src": "JP",
+"src_id": "pass4/false-ranges",
+"name": "False ranges",
+"kind": "judgment",
+"category": "content",
+"text": "Our journey has taken us from the singularity of the Big Bang to the grand cosmic web"
+},
+{
+"src": "JP",
+"src_id": "pass5/em-dash-overuse",
+"name": "Em dash overuse",
+"kind": "regex",
+"category": "punctuation",
+"text": "the system -- designed to handle millions of requests -- struggled under load"
+},
+{
+"src": "JP",
+"src_id": "pass5/inline-header-lists",
+"name": "Inline-header lists",
+"kind": "regex",
+"category": "formatting",
+"text": "- **User Experience:** The user experience has been improved."
+},
+{
+"src": "JP",
+"src_id": "pass6/hedging",
+"name": "Hedging",
+"kind": "wordlist",
+"category": "hedging",
+"text": "could potentially possibly be argued that... might have some"
+},
+{
+"src": "JP",
+"src_id": "pass6/hedging",
+"name": "Hedging",
+"kind": "wordlist",
+"category": "hedging",
+"text": "While there are certainly challenges..."
+},
+{
+"src": "JP",
+"src_id": "pass6/filler-phrases",
+"name": "Filler phrases (wordy constructions)",
+"kind": "wordlist",
+"category": "filler",
+"text": "In order to achieve this goal"
+},
+{
+"src": "JP",
+"src_id": "pass6/filler-phrases",
+"name": "Filler phrases (wordy constructions)",
+"kind": "wordlist",
+"category": "filler",
+"text": "The system has the ability to"
+},
+{
+"src": "JP",
+"src_id": "pass6/filler-phrases",
+"name": "Filler phrases (wordy constructions)",
+"kind": "wordlist",
+"category": "filler",
+"text": "It is important to note that the data shows"
+},
+{
+"src": "JP",
+"src_id": "pass6/vague-attributions",
+"name": "Vague attributions",
+"kind": "wordlist",
+"category": "authority",
+"text": "Experts believe it plays a crucial role in the regional ecosystem."
+},
+{
+"src": "JP",
+"src_id": "pass6/chatbot-artifacts",
+"name": "Chatbot artifacts",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "Great question! Here is an essay on this topic. I hope this helps!"
+},
+{
+"src": "JP",
+"src_id": "pass6/chatbot-artifacts",
+"name": "Chatbot artifacts",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "Let me know if you'd like me to expand on any section!"
+},
+{
+"src": "JP",
+"src_id": "pass6/knowledge-cutoff-disclaimers",
+"name": "Knowledge-cutoff disclaimers",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "While specific details are limited based on available information"
+},
+{
+"src": "JP",
+"src_id": "pass6/sycophantic-tone",
+"name": "Sycophantic tone",
+"kind": "regex",
+"category": "chat-residue",
+"text": "Great question! You're absolutely right that this is a complex topic."
+},
+{
+"src": "JP",
+"src_id": "pass6/generic-positive-conclusions",
+"name": "Generic positive conclusions / AI closers",
+"kind": "wordlist",
+"category": "structure",
+"text": "In conclusion, the future looks bright. Exciting times lie ahead as we continue this journey toward excellence."
+},
+{
+"src": "JP",
+"src_id": "pass7/connective-tissue",
+"name": "AI's favorite transitions (connective tissue)",
+"kind": "wordlist",
+"category": "filler",
+"text": "Additionally, the ability to generate documentation, tests, and refactors"
+},
+{
+"src": "JP",
+"src_id": "pass8/soulless-writing",
+"name": "Soulless writing / no personality",
+"kind": "judgment",
+"category": "voice",
+"text": "The experiment produced interesting results. The agents generated 3 million lines of code."
+},
+{
+"src": "JP",
+"src_id": "ai-tells/too-positive",
+"name": "Too Positive",
+"kind": "judgment",
+"category": "voice",
+"text": "Exciting developments"
+},
+{
+"src": "JP",
+"src_id": "ai-tells/too-positive",
+"name": "Too Positive",
+"kind": "judgment",
+"category": "voice",
+"text": "tremendous opportunity"
+},
+{
+"src": "JP",
+"src_id": "ai-tells/too-positive",
+"name": "Too Positive",
+"kind": "judgment",
+"category": "voice",
+"text": "bright future"
+},
+{
+"src": "KH",
+"src_id": "phrases/throat-clearing-openers",
+"name": "Throat-Clearing Openers",
+"kind": "wordlist",
+"category": "filler",
+"text": "Here's the thing: building products is hard."
+},
+{
+"src": "KH",
+"src_id": "phrases/throat-clearing-openers",
+"name": "Throat-Clearing Openers",
+"kind": "wordlist",
+"category": "filler",
+"text": "It turns out that most teams struggle with alignment."
+},
+{
+"src": "KH",
+"src_id": "clinerules/conversational-openers",
+"name": "Conversational throat-clearing openers (.clinerules)",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "Certainly! Here is..."
+},
+{
+"src": "KH",
+"src_id": "phrases/emphasis-crutches",
+"name": "Emphasis Crutches",
+"kind": "wordlist",
+"category": "filler",
+"text": "Because people are complex. Let that sink in."
+},
+{
+"src": "KH",
+"src_id": "phrases/emphasis-crutches",
+"name": "Emphasis Crutches",
+"kind": "wordlist",
+"category": "filler",
+"text": "This matters because your competition isn't waiting."
+},
+{
+"src": "KH",
+"src_id": "phrases/metaphorical-and-analogical-openers",
+"name": "Metaphorical and Analogical Openers",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "Think of our authentication gateway as a bouncer at an exclusive nightclub."
+},
+{
+"src": "KH",
+"src_id": "phrases/business-jargon",
+"name": "Business Jargon",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "In today's fast-paced landscape, we need to lean into discomfort and navigate uncertainty with clarity."
+},
+{
+"src": "KH",
+"src_id": "phrases/filler-phrases",
+"name": "Filler phrases (\"Also cut these filler phrases\")",
+"kind": "wordlist",
+"category": "filler",
+"text": "In today's fast-paced landscape, we need to lean into discomfort and navigate uncertainty with clarity."
+},
+{
+"src": "KH",
+"src_id": "phrases/vague-declaratives",
+"name": "Vague Declaratives",
+"kind": "wordlist",
+"category": "content",
+"text": "The reasons are structural"
+},
+{
+"src": "KH",
+"src_id": "phrases/vague-declaratives",
+"name": "Vague Declaratives",
+"kind": "wordlist",
+"category": "content",
+"text": "The implications are significant"
+},
+{
+"src": "KH",
+"src_id": "skill/prose-4-demand-concrete-facts",
+"name": "Demand concrete facts",
+"kind": "judgment",
+"category": "content",
+"text": "The results were significant"
+},
+{
+"src": "KH",
+"src_id": "structures/binary-contrasts",
+"name": "Binary Contrasts",
+"kind": "regex",
+"category": "structure",
+"text": "Not because the technology is complex. Because people are complex."
+},
+{
+"src": "KH",
+"src_id": "structures/binary-contrasts",
+"name": "Binary Contrasts",
+"kind": "regex",
+"category": "structure",
+"text": "The answer isn't X. It's Y."
+},
+{
+"src": "KH",
+"src_id": "structures/binary-contrasts",
+"name": "Binary Contrasts",
+"kind": "regex",
+"category": "structure",
+"text": "stops being X and starts being Y"
+},
+{
+"src": "KH",
+"src_id": "structures/negative-listing",
+"name": "Negative Listing",
+"kind": "regex",
+"category": "structure",
+"text": "Not a X... Not a Y... A Z."
+},
+{
+"src": "KH",
+"src_id": "structures/negative-listing",
+"name": "Negative Listing",
+"kind": "regex",
+"category": "structure",
+"text": "It wasn't X. It wasn't Y. It was Z."
+},
+{
+"src": "KH",
+"src_id": "structures/dramatic-fragmentation",
+"name": "Dramatic Fragmentation",
+"kind": "regex",
+"category": "rhythm",
+"text": "Speed. Quality. Cost. You can only pick two. That's it. That's the tradeoff."
+},
+{
+"src": "KH",
+"src_id": "structures/rhetorical-setups",
+"name": "Rhetorical Setups",
+"kind": "regex",
+"category": "structure",
+"text": "What if I told you that the best teams don't optimize for productivity? Here's what I mean: they optimize for learning. Think about it."
+},
+{
+"src": "KH",
+"src_id": "structures/rhetorical-setups",
+"name": "Rhetorical Setups",
+"kind": "regex",
+"category": "structure",
+"text": "And that's okay."
+},
+{
+"src": "KH",
+"src_id": "structures/formulaic-by-the-time",
+"name": "Formulaic Constructions: \"By the time X, I was Y.\"",
+"kind": "regex",
+"category": "structure",
+"text": "By the time X, I was Y."
+},
+{
+"src": "KH",
+"src_id": "structures/formulaic-x-that-isnt-y",
+"name": "Formulaic Constructions: \"X that isn't Y\"",
+"kind": "regex",
+"category": "structure",
+"text": "X that isn't Y"
+},
+{
+"src": "KH",
+"src_id": "structures/metaphors-and-direct-analogies",
+"name": "Metaphors and Direct Analogies (zero-metaphor rule)",
+"kind": "judgment",
+"category": "voice",
+"text": "Think of the API as a waiter"
+},
+{
+"src": "KH",
+"src_id": "structures/metaphors-and-direct-analogies",
+"name": "Metaphors and Direct Analogies (zero-metaphor rule)",
+"kind": "judgment",
+"category": "voice",
+"text": "Data is the new oil / currency"
+},
+{
+"src": "KH",
+"src_id": "structures/metaphors-and-direct-analogies",
+"name": "Metaphors and Direct Analogies (zero-metaphor rule)",
+"kind": "judgment",
+"category": "voice",
+"text": "Treating servers like cattle, not pets"
+},
+{
+"src": "KH",
+"src_id": "structures/false-agency",
+"name": "False Agency",
+"kind": "judgment",
+"category": "voice",
+"text": "a complaint becomes a fix"
+},
+{
+"src": "KH",
+"src_id": "structures/false-agency",
+"name": "False Agency",
+"kind": "judgment",
+"category": "voice",
+"text": "the decision emerges"
+},
+{
+"src": "KH",
+"src_id": "structures/false-agency",
+"name": "False Agency",
+"kind": "judgment",
+"category": "voice",
+"text": "the policy encourages"
+},
+{
+"src": "KH",
+"src_id": "structures/narrator-from-a-distance",
+"name": "Narrator-from-a-Distance",
+"kind": "judgment",
+"category": "voice",
+"text": "Nobody designed this."
+},
+{
+"src": "KH",
+"src_id": "structures/narrator-from-a-distance",
+"name": "Narrator-from-a-Distance",
+"kind": "judgment",
+"category": "voice",
+"text": "This happens because..."
+},
+{
+"src": "KH",
+"src_id": "structures/narrator-from-a-distance",
+"name": "Narrator-from-a-Distance",
+"kind": "judgment",
+"category": "voice",
+"text": "People tend to..."
+},
+{
+"src": "KH",
+"src_id": "structures/passive-voice",
+"name": "Passive Voice (strict active-voice mandate)",
+"kind": "judgment",
+"category": "voice",
+"text": "X was created"
+},
+{
+"src": "KH",
+"src_id": "structures/passive-voice",
+"name": "Passive Voice (strict active-voice mandate)",
+"kind": "judgment",
+"category": "voice",
+"text": "It is believed that"
+},
+{
+"src": "KH",
+"src_id": "structures/passive-voice",
+"name": "Passive Voice (strict active-voice mandate)",
+"kind": "judgment",
+"category": "voice",
+"text": "The request is processed by"
+},
+{
+"src": "KH",
+"src_id": "structures/wh-sentence-starters",
+"name": "Sentence Starters to Avoid: Wh- words",
+"kind": "regex",
+"category": "structure",
+"text": "What makes this hard is..."
+},
+{
+"src": "KH",
+"src_id": "structures/hedging-as-reassurance",
+"name": "\"Not always. Not perfectly.\" (hedging disguised as reassurance)",
+"kind": "regex",
+"category": "hedging",
+"text": "Not always. Not perfectly."
+},
+{
+"src": "KH",
+"src_id": "slop-words/tier2/adjectives-that-need-a-number-or-scope",
+"name": "Tier 2: Adjectives That Need a Number or Scope",
+"kind": "wordlist",
+"category": "inflation",
+"text": "We reduced friction"
+},
+{
+"src": "KH",
+"src_id": "slop-words/tier2/adjectives-that-need-a-number-or-scope",
+"name": "Tier 2: Adjectives That Need a Number or Scope",
+"kind": "wordlist",
+"category": "inflation",
+"text": "a robust, scalable, comprehensive solution"
+},
+{
+"src": "KH",
+"src_id": "code/1-syntax-restating-comments",
+"name": "Syntax-restating comments (Unacceptable Code Slop)",
+"kind": "judgment",
+"category": "other",
+"text": "# Check if user is None"
+},
+{
+"src": "KH",
+"src_id": "code/1-syntax-restating-comments",
+"name": "Syntax-restating comments (Unacceptable Code Slop)",
+"kind": "judgment",
+"category": "other",
+"text": "# Loop through all items in the list"
+},
+{
+"src": "KH",
+"src_id": "code/1-syntax-restating-comments",
+"name": "Syntax-restating comments (Unacceptable Code Slop)",
+"kind": "judgment",
+"category": "other",
+"text": "# Function to calculate invoice discount"
+},
+{
+"src": "KH",
+"src_id": "code/2-lazy-stub",
+"name": "The Lazy Stub",
+"kind": "regex",
+"category": "other",
+"text": "// TODO: Implement remaining 10 handlers"
+},
+{
+"src": "KH",
+"src_id": "code/2-lazy-stub",
+"name": "The Lazy Stub",
+"kind": "regex",
+"category": "other",
+"text": "pass # Logic goes here"
+},
+{
+"src": "KH",
+"src_id": "code/2-lazy-stub",
+"name": "The Lazy Stub",
+"kind": "regex",
+"category": "other",
+"text": "# TODO: Connect to payment gateway API"
+},
+{
+"src": "KH",
+"src_id": "code/2-mock-disguised-as-real",
+"name": "The Mock Disguised as Real",
+"kind": "judgment",
+"category": "other",
+"text": "# Mocking successful refund for now"
+},
+{
+"src": "KH",
+"src_id": "code/2-mock-disguised-as-real",
+"name": "The Mock Disguised as Real",
+"kind": "judgment",
+"category": "other",
+"text": "\"refund_id\": \"ref_mock_12345\","
+},
+{
+"src": "KH",
+"src_id": "code/2-truncated-code-outputs",
+"name": "Truncated Code Outputs",
+"kind": "regex",
+"category": "other",
+"text": "... [rest of code unchanged] ..."
+},
+{
+"src": "KH",
+"src_id": "code/2-truncated-code-outputs",
+"name": "Truncated Code Outputs",
+"kind": "regex",
+"category": "other",
+"text": "// ... rest of code unchanged"
+},
+{
+"src": "KH",
+"src_id": "code/2-fabricated-tests",
+"name": "Fabricated Tests (tautological assertions)",
+"kind": "judgment",
+"category": "other",
+"text": "assert True == True"
+},
+{
+"src": "KH",
+"src_id": "code/2-fabricated-tests",
+"name": "Fabricated Tests (tautological assertions)",
+"kind": "judgment",
+"category": "other",
+"text": "assert client is not None"
+},
+{
+"src": "KH",
+"src_id": "artifacts/3.1-decorative-visuals",
+"name": "Decorative visual elements (fake window controls, bars without values, non-functional buttons)",
+"kind": "judgment",
+"category": "formatting",
+"text": "✨ Unlock AI Insights"
+},
+{
+"src": "KH",
+"src_id": "artifacts/3.4-unanchored-metric-deltas",
+"name": "Deltas without comparative baselines",
+"kind": "judgment",
+"category": "content",
+"text": "▲ +1.2%!!"
+},
+{
+"src": "KH",
+"src_id": "artifacts/3.3-artificial-headings",
+"name": "Artificial headings and dramatic slogans",
+"kind": "judgment",
+"category": "word-choice",
+"text": "Navigating the Horizon"
+},
+{
+"src": "KH",
+"src_id": "artifacts/3.3-artificial-headings",
+"name": "Artificial headings and dramatic slogans",
+"kind": "judgment",
+"category": "word-choice",
+"text": "Unlocking Growth"
+},
+{
+"src": "KH",
+"src_id": "artifacts/3.3-artificial-headings",
+"name": "Artificial headings and dramatic slogans",
+"kind": "judgment",
+"category": "word-choice",
+"text": "Candidates in motion"
+},
+{
+"src": "KH",
+"src_id": "artifacts/emoji-badges",
+"name": "Emoji badges",
+"kind": "regex",
+"category": "formatting",
+"text": "Welcome back, Team! 👋 Your AI-powered growth command center 🚀"
+},
+{
+"src": "KH",
+"src_id": "artifacts/emoji-badges",
+"name": "Emoji badges",
+"kind": "regex",
+"category": "formatting",
+"text": "✨ Unlock AI Insights"
+},
+{
+"src": "KJ",
+"src_id": "tier-1",
+"name": "Tier 1 vocabulary (always replace)",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "In today's ever-evolving landscape, we delve into a rich tapestry of synergy."
+},
+{
+"src": "KJ",
+"src_id": "template-phrases",
+"name": "Template / slot-fill phrases",
+"kind": "regex",
+"category": "filler",
+"text": "a [adjective] step toward [adjective] X"
+},
+{
+"src": "KJ",
+"src_id": "template-phrases",
+"name": "Template / slot-fill phrases",
+"kind": "regex",
+"category": "filler",
+"text": "Whether you're [X] or [Y]"
+},
+{
+"src": "KJ",
+"src_id": "template-phrases",
+"name": "Template / slot-fill phrases",
+"kind": "regex",
+"category": "filler",
+"text": "I recently had the pleasure of [verb]-ing"
+},
+{
+"src": "KJ",
+"src_id": "c1",
+"name": "Significance / legacy inflation",
+"kind": "judgment",
+"category": "inflation",
+"text": "Founded in 1989, it marked a pivotal moment in the evolution of regional governance."
+},
+{
+"src": "KJ",
+"src_id": "c2",
+"name": "Notability name-dropping",
+"kind": "judgment",
+"category": "authority",
+"text": "Her work has appeared in the Times, the BBC, and the FT."
+},
+{
+"src": "KJ",
+"src_id": "c3",
+"name": "Superficial -ing analyses",
+"kind": "regex",
+"category": "inflation",
+"text": "...the palette resonates with the region, symbolizing renewal, reflecting community pride."
+},
+{
+"src": "KJ",
+"src_id": "c4",
+"name": "Promotional / tourism-brochure prose",
+"kind": "judgment",
+"category": "inflation",
+"text": "Nestled in the breathtaking foothills, a vibrant hub of culture."
+},
+{
+"src": "KJ",
+"src_id": "c5",
+"name": "Vague attributions / weasel words",
+"kind": "regex",
+"category": "authority",
+"text": "Experts believe"
+},
+{
+"src": "KJ",
+"src_id": "c5",
+"name": "Vague attributions / weasel words",
+"kind": "regex",
+"category": "authority",
+"text": "studies show"
+},
+{
+"src": "KJ",
+"src_id": "c5",
+"name": "Vague attributions / weasel words",
+"kind": "regex",
+"category": "authority",
+"text": "industry leaders agree"
+},
+{
+"src": "KJ",
+"src_id": "c6",
+"name": "Formulaic challenges sections",
+"kind": "regex",
+"category": "content",
+"text": "Despite challenges, it continues to thrive."
+},
+{
+"src": "KJ",
+"src_id": "c7",
+"name": "Copula avoidance",
+"kind": "regex",
+"category": "word-choice",
+"text": "Gallery 825 serves as the exhibition space and boasts 3,000 square feet."
+},
+{
+"src": "KJ",
+"src_id": "binary-contrast",
+"name": "Binary contrasts (the fatal family) / negative parallelism",
+"kind": "regex",
+"category": "structure",
+"text": "Not just a song, it's a statement."
+},
+{
+"src": "KJ",
+"src_id": "binary-contrast",
+"name": "Binary contrasts (the fatal family) / negative parallelism",
+"kind": "regex",
+"category": "structure",
+"text": "Not because X. Because Y."
+},
+{
+"src": "KJ",
+"src_id": "binary-contrast",
+"name": "Binary contrasts (the fatal family) / negative parallelism",
+"kind": "regex",
+"category": "structure",
+"text": "The answer isn't X. It's Y."
+},
+{
+"src": "KJ",
+"src_id": "tailing-negation",
+"name": "Tailing negation",
+"kind": "regex",
+"category": "structure",
+"text": "The options come from the item, no guessing."
+},
+{
+"src": "KJ",
+"src_id": "c10",
+"name": "Synonym cycling (elegant variation)",
+"kind": "judgment",
+"category": "word-choice",
+"text": "developers... engineers... practitioners... builders"
+},
+{
+"src": "KJ",
+"src_id": "c11",
+"name": "False ranges",
+"kind": "judgment",
+"category": "inflation",
+"text": "from the Big Bang to dark matter"
+},
+{
+"src": "KJ",
+"src_id": "c11",
+"name": "False ranges",
+"kind": "judgment",
+"category": "inflation",
+"text": "from ancient civilizations to modern startups"
+},
+{
+"src": "KJ",
+"src_id": "c12",
+"name": "Novelty inflation",
+"kind": "judgment",
+"category": "inflation",
+"text": "she coined the term"
+},
+{
+"src": "KJ",
+"src_id": "c12",
+"name": "Novelty inflation",
+"kind": "judgment",
+"category": "inflation",
+"text": "a failure mode nobody names"
+},
+{
+"src": "KJ",
+"src_id": "c13",
+"name": "Emotional flatline (claiming the feeling)",
+"kind": "judgment",
+"category": "voice",
+"text": "what surprised me most"
+},
+{
+"src": "KJ",
+"src_id": "c13",
+"name": "Emotional flatline (claiming the feeling)",
+"kind": "judgment",
+"category": "voice",
+"text": "I was fascinated to discover"
+},
+{
+"src": "KJ",
+"src_id": "false-agency",
+"name": "False agency (inanimate things doing human verbs)",
+"kind": "regex",
+"category": "voice",
+"text": "the complaint becomes a fix"
+},
+{
+"src": "KJ",
+"src_id": "false-agency",
+"name": "False agency (inanimate things doing human verbs)",
+"kind": "regex",
+"category": "voice",
+"text": "the decision emerges"
+},
+{
+"src": "KJ",
+"src_id": "false-agency",
+"name": "False agency (inanimate things doing human verbs)",
+"kind": "regex",
+"category": "voice",
+"text": "the data tells us"
+},
+{
+"src": "KJ",
+"src_id": "negative-listing",
+"name": "Negative listing",
+"kind": "regex",
+"category": "structure",
+"text": "Not a X... Not a Y... A Z."
+},
+{
+"src": "KJ",
+"src_id": "dramatic-fragmentation",
+"name": "Dramatic fragmentation",
+"kind": "regex",
+"category": "rhythm",
+"text": "Noun. That's it. That's the thing."
+},
+{
+"src": "KJ",
+"src_id": "rhetorical-setups",
+"name": "Rhetorical setups",
+"kind": "regex",
+"category": "structure",
+"text": "What if...?"
+},
+{
+"src": "KJ",
+"src_id": "rhetorical-setups",
+"name": "Rhetorical setups",
+"kind": "regex",
+"category": "structure",
+"text": "Here's what I mean:"
+},
+{
+"src": "KJ",
+"src_id": "rhetorical-setups",
+"name": "Rhetorical setups",
+"kind": "regex",
+"category": "structure",
+"text": "Think about it:"
+},
+{
+"src": "KJ",
+"src_id": "faux-insight",
+"name": "Faux-insight setups",
+"kind": "regex",
+"category": "structure",
+"text": "What most people get wrong is..."
+},
+{
+"src": "KJ",
+"src_id": "faux-insight",
+"name": "Faux-insight setups",
+"kind": "regex",
+"category": "structure",
+"text": "The part everyone misses..."
+},
+{
+"src": "KJ",
+"src_id": "faux-insight",
+"name": "Faux-insight setups",
+"kind": "regex",
+"category": "structure",
+"text": "Here's what nobody tells you."
+},
+{
+"src": "KJ",
+"src_id": "colon-reveal",
+"name": "Colon reveal",
+"kind": "regex",
+"category": "punctuation",
+"text": "The answer: simplicity."
+},
+{
+"src": "KJ",
+"src_id": "colon-reveal",
+"name": "Colon reveal",
+"kind": "regex",
+"category": "punctuation",
+"text": "The result: chaos."
+},
+{
+"src": "KJ",
+"src_id": "narrator-distance",
+"name": "Narrator-from-a-distance",
+"kind": "judgment",
+"category": "voice",
+"text": "Nobody designed this."
+},
+{
+"src": "KJ",
+"src_id": "narrator-distance",
+"name": "Narrator-from-a-distance",
+"kind": "judgment",
+"category": "voice",
+"text": "People tend to..."
+},
+{
+"src": "KJ",
+"src_id": "passive-subjectless",
+"name": "Passive voice / subjectless fragments",
+"kind": "judgment",
+"category": "voice",
+"text": "Mistakes were made."
+},
+{
+"src": "KJ",
+"src_id": "passive-subjectless",
+"name": "Passive voice / subjectless fragments",
+"kind": "judgment",
+"category": "voice",
+"text": "No config needed."
+},
+{
+"src": "KJ",
+"src_id": "wh-openers",
+"name": "Wh- openers as a crutch",
+"kind": "regex",
+"category": "structure",
+"text": "What makes this hard is..."
+},
+{
+"src": "KJ",
+"src_id": "mannered-prose",
+"name": "Mannered prose (metaphor standing in for a statement)",
+"kind": "judgment",
+"category": "word-choice",
+"text": "a dial worth turning"
+},
+{
+"src": "KJ",
+"src_id": "mannered-prose",
+"name": "Mannered prose (metaphor standing in for a statement)",
+"kind": "judgment",
+"category": "word-choice",
+"text": "earns its keep"
+},
+{
+"src": "KJ",
+"src_id": "chatbot-artifacts",
+"name": "Chatbot artifacts",
+"kind": "regex",
+"category": "chat-residue",
+"text": "I hope this helps"
+},
+{
+"src": "KJ",
+"src_id": "chatbot-artifacts",
+"name": "Chatbot artifacts",
+"kind": "regex",
+"category": "chat-residue",
+"text": "Certainly!"
+},
+{
+"src": "KJ",
+"src_id": "chatbot-artifacts",
+"name": "Chatbot artifacts",
+"kind": "regex",
+"category": "chat-residue",
+"text": "Great question"
+},
+{
+"src": "KJ",
+"src_id": "cutoff-disclaimers",
+"name": "Cutoff disclaimers",
+"kind": "regex",
+"category": "chat-residue",
+"text": "As of my last update"
+},
+{
+"src": "KJ",
+"src_id": "cutoff-disclaimers",
+"name": "Cutoff disclaimers",
+"kind": "regex",
+"category": "chat-residue",
+"text": "While specific details are limited based on available information."
+},
+{
+"src": "KJ",
+"src_id": "sycophancy",
+"name": "Sycophancy",
+"kind": "regex",
+"category": "chat-residue",
+"text": "You're absolutely right!"
+},
+{
+"src": "KJ",
+"src_id": "sycophancy",
+"name": "Sycophancy",
+"kind": "regex",
+"category": "chat-residue",
+"text": "That's a really insightful observation."
+},
+{
+"src": "KJ",
+"src_id": "validation-tails",
+"name": "Validation tails",
+"kind": "regex",
+"category": "chat-residue",
+"text": "I have 52 skills installed, and Compound Engineering sits in my pipeline the same way, so this one lands."
+},
+{
+"src": "KJ",
+"src_id": "validation-tails",
+"name": "Validation tails",
+"kind": "regex",
+"category": "chat-residue",
+"text": "so this tracks"
+},
+{
+"src": "KJ",
+"src_id": "validation-tails",
+"name": "Validation tails",
+"kind": "regex",
+"category": "chat-residue",
+"text": "which is why this hits"
+},
+{
+"src": "KJ",
+"src_id": "acknowledgment-loops",
+"name": "Acknowledgment loops",
+"kind": "regex",
+"category": "chat-residue",
+"text": "To answer your question"
+},
+{
+"src": "KJ",
+"src_id": "acknowledgment-loops",
+"name": "Acknowledgment loops",
+"kind": "regex",
+"category": "chat-residue",
+"text": "The question of whether"
+},
+{
+"src": "KJ",
+"src_id": "confidence-adverbs",
+"name": "Confidence-calibration adverbs",
+"kind": "wordlist",
+"category": "filler",
+"text": "Interestingly"
+},
+{
+"src": "KJ",
+"src_id": "confidence-adverbs",
+"name": "Confidence-calibration adverbs",
+"kind": "wordlist",
+"category": "filler",
+"text": "Importantly"
+},
+{
+"src": "KJ",
+"src_id": "filler-phrases",
+"name": "Filler phrases",
+"kind": "regex",
+"category": "filler",
+"text": "It is important to note that"
+},
+{
+"src": "KJ",
+"src_id": "filler-phrases",
+"name": "Filler phrases",
+"kind": "regex",
+"category": "filler",
+"text": "In terms of"
+},
+{
+"src": "KJ",
+"src_id": "filler-phrases",
+"name": "Filler phrases",
+"kind": "regex",
+"category": "filler",
+"text": "The reality is that"
+},
+{
+"src": "KJ",
+"src_id": "excessive-hedging",
+"name": "Excessive hedging",
+"kind": "regex",
+"category": "hedging",
+"text": "It could potentially possibly be argued that it might."
+},
+{
+"src": "KJ",
+"src_id": "generic-conclusions",
+"name": "Generic positive conclusions",
+"kind": "regex",
+"category": "filler",
+"text": "The future looks bright"
+},
+{
+"src": "KJ",
+"src_id": "generic-conclusions",
+"name": "Generic positive conclusions",
+"kind": "regex",
+"category": "filler",
+"text": "exciting times ahead"
+},
+{
+"src": "KJ",
+"src_id": "generic-conclusions",
+"name": "Generic positive conclusions",
+"kind": "regex",
+"category": "filler",
+"text": "a step in the right direction"
+},
+{
+"src": "KJ",
+"src_id": "fake-profound-kicker",
+"name": "Fake-profound kicker",
+"kind": "judgment",
+"category": "inflation",
+"text": "In the end, it was never about the code."
+},
+{
+"src": "KJ",
+"src_id": "reasoning-chain",
+"name": "Reasoning-chain artifacts",
+"kind": "regex",
+"category": "chat-residue",
+"text": "Let me think step by step"
+},
+{
+"src": "KJ",
+"src_id": "reasoning-chain",
+"name": "Reasoning-chain artifacts",
+"kind": "regex",
+"category": "chat-residue",
+"text": "Breaking this down"
+},
+{
+"src": "KJ",
+"src_id": "reasoning-chain",
+"name": "Reasoning-chain artifacts",
+"kind": "regex",
+"category": "chat-residue",
+"text": "Here's my thought process."
+},
+{
+"src": "KJ",
+"src_id": "signposting",
+"name": "Signposting and 'let's' openers",
+"kind": "regex",
+"category": "filler",
+"text": "Let's dive in"
+},
+{
+"src": "KJ",
+"src_id": "signposting",
+"name": "Signposting and 'let's' openers",
+"kind": "regex",
+"category": "filler",
+"text": "Let's explore"
+},
+{
+"src": "KJ",
+"src_id": "signposting",
+"name": "Signposting and 'let's' openers",
+"kind": "regex",
+"category": "filler",
+"text": "without further ado"
+},
+{
+"src": "KJ",
+"src_id": "inline-header-lists",
+"name": "Inline-header vertical lists",
+"kind": "regex",
+"category": "formatting",
+"text": "Performance: performance improved by..."
+},
+{
+"src": "KJ",
+"src_id": "anti-em-dash-displacement",
+"name": "Anti-em-dash displacement",
+"kind": "judgment",
+"category": "punctuation",
+"text": "The fix is simple: stop. It works, a clean little loop, every time."
+},
+{
+"src": "KJ",
+"src_id": "concession-reflex",
+"name": "Concession reflex",
+"kind": "regex",
+"category": "hedging",
+"text": "To be fair, the tool has limitations. That said, it is still useful."
+},
+{
+"src": "KJ",
+"src_id": "second-order-uniformity",
+"name": "Second-order uniformity (consolidation: terminal beats, entry points, sentence cycle, paragraph contour)",
+"kind": "judgment",
+"category": "rhythm",
+"text": "Every paragraph ends on a crafted zinger"
+},
+{
+"src": "KJ",
+"src_id": "closed-loop-narrative-economy",
+"name": "Closed-loop narrative / zero-residue argument",
+"kind": "judgment",
+"category": "content",
+"text": "Four objections, four answers, zero residue."
+},
+{
+"src": "KJ",
+"src_id": "rhetorical-figure-flourish",
+"name": "Performed literary figures (zeugma, chiasmus, withheld-name reveals)",
+"kind": "judgment",
+"category": "structure",
+"text": "Total cost came to $912 and one Saturday."
+},
+{
+"src": "KJ",
+"src_id": "quietly-becoming",
+"name": "'Quietly' as stealth-hype adverb",
+"kind": "wordlist",
+"category": "inflation",
+"text": "This thing is *quietly* becoming this thing"
+},
+{
+"src": "KJ",
+"src_id": "machine-reference-artifacts",
+"name": "Machine citation residue",
+"kind": "regex",
+"category": "chat-residue",
+"text": "[cite: 1]"
+},
+{
+"src": "KJ",
+"src_id": "machine-reference-artifacts",
+"name": "Machine citation residue",
+"kind": "regex",
+"category": "chat-residue",
+"text": "utm_source=chatgpt.com"
+},
+{
+"src": "KJ",
+"src_id": "placeholder-residue",
+"name": "Placeholder residue",
+"kind": "regex",
+"category": "chat-residue",
+"text": "This section would speculate..."
+},
+{
+"src": "KJ",
+"src_id": "placeholder-residue",
+"name": "Placeholder residue",
+"kind": "regex",
+"category": "chat-residue",
+"text": "[Company]"
+},
+{
+"src": "KJ",
+"src_id": "placeholder-residue",
+"name": "Placeholder residue",
+"kind": "regex",
+"category": "chat-residue",
+"text": "[insert detail]"
+},
+{
+"src": "KJ",
+"src_id": "ai-native-pitch-vocab",
+"name": "AI-native pitch vocabulary",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "AI native"
+},
+{
+"src": "KJ",
+"src_id": "ai-native-pitch-vocab",
+"name": "AI-native pitch vocabulary",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "Intelligence layer"
+},
+{
+"src": "KJ",
+"src_id": "ai-native-pitch-vocab",
+"name": "AI-native pitch vocabulary",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "Operating system for ____"
+},
+{
+"src": "KJ",
+"src_id": "actorless-scene",
+"name": "Actorless scene (attendance asserted, not remembered)",
+"kind": "judgment",
+"category": "content",
+"text": "I went to the July meeting. About ninety people were there, most of them angry about the sinkhole."
+},
+{
+"src": "KJ",
+"src_id": "canonical-detail",
+"name": "Canonical detail (retrieved, not observed)",
+"kind": "judgment",
+"category": "content",
+"text": "our setup script had been broken on Apple silicon"
+},
+{
+"src": "KJ",
+"src_id": "canonical-detail",
+"name": "Canonical detail (retrieved, not observed)",
+"kind": "judgment",
+"category": "content",
+"text": "on a Tuesday"
+},
+{
+"src": "KJ",
+"src_id": "canonical-detail",
+"name": "Canonical detail (retrieved, not observed)",
+"kind": "judgment",
+"category": "content",
+"text": "his wife made coffee"
+},
+{
+"src": "KJ",
+"src_id": "scheduled-humility-beat",
+"name": "Scheduled humility beat (incl. self-verdict tag)",
+"kind": "judgment",
+"category": "structure",
+"text": "On 90-day attrition I have no read yet"
+},
+{
+"src": "KJ",
+"src_id": "scheduled-humility-beat",
+"name": "Scheduled humility beat (incl. self-verdict tag)",
+"kind": "judgment",
+"category": "structure",
+"text": "I marked it flaky and reran it. I'm not proud of that."
+},
+{
+"src": "KJ",
+"src_id": "scheduled-humility-beat",
+"name": "Scheduled humility beat (incl. self-verdict tag)",
+"kind": "judgment",
+"category": "structure",
+"text": "including me until this year"
+},
+{
+"src": "KJ",
+"src_id": "anglo-weight-words",
+"name": "Anglo weight words and importance flags",
+"kind": "wordlist",
+"category": "inflation",
+"text": "this matters because"
+},
+{
+"src": "KJ",
+"src_id": "anglo-weight-words",
+"name": "Anglo weight words and importance flags",
+"kind": "wordlist",
+"category": "inflation",
+"text": "decisions compound"
+},
+{
+"src": "KJ",
+"src_id": "anglo-weight-words",
+"name": "Anglo weight words and importance flags",
+"kind": "wordlist",
+"category": "inflation",
+"text": "That's the number I care about."
+},
+{
+"src": "KJ",
+"src_id": "named-entity-vacuum",
+"name": "Named-entity vacuum (numerically dense, nominally empty)",
+"kind": "judgment",
+"category": "content",
+"text": "a local-time constructor"
+},
+{
+"src": "KJ",
+"src_id": "performed-refusal",
+"name": "Performed refusal",
+"kind": "regex",
+"category": "structure",
+"text": "There is a productivity argument I could make here about systems versus habits. I do not have one."
+},
+{
+"src": "KJ",
+"src_id": "discourse-vocabulary-bleed",
+"name": "AI-discourse vocabulary bleed",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "confidently wrong"
+},
+{
+"src": "KJ",
+"src_id": "discourse-vocabulary-bleed",
+"name": "AI-discourse vocabulary bleed",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "leaves the trap in place for whoever comes next"
+},
+{
+"src": "KJ",
+"src_id": "uniform-hedge-per-number",
+"name": "Uniform hedge per number",
+"kind": "regex",
+"category": "hedging",
+"text": "about 90 seconds"
+},
+{
+"src": "KJ",
+"src_id": "uniform-hedge-per-number",
+"name": "Uniform hedge per number",
+"kind": "regex",
+"category": "hedging",
+"text": "roughly 3,400"
+},
+{
+"src": "KJ",
+"src_id": "uniform-hedge-per-number",
+"name": "Uniform hedge per number",
+"kind": "regex",
+"category": "hedging",
+"text": "around 900 requests"
+},
+{
+"src": "KJ",
+"src_id": "forced-parable",
+"name": "Forced parable",
+"kind": "judgment",
+"category": "structure",
+"text": "Short line. Then another. Building to a lesson."
+},
+{
+"src": "KJ",
+"src_id": "isolated-turn-paragraph",
+"name": "Isolated turn paragraph",
+"kind": "judgment",
+"category": "structure",
+"text": "Somewhere in week seven I noticed I had drifted past the painted line without deciding to"
+},
+{
+"src": "KJ",
+"src_id": "unsolicited-validation",
+"name": "Unsolicited validation",
+"kind": "regex",
+"category": "chat-residue",
+"text": "You're not imagining it"
+},
+{
+"src": "KJ",
+"src_id": "unsolicited-validation",
+"name": "Unsolicited validation",
+"kind": "regex",
+"category": "chat-residue",
+"text": "You're not alone"
+},
+{
+"src": "KJ",
+"src_id": "unsolicited-validation",
+"name": "Unsolicited validation",
+"kind": "regex",
+"category": "chat-residue",
+"text": "You're not broken"
+},
+{
+"src": "KJ",
+"src_id": "single-use-character",
+"name": "Single-use character",
+"kind": "judgment",
+"category": "content",
+"text": "Dee has dispatched our Ohio lanes for nineteen years"
+},
+{
+"src": "KJ",
+"src_id": "de-bulleted-list",
+"name": "De-bulleted list (list with the bullets filed off)",
+"kind": "judgment",
+"category": "structure",
+"text": "Two things let this happen."
+},
+{
+"src": "KJ",
+"src_id": "chimera-proper-noun",
+"name": "Chimera proper noun",
+"kind": "judgment",
+"category": "content",
+"text": "the retention pond behind Fastrac Tire"
+},
+{
+"src": "KJ",
+"src_id": "weight-assignment-phrases",
+"name": "Weight-assignment phrases",
+"kind": "regex",
+"category": "inflation",
+"text": "That's not nothing"
+},
+{
+"src": "KJ",
+"src_id": "weight-assignment-phrases",
+"name": "Weight-assignment phrases",
+"kind": "regex",
+"category": "inflation",
+"text": "Sit with that"
+},
+{
+"src": "KJ",
+"src_id": "weight-assignment-phrases",
+"name": "Weight-assignment phrases",
+"kind": "regex",
+"category": "inflation",
+"text": "Worth naming"
+},
+{
+"src": "KJ",
+"src_id": "sourcing-apparatus-in-copy",
+"name": "Sourcing apparatus in copy",
+"kind": "judgment",
+"category": "chat-residue",
+"text": "The city's event listing doesn't post a price, so check with the temple before you plan around one."
+},
+{
+"src": "KJ",
+"src_id": "second-person-conditional-premise",
+"name": "Second-person conditional premise",
+"kind": "regex",
+"category": "voice",
+"text": "If Last Fling is your Friday..."
+},
+{
+"src": "KJ",
+"src_id": "second-person-conditional-premise",
+"name": "Second-person conditional premise",
+"kind": "regex",
+"category": "voice",
+"text": "if the tanks are the real draw for your kid..."
+},
+{
+"src": "KJ",
+"src_id": "second-person-conditional-premise",
+"name": "Second-person conditional premise",
+"kind": "regex",
+"category": "voice",
+"text": "if you would rather stay home."
+},
+{
+"src": "KJ",
+"src_id": "stance-discharged-at-hook",
+"name": "Stance discharged at the hook",
+"kind": "judgment",
+"category": "voice",
+"text": "I want to write down what it did before the vendor writes it up for me"
+},
+{
+"src": "KJ",
+"src_id": "quantity-means-implication",
+"name": "Quantity-means-implication frame",
+"kind": "regex",
+"category": "inflation",
+"text": "Nine hours means you can eat your way through it"
+},
+{
+"src": "KJ",
+"src_id": "quantity-means-implication",
+"name": "Quantity-means-implication frame",
+"kind": "regex",
+"category": "inflation",
+"text": "Eleven hours means there is no wrong time to show up"
+},
+{
+"src": "KJ",
+"src_id": "instrumentless-precision",
+"name": "Instrumentless precision",
+"kind": "judgment",
+"category": "content",
+"text": "In April and May the post-hole digger never sat on the shelf for more than two days"
+},
+{
+"src": "KJ",
+"src_id": "on-page-derivation",
+"name": "On-page derivation of figures",
+"kind": "regex",
+"category": "filler",
+"text": "That's close to 50 calls a day at roughly three minutes each"
+},
+{
+"src": "KJ",
+"src_id": "on-page-derivation",
+"name": "On-page derivation of figures",
+"kind": "regex",
+"category": "filler",
+"text": "the family total is $330. That's $110 each"
+},
+{
+"src": "KJ",
+"src_id": "on-page-derivation",
+"name": "On-page derivation of figures",
+"kind": "regex",
+"category": "filler",
+"text": "Everybody's out $110"
+},
+{
+"src": "KJ",
+"src_id": "single-axis-humanization",
+"name": "Single-axis humanization (consolidation)",
+"kind": "judgment",
+"category": "voice",
+"text": "Our pricing endpoint fell over"
+},
+{
+"src": "KJ",
+"src_id": "single-axis-humanization",
+"name": "Single-axis humanization (consolidation)",
+"kind": "judgment",
+"category": "voice",
+"text": "Under 900 copies of itself it takes a great deal longer."
+},
+{
+"src": "MS",
+"src_id": "W1",
+"name": "Slop vocabulary",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "Our robust platform empowers teams to seamlessly streamline their workflows, leveraging cutting-edge AI to unlock unprecedented productivity gains."
+},
+{
+"src": "MS",
+"src_id": "W2",
+"name": "Slop phrases",
+"kind": "wordlist",
+"category": "filler",
+"text": "At its core"
+},
+{
+"src": "MS",
+"src_id": "W2",
+"name": "Slop phrases",
+"kind": "wordlist",
+"category": "filler",
+"text": "in today's fast-paced world"
+},
+{
+"src": "MS",
+"src_id": "W2",
+"name": "Slop phrases",
+"kind": "wordlist",
+"category": "filler",
+"text": "it's worth noting"
+},
+{
+"src": "MS",
+"src_id": "W3",
+"name": "Canned sentence opener",
+"kind": "wordlist",
+"category": "filler",
+"text": "Moreover,"
+},
+{
+"src": "MS",
+"src_id": "W3",
+"name": "Canned sentence opener",
+"kind": "wordlist",
+"category": "filler",
+"text": "Ultimately,"
+},
+{
+"src": "MS",
+"src_id": "W3",
+"name": "Canned sentence opener",
+"kind": "wordlist",
+"category": "filler",
+"text": "In essence"
+},
+{
+"src": "MS",
+"src_id": "W4",
+"name": "Assistant voice",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "Great question"
+},
+{
+"src": "MS",
+"src_id": "W4",
+"name": "Assistant voice",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "hope this helps"
+},
+{
+"src": "MS",
+"src_id": "W4",
+"name": "Assistant voice",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "feel free to"
+},
+{
+"src": "MS",
+"src_id": "W6",
+"name": "Weasel attribution",
+"kind": "wordlist",
+"category": "authority",
+"text": "Studies show that developers lose significant time to context switching."
+},
+{
+"src": "MS",
+"src_id": "S1",
+"name": "Negative parallelism",
+"kind": "regex",
+"category": "structure",
+"text": "This isn't a tooling problem. It's a trust problem."
+},
+{
+"src": "MS",
+"src_id": "S1",
+"name": "Negative parallelism",
+"kind": "regex",
+"category": "structure",
+"text": "The question isn't which model. It's which eval."
+},
+{
+"src": "MS",
+"src_id": "S1",
+"name": "Negative parallelism",
+"kind": "regex",
+"category": "structure",
+"text": "Not just faster, but cheaper."
+},
+{
+"src": "MS",
+"src_id": "S2",
+"name": "Throat-clearing opener",
+"kind": "regex",
+"category": "filler",
+"text": "Here's the thing"
+},
+{
+"src": "MS",
+"src_id": "S2",
+"name": "Throat-clearing opener",
+"kind": "regex",
+"category": "filler",
+"text": "Let me be clear"
+},
+{
+"src": "MS",
+"src_id": "S2",
+"name": "Throat-clearing opener",
+"kind": "regex",
+"category": "filler",
+"text": "The uncomfortable truth is"
+},
+{
+"src": "MS",
+"src_id": "S3",
+"name": "Faux-insight setup",
+"kind": "regex",
+"category": "structure",
+"text": "What nobody tells you"
+},
+{
+"src": "MS",
+"src_id": "S3",
+"name": "Faux-insight setup",
+"kind": "regex",
+"category": "structure",
+"text": "The part everyone skips"
+},
+{
+"src": "MS",
+"src_id": "S3",
+"name": "Faux-insight setup",
+"kind": "regex",
+"category": "structure",
+"text": "The part everyone misses: distribution is the moat"
+},
+{
+"src": "MS",
+"src_id": "S4",
+"name": "Rhetorical setup",
+"kind": "regex",
+"category": "structure",
+"text": "What if I told you"
+},
+{
+"src": "MS",
+"src_id": "S4",
+"name": "Rhetorical setup",
+"kind": "regex",
+"category": "structure",
+"text": "Think about it:"
+},
+{
+"src": "MS",
+"src_id": "S4",
+"name": "Rhetorical setup",
+"kind": "regex",
+"category": "structure",
+"text": "Sound familiar?"
+},
+{
+"src": "MS",
+"src_id": "S5",
+"name": "Colon reveal",
+"kind": "regex",
+"category": "punctuation",
+"text": "The best part: it learns."
+},
+{
+"src": "MS",
+"src_id": "S5",
+"name": "Colon reveal",
+"kind": "regex",
+"category": "punctuation",
+"text": "The detail that makes it work: a second agent grades the output."
+},
+{
+"src": "MS",
+"src_id": "S6",
+"name": "Trailing -ing analysis",
+"kind": "regex",
+"category": "inflation",
+"text": "The launch adds file search, highlighting the team's commitment to workflow."
+},
+{
+"src": "MS",
+"src_id": "S7",
+"name": "Importance puffery",
+"kind": "regex",
+"category": "inflation",
+"text": "The launch marks a pivotal moment for the company"
+},
+{
+"src": "MS",
+"src_id": "S8",
+"name": "Interpretive metadiscourse",
+"kind": "regex",
+"category": "filler",
+"text": "The key point is"
+},
+{
+"src": "MS",
+"src_id": "S8",
+"name": "Interpretive metadiscourse",
+"kind": "regex",
+"category": "filler",
+"text": "As you can see"
+},
+{
+"src": "MS",
+"src_id": "S8",
+"name": "Interpretive metadiscourse",
+"kind": "regex",
+"category": "filler",
+"text": "In other words"
+},
+{
+"src": "MS",
+"src_id": "S9",
+"name": "Fake-strong verb",
+"kind": "regex",
+"category": "word-choice",
+"text": "The app serves as a centralized hub for sponsor management"
+},
+{
+"src": "MS",
+"src_id": "S10",
+"name": "False agency",
+"kind": "regex",
+"category": "voice",
+"text": "The decision emerged."
+},
+{
+"src": "MS",
+"src_id": "S10",
+"name": "False agency",
+"kind": "regex",
+"category": "voice",
+"text": "The culture shifts."
+},
+{
+"src": "MS",
+"src_id": "S10",
+"name": "False agency",
+"kind": "regex",
+"category": "voice",
+"text": "The data tells us."
+},
+{
+"src": "MS",
+"src_id": "S11",
+"name": "Dramatic fragmentation",
+"kind": "regex",
+"category": "rhythm",
+"text": "That's it. That's the product."
+},
+{
+"src": "MS",
+"src_id": "S12",
+"name": "Fake-profound kicker",
+"kind": "regex",
+"category": "inflation",
+"text": "The future isn't coming. It's already here."
+},
+{
+"src": "MS",
+"src_id": "S12",
+"name": "Fake-profound kicker",
+"kind": "regex",
+"category": "inflation",
+"text": "That's the whole game."
+},
+{
+"src": "MS",
+"src_id": "S12",
+"name": "Fake-profound kicker",
+"kind": "regex",
+"category": "inflation",
+"text": "We're only getting started."
+},
+{
+"src": "MS",
+"src_id": "S13",
+"name": "Summary-recap ending",
+"kind": "regex",
+"category": "structure",
+"text": "In conclusion"
+},
+{
+"src": "MS",
+"src_id": "S13",
+"name": "Summary-recap ending",
+"kind": "regex",
+"category": "structure",
+"text": "To sum up"
+},
+{
+"src": "MS",
+"src_id": "S13",
+"name": "Summary-recap ending",
+"kind": "regex",
+"category": "structure",
+"text": "All in all"
+},
+{
+"src": "MS",
+"src_id": "S14",
+"name": "Vague declarative",
+"kind": "regex",
+"category": "content",
+"text": "The implications are significant."
+},
+{
+"src": "MS",
+"src_id": "S14",
+"name": "Vague declarative",
+"kind": "regex",
+"category": "content",
+"text": "The stakes are high."
+},
+{
+"src": "MS",
+"src_id": "S15",
+"name": "Hedge stacking",
+"kind": "regex",
+"category": "hedging",
+"text": "This might potentially"
+},
+{
+"src": "MS",
+"src_id": "S15",
+"name": "Hedge stacking",
+"kind": "regex",
+"category": "hedging",
+"text": "it could be argued that perhaps"
+},
+{
+"src": "MS",
+"src_id": "S15",
+"name": "Hedge stacking",
+"kind": "regex",
+"category": "hedging",
+"text": "tends to generally"
+},
+{
+"src": "MS",
+"src_id": "F4",
+"name": "Promotional adjective stack",
+"kind": "regex",
+"category": "inflation",
+"text": "Powerful and intuitive"
+},
+{
+"src": "MS",
+"src_id": "F4",
+"name": "Promotional adjective stack",
+"kind": "regex",
+"category": "inflation",
+"text": "comprehensive and flexible"
+},
+{
+"src": "MS",
+"src_id": "W8",
+"name": "Vague population",
+"kind": "wordlist",
+"category": "authority",
+"text": "We all know"
+},
+{
+"src": "MS",
+"src_id": "W8",
+"name": "Vague population",
+"kind": "wordlist",
+"category": "authority",
+"text": "you've probably seen"
+},
+{
+"src": "MS",
+"src_id": "W8",
+"name": "Vague population",
+"kind": "wordlist",
+"category": "authority",
+"text": "nobody talks about"
+},
+{
+"src": "MS",
+"src_id": "S16",
+"name": "Partition template",
+"kind": "regex",
+"category": "structure",
+"text": "Routing is half the strategy. The other half is..."
+},
+{
+"src": "MS",
+"src_id": "S16",
+"name": "Partition template",
+"kind": "regex",
+"category": "structure",
+"text": "Pricing is half the story. The other half is..."
+},
+{
+"src": "MS",
+"src_id": "S17",
+"name": "Stilted register",
+"kind": "regex",
+"category": "word-choice",
+"text": "only when the cheaper option will not do"
+},
+{
+"src": "MS",
+"src_id": "D1",
+"name": "Contrastive tail",
+"kind": "regex",
+"category": "structure",
+"text": "The fix was a settings change rather than a code change"
+},
+{
+"src": "MS",
+"src_id": "R2",
+"name": "Stacked fragments",
+"kind": "judgment",
+"category": "rhythm",
+"text": "The migration was hard. Teams span time zones. The schema was a mess. Things broke."
+},
+{
+"src": "MS",
+"src_id": "synonym-cycling",
+"name": "Synonym cycling",
+"kind": "judgment",
+"category": "word-choice",
+"text": "The agent reviews the draft. The assistant scores the piece. The tool suggests fixes."
+},
+{
+"src": "MS",
+"src_id": "abstraction",
+"name": "Abstraction (portability test)",
+"kind": "judgment",
+"category": "content",
+"text": "The integration improved efficiency."
+},
+{
+"src": "MS",
+"src_id": "abstraction",
+"name": "Abstraction (portability test)",
+"kind": "judgment",
+"category": "content",
+"text": "Adoption has been strong."
+},
+{
+"src": "MS",
+"src_id": "abstraction",
+"name": "Abstraction (portability test)",
+"kind": "judgment",
+"category": "content",
+"text": "The tool boosts engineering productivity."
+},
+{
+"src": "MS",
+"src_id": "fabrication",
+"name": "Confident fabrication (invented specifics and connective tissue)",
+"kind": "judgment",
+"category": "content",
+"text": "A 2023 UC Irvine study found developers lose 23 minutes per interruption."
+},
+{
+"src": "MS",
+"src_id": "fabrication",
+"name": "Confident fabrication (invented specifics and connective tissue)",
+"kind": "judgment",
+"category": "content",
+"text": "over several quarters"
+},
+{
+"src": "MS",
+"src_id": "fabrication",
+"name": "Confident fabrication (invented specifics and connective tissue)",
+"kind": "judgment",
+"category": "content",
+"text": "the new dashboard is what cut support tickets"
+},
+{
+"src": "MS",
+"src_id": "meaning-drift",
+"name": "Meaning drift (dropped hedge, reversed or strengthened claim)",
+"kind": "judgment",
+"category": "hedging",
+"text": "this reduces latency"
+},
+{
+"src": "MS",
+"src_id": "framing-damage",
+"name": "Framing damage (stripping the diplomacy)",
+"kind": "judgment",
+"category": "other",
+"text": "Acme had the problem most companies have and few write about"
+},
+{
+"src": "MS",
+"src_id": "scrubbed-slop",
+"name": "Scrubbed slop (over-correction into flat uniform prose)",
+"kind": "judgment",
+"category": "rhythm",
+"text": "The migration was hard. Teams span time zones. The schema was a mess. Things broke."
+},
+{
+"src": "MS",
+"src_id": "paragraph-shape",
+"name": "Uniform paragraph shape",
+"kind": "judgment",
+"category": "rhythm",
+"text": "Claim, explanation, punchline, repeated ten times"
+},
+{
+"src": "PG",
+"src_id": "patterns/binary-contrasts",
+"name": "Binary contrasts",
+"kind": "regex",
+"category": "structure",
+"text": "This is not X. It's Y."
+},
+{
+"src": "PG",
+"src_id": "patterns/binary-contrasts",
+"name": "Binary contrasts",
+"kind": "regex",
+"category": "structure",
+"text": "The question isn't X, it's Y."
+},
+{
+"src": "PG",
+"src_id": "patterns/binary-contrasts",
+"name": "Binary contrasts",
+"kind": "regex",
+"category": "structure",
+"text": "The question isn't the model. It's the eval."
+},
+{
+"src": "PG",
+"src_id": "patterns/faux-insight-setups",
+"name": "Faux-insight setups",
+"kind": "wordlist",
+"category": "structure",
+"text": "The part everyone misses: distribution is the real moat"
+},
+{
+"src": "PG",
+"src_id": "patterns/colon-reveals",
+"name": "Colon reveals",
+"kind": "regex",
+"category": "structure",
+"text": "The detail that makes it work: a separate agent grades it."
+},
+{
+"src": "PG",
+"src_id": "patterns/colon-reveals",
+"name": "Colon reveals",
+"kind": "regex",
+"category": "structure",
+"text": "The best part: it learns."
+},
+{
+"src": "PG",
+"src_id": "patterns/superficial-analysis",
+"name": "Superficial analysis (trailing -ing clauses)",
+"kind": "regex",
+"category": "content",
+"text": "The launch adds file search, highlighting the team's commitment to better workflows"
+},
+{
+"src": "PG",
+"src_id": "patterns/importance-puffery",
+"name": "Importance puffery",
+"kind": "wordlist",
+"category": "inflation",
+"text": "The launch marks a pivotal moment for the company"
+},
+{
+"src": "PG",
+"src_id": "patterns/fake-strong-verbs",
+"name": "Fake-strong verbs",
+"kind": "judgment",
+"category": "word-choice",
+"text": "The app serves as a centralized hub for sponsor management"
+},
+{
+"src": "PG",
+"src_id": "patterns/synonym-cycling",
+"name": "Synonym cycling",
+"kind": "judgment",
+"category": "word-choice",
+"text": "The agent reviews the draft. The assistant scores the piece. The tool suggests fixes"
+},
+{
+"src": "PG",
+"src_id": "patterns/negative-listing",
+"name": "Negative listing",
+"kind": "regex",
+"category": "structure",
+"text": "Not a X. Not a Y. A Z."
+},
+{
+"src": "PG",
+"src_id": "patterns/dramatic-fragmentation",
+"name": "Dramatic fragmentation",
+"kind": "regex",
+"category": "rhythm",
+"text": "X. And Y. And Z."
+},
+{
+"src": "PG",
+"src_id": "patterns/dramatic-fragmentation",
+"name": "Dramatic fragmentation",
+"kind": "regex",
+"category": "rhythm",
+"text": "That's it. That's the whole thing."
+},
+{
+"src": "PG",
+"src_id": "patterns/fake-profound-kickers",
+"name": "Fake-profound kickers",
+"kind": "judgment",
+"category": "structure",
+"text": "The future isn’t coming. It’s already here."
+},
+{
+"src": "PG",
+"src_id": "principles/be-concrete-and-specific",
+"name": "Abstraction instead of concrete detail",
+"kind": "judgment",
+"category": "content",
+"text": "The integration improved efficiency"
+},
+{
+"src": "PG",
+"src_id": "principles/protect-the-specific-fact",
+"name": "Smoothing a useful detail into generic importance",
+"kind": "judgment",
+"category": "content",
+"text": "The tool significantly improves engineering productivity"
+},
+{
+"src": "PG",
+"src_id": "principles/make-verbs-do-the-work",
+"name": "Weak verb phrases",
+"kind": "judgment",
+"category": "word-choice",
+"text": "Made a decision"
+},
+{
+"src": "PG",
+"src_id": "principles/make-verbs-do-the-work",
+"name": "Weak verb phrases",
+"kind": "judgment",
+"category": "word-choice",
+"text": "Has the ability to"
+},
+{
+"src": "PG",
+"src_id": "principles/active-voice",
+"name": "Passive voice and inanimate subjects doing human verbs",
+"kind": "judgment",
+"category": "voice",
+"text": "the decision emerged."
+},
+{
+"src": "SP",
+"src_id": "essay-phrases",
+"name": "Repeated stock phrases in LLM essays",
+"kind": "wordlist",
+"category": "inflation",
+"text": "plays a crucial role"
+},
+{
+"src": "SP",
+"src_id": "essay-phrases",
+"name": "Repeated stock phrases in LLM essays",
+"kind": "wordlist",
+"category": "inflation",
+"text": "make informed decisions"
+},
+{
+"src": "TS",
+"src_id": "1",
+"name": "Undue Emphasis on Significance, Legacy, and Broader Trends",
+"kind": "wordlist",
+"category": "inflation",
+"text": "The Statistical Institute of Catalonia was officially established in 1989, marking a pivotal moment in the evolution of regional statistics in Spain."
+},
+{
+"src": "TS",
+"src_id": "2",
+"name": "Undue Emphasis on Notability and Media Coverage",
+"kind": "wordlist",
+"category": "authority",
+"text": "Her views have been cited in The New York Times, BBC, Financial Times, and The Hindu."
+},
+{
+"src": "TS",
+"src_id": "2",
+"name": "Undue Emphasis on Notability and Media Coverage",
+"kind": "wordlist",
+"category": "authority",
+"text": "She maintains an active social media presence with over 500,000 followers."
+},
+{
+"src": "TS",
+"src_id": "3",
+"name": "Superficial Analyses with -ing Endings",
+"kind": "regex",
+"category": "inflation",
+"text": "symbolizing Texas bluebonnets, the Gulf of Mexico, and the diverse Texan landscapes, reflecting the community's deep connection to the land."
+},
+{
+"src": "TS",
+"src_id": "4",
+"name": "Promotional and Advertisement-like Language",
+"kind": "wordlist",
+"category": "inflation",
+"text": "Nestled within the breathtaking region of Gonder in Ethiopia, Alamata Raya Kobo stands as a vibrant town with a rich cultural heritage and stunning natural beauty."
+},
+{
+"src": "TS",
+"src_id": "5",
+"name": "Vague Attributions and Weasel Words",
+"kind": "wordlist",
+"category": "authority",
+"text": "Experts believe it plays a crucial role in the regional ecosystem."
+},
+{
+"src": "TS",
+"src_id": "6",
+"name": "Outline-like \"Challenges and Future Prospects\" Sections",
+"kind": "wordlist",
+"category": "structure",
+"text": "Despite its industrial prosperity, Korattur faces challenges typical of urban areas, including traffic congestion and water scarcity."
+},
+{
+"src": "TS",
+"src_id": "7",
+"name": "Overused \"AI Vocabulary\" Words",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "Additionally, a distinctive feature of Somali cuisine is the incorporation of camel meat."
+},
+{
+"src": "TS",
+"src_id": "7",
+"name": "Overused \"AI Vocabulary\" Words",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "An enduring testament to Italian colonial influence is the widespread adoption of pasta in the local culinary landscape"
+},
+{
+"src": "TS",
+"src_id": "8",
+"name": "Avoidance of \"is\"/\"are\" (Copula Avoidance)",
+"kind": "wordlist",
+"category": "word-choice",
+"text": "Gallery 825 serves as LAAA's exhibition space for contemporary art. The gallery features four separate spaces and boasts over 3,000 square feet."
+},
+{
+"src": "TS",
+"src_id": "9",
+"name": "Negative Parallelisms and Tailing Negations",
+"kind": "regex",
+"category": "structure",
+"text": "It's not merely a song, it's a statement."
+},
+{
+"src": "TS",
+"src_id": "9",
+"name": "Negative Parallelisms and Tailing Negations",
+"kind": "regex",
+"category": "structure",
+"text": "The options come from the selected item, no guessing."
+},
+{
+"src": "TS",
+"src_id": "10",
+"name": "Rule of Three Overuse",
+"kind": "judgment",
+"category": "rhythm",
+"text": "Attendees can expect innovation, inspiration, and industry insights."
+},
+{
+"src": "TS",
+"src_id": "11",
+"name": "Elegant Variation (Synonym Cycling)",
+"kind": "judgment",
+"category": "word-choice",
+"text": "The protagonist faces many challenges. The main character must overcome obstacles. The central figure eventually triumphs. The hero returns home."
+},
+{
+"src": "TS",
+"src_id": "12",
+"name": "False Ranges",
+"kind": "judgment",
+"category": "structure",
+"text": "Our journey through the universe has taken us from the singularity of the Big Bang to the grand cosmic web"
+},
+{
+"src": "TS",
+"src_id": "13",
+"name": "Passive Voice and Subjectless Fragments",
+"kind": "judgment",
+"category": "structure",
+"text": "No configuration file needed. The results are preserved automatically."
+},
+{
+"src": "TS",
+"src_id": "14",
+"name": "Em Dash Overuse",
+"kind": "regex",
+"category": "punctuation",
+"text": "The term is primarily promoted by Dutch institutions—not by the people themselves."
+},
+{
+"src": "TS",
+"src_id": "15",
+"name": "Overuse of Boldface",
+"kind": "regex",
+"category": "formatting",
+"text": "It blends **OKRs (Objectives and Key Results)**, **KPIs (Key Performance Indicators)**, and visual strategy tools"
+},
+{
+"src": "TS",
+"src_id": "16",
+"name": "Inline-Header Vertical Lists",
+"kind": "regex",
+"category": "formatting",
+"text": "- **User Experience:** The user experience has been significantly improved with a new interface."
+},
+{
+"src": "TS",
+"src_id": "16",
+"name": "Inline-Header Vertical Lists",
+"kind": "regex",
+"category": "formatting",
+"text": "- **Security:** Security has been strengthened with end-to-end encryption."
+},
+{
+"src": "TS",
+"src_id": "17",
+"name": "Title Case in Headings",
+"kind": "regex",
+"category": "formatting",
+"text": "## Strategic Negotiations And Global Partnerships"
+},
+{
+"src": "TS",
+"src_id": "18",
+"name": "Emojis",
+"kind": "regex",
+"category": "formatting",
+"text": "🚀 **Launch Phase:** The product launches in Q3"
+},
+{
+"src": "TS",
+"src_id": "18",
+"name": "Emojis",
+"kind": "regex",
+"category": "formatting",
+"text": "✅ **Next Steps:** Schedule follow-up meeting"
+},
+{
+"src": "TS",
+"src_id": "19",
+"name": "Curly Quotation Marks",
+"kind": "regex",
+"category": "punctuation",
+"text": "He said “the project is on track” but others disagreed."
+},
+{
+"src": "TS",
+"src_id": "20",
+"name": "Collaborative Communication Artifacts",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "Here is an overview of the French Revolution. I hope this helps! Let me know if you'd like me to expand on any section."
+},
+{
+"src": "TS",
+"src_id": "21",
+"name": "Knowledge-Cutoff Disclaimers",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "While specific details about the company's founding are not extensively documented in readily available sources, it appears to have been established sometime in the 1990s."
+},
+{
+"src": "TS",
+"src_id": "22",
+"name": "Sycophantic/Servile Tone",
+"kind": "wordlist",
+"category": "chat-residue",
+"text": "Great question! You're absolutely right that this is a complex topic. That's an excellent point about the economic factors."
+},
+{
+"src": "TS",
+"src_id": "23",
+"name": "Filler Phrases",
+"kind": "wordlist",
+"category": "filler",
+"text": "In order to achieve this goal"
+},
+{
+"src": "TS",
+"src_id": "23",
+"name": "Filler Phrases",
+"kind": "wordlist",
+"category": "filler",
+"text": "Due to the fact that it was raining"
+},
+{
+"src": "TS",
+"src_id": "23",
+"name": "Filler Phrases",
+"kind": "wordlist",
+"category": "filler",
+"text": "It is important to note that the data shows"
+},
+{
+"src": "TS",
+"src_id": "24",
+"name": "Excessive Hedging",
+"kind": "judgment",
+"category": "hedging",
+"text": "It could potentially possibly be argued that the policy might have some effect on outcomes."
+},
+{
+"src": "TS",
+"src_id": "25",
+"name": "Generic Positive Conclusions",
+"kind": "wordlist",
+"category": "inflation",
+"text": "The future looks bright for the company. Exciting times lie ahead as they continue their journey toward excellence."
+},
+{
+"src": "TS",
+"src_id": "26",
+"name": "Hyphenated Word Pair Overuse",
+"kind": "wordlist",
+"category": "punctuation",
+"text": "The cross-functional team delivered a high-quality, data-driven report on our client-facing tools."
+},
+{
+"src": "TS",
+"src_id": "27",
+"name": "Persuasive Authority Tropes",
+"kind": "wordlist",
+"category": "inflation",
+"text": "The real question is whether teams can adapt. At its core, what really matters is organizational readiness."
+},
+{
+"src": "TS",
+"src_id": "28",
+"name": "Signposting and Announcements",
+"kind": "wordlist",
+"category": "structure",
+"text": "Let's dive into how caching works in Next.js. Here's what you need to know."
+},
+{
+"src": "TS",
+"src_id": "29",
+"name": "Fragmented Headers",
+"kind": "judgment",
+"category": "structure",
+"text": "## Performance\n\nSpeed matters."
+},
+{
+"src": "TS",
+"src_id": "soul-1",
+"name": "Every sentence is the same length and structure",
+"kind": "judgment",
+"category": "rhythm",
+"text": "The experiment produced interesting results. The agents generated 3 million lines of code. Some developers were impressed while others were skeptical. The implications remain unclear."
+},
+{
+"src": "TS",
+"src_id": "soul-2",
+"name": "No opinions, just neutral reporting",
+"kind": "judgment",
+"category": "voice",
+"text": "The experiment produced interesting results. The agents generated 3 million lines of code. Some developers were impressed while others were skeptical. The implications remain unclear."
+},
+{
+"src": "TS",
+"src_id": "soul-3",
+"name": "No acknowledgment of uncertainty or mixed feelings",
+"kind": "judgment",
+"category": "voice",
+"text": "This is impressive."
+},
+{
+"src": "TS",
+"src_id": "soul-6",
+"name": "Reads like a Wikipedia article or press release",
+"kind": "judgment",
+"category": "voice",
+"text": "this is concerning"
+}
+]

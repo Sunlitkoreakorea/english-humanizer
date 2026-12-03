@@ -1,0 +1,2859 @@
+{
+ "about": "Merged word and phrase list. tier 'change' = readers instantly read it as AI (perception, not authorship evidence: avoid-ai-writing tier1 fp 30/377 human vs 39/517 machine docs). tier 'conditional' = normal English, only a cluster matters. src codes: see NOTICE.md. Built 2026-12-03 from 12 public lists; words named by only one list were dropped except slop-forensics corpus phrases.",
+ "entries": [
+  {
+   "id": "L-delve",
+   "word": "delve",
+   "regex": "\\bdelv(?:e|es|ed|ing|ely)\\b",
+   "tier": "change",
+   "src": [
+    "AD",
+    "BL",
+    "CB",
+    "HD",
+    "JP",
+    "KH",
+    "KJ",
+    "MS",
+    "PG",
+    "SP"
+   ],
+   "n_src": 10,
+   "fix": "look at, examine",
+   "variants": [
+    "delve",
+    "delves",
+    "delving"
+   ]
+  },
+  {
+   "id": "L-pivotal",
+   "word": "pivotal",
+   "regex": "\\bpivotal(?:ly)?\\b",
+   "tier": "change",
+   "src": [
+    "AD",
+    "BL",
+    "CB",
+    "HD",
+    "JP",
+    "KH",
+    "KJ",
+    "MS",
+    "SP"
+   ],
+   "n_src": 9,
+   "fix": "key, or say why it mattered"
+  },
+  {
+   "id": "L-tapestry",
+   "word": "tapestry",
+   "regex": "\\btapestr(?:y|ies)\\b",
+   "tier": "change",
+   "src": [
+    "AD",
+    "BL",
+    "CB",
+    "HD",
+    "JP",
+    "KH",
+    "KJ",
+    "MS",
+    "PG"
+   ],
+   "n_src": 9,
+   "fix": "say what is mixed"
+  },
+  {
+   "id": "L-meticulous",
+   "word": "meticulous",
+   "regex": "\\bmeticulous(?:ly)?\\b",
+   "tier": "change",
+   "src": [
+    "BL",
+    "CB",
+    "HD",
+    "KH",
+    "KJ",
+    "MS",
+    "PG",
+    "SP"
+   ],
+   "n_src": 8,
+   "fix": "careful",
+   "variants": [
+    "meticulous",
+    "meticulously"
+   ]
+  },
+  {
+   "id": "L-underscore",
+   "word": "underscore",
+   "regex": "\\bunderscor(?:e|es|ed|ing|ely)\\b",
+   "tier": "change",
+   "src": [
+    "AD",
+    "BL",
+    "HD",
+    "JP",
+    "KH",
+    "KJ",
+    "MS",
+    "SP"
+   ],
+   "n_src": 8,
+   "fix": "show, stress",
+   "variants": [
+    "underscore",
+    "underscores",
+    "underscoring"
+   ]
+  },
+  {
+   "id": "L-game-changer-2",
+   "word": "game-changer",
+   "regex": "\\bgame\\-changer\\b",
+   "tier": "change",
+   "src": [
+    "CB",
+    "HD",
+    "HP",
+    "JP",
+    "KH",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 7,
+   "fix": "say what it changed"
+  },
+  {
+   "id": "L-multifaceted",
+   "word": "multifaceted",
+   "regex": "\\bmultifaceted(?:s|es|ed|ing|ly)?\\b",
+   "tier": "change",
+   "src": [
+    "CB",
+    "JP",
+    "KH",
+    "KJ",
+    "MS",
+    "PG",
+    "SP"
+   ],
+   "n_src": 7,
+   "fix": "name the parts"
+  },
+  {
+   "id": "L-showcase",
+   "word": "showcase",
+   "regex": "\\bshowcas(?:e|es|ed|ing|ely)\\b",
+   "tier": "change",
+   "src": [
+    "AD",
+    "BL",
+    "HD",
+    "JP",
+    "KH",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 7,
+   "fix": "show",
+   "variants": [
+    "showcase",
+    "showcases",
+    "showcasing"
+   ]
+  },
+  {
+   "id": "L-transformative",
+   "word": "transformative",
+   "regex": "\\btransformativ(?:e|es|ed|ing|ely)\\b",
+   "tier": "change",
+   "src": [
+    "CB",
+    "JP",
+    "KH",
+    "KJ",
+    "MS",
+    "PG",
+    "SP"
+   ],
+   "n_src": 7,
+   "fix": "say what changed"
+  },
+  {
+   "id": "L-groundbreaking",
+   "word": "groundbreaking",
+   "regex": "\\bgroundbreaking(?:s|es|ed|ing|ly)?\\b",
+   "tier": "change",
+   "src": [
+    "AD",
+    "BL",
+    "HD",
+    "JP",
+    "KH",
+    "MS"
+   ],
+   "n_src": 6,
+   "fix": "new, first (if true)",
+   "variants": [
+    "groundbreaking",
+    "groundbreaking"
+   ]
+  },
+  {
+   "id": "L-realm",
+   "word": "realm",
+   "regex": "\\brealm(?:s|es|ed|ing|ly)?\\b",
+   "tier": "change",
+   "src": [
+    "HD",
+    "JP",
+    "KH",
+    "KJ",
+    "MS",
+    "PG"
+   ],
+   "n_src": 6,
+   "fix": "field, area",
+   "exclude": "realm\\s+of\\s+possibility"
+  },
+  {
+   "id": "L-seamless",
+   "word": "seamless",
+   "regex": "\\bseamless(?:ly)?\\b",
+   "tier": "change",
+   "src": [
+    "CB",
+    "HD",
+    "JP",
+    "KH",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 6,
+   "fix": "smooth, or say what doesn't break",
+   "variants": [
+    "seamless",
+    "seamlessly"
+   ]
+  },
+  {
+   "id": "L-synergy",
+   "word": "synergy",
+   "regex": "\\bsynerg(?:y|ies)\\b",
+   "tier": "change",
+   "src": [
+    "CB",
+    "HD",
+    "JP",
+    "KH",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 6,
+   "fix": "say what combines",
+   "variants": [
+    "synergy",
+    "synergies"
+   ]
+  },
+  {
+   "id": "L-testament",
+   "word": "testament",
+   "regex": "\\btestament(?:s|es|ed|ing|ly)?\\b",
+   "tier": "change",
+   "src": [
+    "AD",
+    "BL",
+    "HD",
+    "JP",
+    "KH",
+    "MS"
+   ],
+   "n_src": 6,
+   "fix": "shows"
+  },
+  {
+   "id": "L-beacon",
+   "word": "beacon",
+   "regex": "\\bbeacon(?:s|es|ed|ing|ly)?\\b",
+   "tier": "change",
+   "src": [
+    "CB",
+    "HD",
+    "KJ",
+    "MS",
+    "PG"
+   ],
+   "n_src": 5,
+   "fix": "example",
+   "exclude": "beacon\\s+(?:chain|node|frame|api|signal)|bluetooth"
+  },
+  {
+   "id": "L-embark",
+   "word": "embark",
+   "regex": "\\bembark(?:s|es|ed|ing|ly)?\\b",
+   "tier": "change",
+   "src": [
+    "HD",
+    "KH",
+    "KJ",
+    "MS",
+    "PG"
+   ],
+   "n_src": 5,
+   "fix": "start",
+   "variants": [
+    "embark",
+    "embarks"
+   ]
+  },
+  {
+   "id": "L-plethora",
+   "word": "plethora",
+   "regex": "\\bplethora(?:s|es|ed|ing|ly)?\\b",
+   "tier": "change",
+   "src": [
+    "CB",
+    "HD",
+    "JP",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 5,
+   "fix": "many"
+  },
+  {
+   "id": "L-revolutionize",
+   "word": "revolutionize",
+   "regex": "\\brevolutioniz(?:e|es|ed|ing|ely)\\b",
+   "tier": "change",
+   "src": [
+    "CB",
+    "JP",
+    "KH",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 5,
+   "fix": "change",
+   "variants": [
+    "revolutionize",
+    "revolutionizes",
+    "revolutionizing"
+   ]
+  },
+  {
+   "id": "L-unleash",
+   "word": "unleash",
+   "regex": "\\bunleash(?:s|es|ed|ing|ly)?\\b",
+   "tier": "change",
+   "src": [
+    "CB",
+    "HD",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 4,
+   "fix": "release, use",
+   "variants": [
+    "unleash",
+    "unleashes",
+    "unleashing"
+   ]
+  },
+  {
+   "id": "L-indelible-mark",
+   "word": "indelible mark",
+   "regex": "\\bindelible\\s+mark\\b",
+   "tier": "change",
+   "src": [
+    "AD",
+    "BL",
+    "JP"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-spearhead",
+   "word": "spearhead",
+   "regex": "\\bspearhead(?:s|es|ed|ing|ly)?\\b",
+   "tier": "change",
+   "src": [
+    "CB",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing",
+   "variants": [
+    "spearhead",
+    "spearheads"
+   ]
+  },
+  {
+   "id": "L-supercharge",
+   "word": "supercharge",
+   "regex": "\\bsupercharg(?:e|es|ed|ing|ely)\\b",
+   "tier": "change",
+   "src": [
+    "KH",
+    "MS",
+    "PG"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing",
+   "variants": [
+    "supercharge",
+    "supercharges"
+   ]
+  },
+  {
+   "id": "L-changing-the-game",
+   "word": "changing the game",
+   "regex": "\\bchanging\\s+the\\s+game\\b",
+   "tier": "change",
+   "src": [
+    "KH",
+    "MS"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-game-changer",
+   "word": "game changer",
+   "regex": "\\bgame\\s+changer\\b",
+   "tier": "change",
+   "src": [
+    "KH",
+    "PG"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-paradigm-shifting",
+   "word": "paradigm-shifting",
+   "regex": "\\bparadigm\\-shifting\\b",
+   "tier": "change",
+   "src": [
+    "CB",
+    "KJ"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-take-it-to-the-next-level",
+   "word": "take it to the next level",
+   "regex": "\\btake\\s+it\\s+to\\s+the\\s+next\\s+level\\b",
+   "tier": "change",
+   "src": [
+    "KH",
+    "MS"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-thought-leadership",
+   "word": "thought leadership",
+   "regex": "\\bthought\\s+leadership\\b",
+   "tier": "change",
+   "src": [
+    "KH",
+    "KJ"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-unparalleled",
+   "word": "unparalleled",
+   "regex": "\\bunparalleled(?:s|es|ed|ing|ly)?\\b",
+   "tier": "change",
+   "src": [
+    "KH",
+    "MS"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-intricate",
+   "word": "intricate",
+   "regex": "\\bintricat(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "CB",
+    "HD",
+    "JP",
+    "KH",
+    "KJ",
+    "MS",
+    "PG",
+    "SP"
+   ],
+   "n_src": 10,
+   "fix": "detailed, complex"
+  },
+  {
+   "id": "L-at-its-core",
+   "word": "at its core",
+   "regex": "\\bat\\s+its\\s+core\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "CB",
+    "HP",
+    "JP",
+    "KH",
+    "KJ",
+    "MS",
+    "PG"
+   ],
+   "n_src": 9,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-foster",
+   "word": "foster",
+   "regex": "\\bfoster(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "CB",
+    "HD",
+    "JP",
+    "KH",
+    "KJ",
+    "MS",
+    "PG",
+    "SP"
+   ],
+   "n_src": 9,
+   "fix": "build, encourage",
+   "exclude": "foster\\s+(?:care|parent\\w*|home\\w*|child\\w*|famil\\w*|kids?)",
+   "variants": [
+    "foster",
+    "fosters",
+    "fostering"
+   ]
+  },
+  {
+   "id": "L-robust",
+   "word": "robust",
+   "regex": "\\brobust(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "BL",
+    "CB",
+    "HD",
+    "JP",
+    "KH",
+    "KJ",
+    "MS",
+    "PG",
+    "SP"
+   ],
+   "n_src": 9,
+   "fix": "strong, reliable (say how)",
+   "exclude": "robust\\s+(?:standard\\s+errors?|regression|estimat\\w+)",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-crucial",
+   "word": "crucial",
+   "regex": "\\bcrucial(?:ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "CB",
+    "HD",
+    "KH",
+    "KJ",
+    "MS",
+    "SP"
+   ],
+   "n_src": 8,
+   "fix": "important (say why)",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-enduring",
+   "word": "enduring",
+   "regex": "\\benduring(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "CB",
+    "HD",
+    "JP",
+    "KJ",
+    "MS",
+    "SP"
+   ],
+   "n_src": 8,
+   "fix": "lasting"
+  },
+  {
+   "id": "L-fundamentally",
+   "word": "fundamentally",
+   "regex": "\\bfundamentally\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "CB",
+    "HP",
+    "KH",
+    "MS",
+    "PG",
+    "SP"
+   ],
+   "n_src": 8,
+   "fix": "cut, or 'at root'"
+  },
+  {
+   "id": "L-landscape",
+   "word": "landscape",
+   "regex": "\\blandscap(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "HD",
+    "HP",
+    "JP",
+    "KH",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 8,
+   "fix": "field, market",
+   "exclude": "landscap\\w*\\s+(?:architect\\w*|painting|photo\\w*|mode|orientation|design\\w*)|landscaping",
+   "variants": [
+    "landscape",
+    "landscape",
+    "landscape",
+    "landscape",
+    "landscape"
+   ]
+  },
+  {
+   "id": "L-vibrant",
+   "word": "vibrant",
+   "regex": "\\bvibrant(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "CB",
+    "HD",
+    "JP",
+    "KH",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 8,
+   "fix": "lively, busy"
+  },
+  {
+   "id": "L-harness",
+   "word": "harness",
+   "regex": "\\bharness\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "HD",
+    "JP",
+    "KH",
+    "KJ",
+    "MS",
+    "PG"
+   ],
+   "n_src": 7,
+   "fix": "use",
+   "exclude": "(?:safety|wiring|test|dog|climbing)\\s+harness"
+  },
+  {
+   "id": "L-interplay",
+   "word": "interplay",
+   "regex": "\\binterplay(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "CB",
+    "HD",
+    "KJ",
+    "MS",
+    "SP"
+   ],
+   "n_src": 7,
+   "fix": "how X and Y affect each other",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-leverage",
+   "word": "leverage",
+   "regex": "\\bleverag(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "HD",
+    "JP",
+    "KH",
+    "KJ",
+    "MS",
+    "PG",
+    "SP"
+   ],
+   "n_src": 7,
+   "fix": "use",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ],
+   "variants": [
+    "leverage",
+    "leverage",
+    "leverages",
+    "leveraging"
+   ]
+  },
+  {
+   "id": "L-navigate",
+   "word": "navigate",
+   "regex": "\\bnavigat(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "HP",
+    "JP",
+    "KH",
+    "KJ",
+    "MS",
+    "SP"
+   ],
+   "n_src": 7,
+   "fix": "handle, deal with",
+   "exclude": "navigat\\w+\\s+to\\b|navigation\\s+(?:bar|menu)",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ],
+   "variants": [
+    "navigate",
+    "navigate",
+    "navigate",
+    "navigating"
+   ]
+  },
+  {
+   "id": "L-additionally",
+   "word": "additionally",
+   "regex": "\\badditionally\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "HD",
+    "JP",
+    "KH",
+    "MS"
+   ],
+   "n_src": 6,
+   "fix": "also"
+  },
+  {
+   "id": "L-bolster",
+   "word": "bolster",
+   "regex": "\\bbolster(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "BL",
+    "CB",
+    "HD",
+    "JP",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 6,
+   "fix": "support",
+   "variants": [
+    "bolster",
+    "bolsters",
+    "bolstered"
+   ]
+  },
+  {
+   "id": "L-elevate",
+   "word": "elevate",
+   "regex": "\\belevat(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "HD",
+    "KH",
+    "KJ",
+    "MS",
+    "PG"
+   ],
+   "n_src": 6,
+   "fix": "raise, improve",
+   "exclude": "elevat\\w+\\s+(?:blood|levels?|risk|temperatures?|pressure|heart|enzyme)",
+   "variants": [
+    "elevate",
+    "elevates",
+    "elevating"
+   ]
+  },
+  {
+   "id": "L-holistic",
+   "word": "holistic",
+   "regex": "\\bholistic(?:ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "HD",
+    "KH",
+    "KJ",
+    "MS",
+    "SP"
+   ],
+   "n_src": 6,
+   "fix": "whole, overall",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-intricacies",
+   "word": "intricacies",
+   "regex": "\\bintricacies(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "CB",
+    "HD",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 6,
+   "fix": "details"
+  },
+  {
+   "id": "L-nestled",
+   "word": "nestled",
+   "regex": "\\bnestled(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "CB",
+    "HD",
+    "JP",
+    "KJ"
+   ],
+   "n_src": 6,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-nuanced",
+   "word": "nuanced",
+   "regex": "\\bnuanced(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "JP",
+    "KH",
+    "KJ",
+    "MS",
+    "SP"
+   ],
+   "n_src": 6,
+   "fix": "subtle (show the nuance)",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-paradigm",
+   "word": "paradigm",
+   "regex": "\\bparadigm(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "HD",
+    "KH",
+    "KJ",
+    "MS",
+    "SP"
+   ],
+   "n_src": 6,
+   "fix": "model, approach",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-streamline",
+   "word": "streamline",
+   "regex": "\\bstreamlin(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "JP",
+    "KH",
+    "KJ",
+    "MS",
+    "PG"
+   ],
+   "n_src": 6,
+   "fix": "simplify",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ],
+   "variants": [
+    "streamline",
+    "streamlines",
+    "streamlining"
+   ]
+  },
+  {
+   "id": "L-compelling",
+   "word": "compelling",
+   "regex": "\\bcompelling(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "JP",
+    "KH",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 5,
+   "fix": "convincing (say why)"
+  },
+  {
+   "id": "L-cornerstone",
+   "word": "cornerstone",
+   "regex": "\\bcornerston(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "HD",
+    "KH",
+    "KJ",
+    "SP"
+   ],
+   "n_src": 5,
+   "fix": "basis"
+  },
+  {
+   "id": "L-ecosystem",
+   "word": "ecosystem",
+   "regex": "\\becosystem(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "JP",
+    "KH",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 5,
+   "fix": "plainer word, or say the concrete thing",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ],
+   "variants": [
+    "ecosystem",
+    "ecosystem",
+    "ecosystem"
+   ]
+  },
+  {
+   "id": "L-empower",
+   "word": "empower",
+   "regex": "\\bempower(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KH",
+    "KJ",
+    "MS",
+    "PG"
+   ],
+   "n_src": 5,
+   "fix": "let, help",
+   "variants": [
+    "empower",
+    "empowers",
+    "empowering"
+   ]
+  },
+  {
+   "id": "L-enhance",
+   "word": "enhance",
+   "regex": "\\benhanc(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "HD",
+    "KH",
+    "SP"
+   ],
+   "n_src": 5,
+   "fix": "improve",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-exemplify",
+   "word": "exemplify",
+   "regex": "\\bexemplif(?:y|ies)\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "HD",
+    "JP",
+    "SP"
+   ],
+   "n_src": 5,
+   "fix": "plainer word, or say the concrete thing",
+   "variants": [
+    "exemplify",
+    "exemplifies"
+   ]
+  },
+  {
+   "id": "L-facilitate",
+   "word": "facilitate",
+   "regex": "\\bfacilitat(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KH",
+    "KJ",
+    "MS",
+    "PG"
+   ],
+   "n_src": 5,
+   "fix": "help, run",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ],
+   "variants": [
+    "facilitate",
+    "facilitates"
+   ]
+  },
+  {
+   "id": "L-furthermore",
+   "word": "furthermore",
+   "regex": "\\bfurthermor(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "HD",
+    "JP",
+    "KH",
+    "MS",
+    "SP"
+   ],
+   "n_src": 5,
+   "fix": "also"
+  },
+  {
+   "id": "L-garner",
+   "word": "garner",
+   "regex": "\\bgarner(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "HD",
+    "JP",
+    "MS"
+   ],
+   "n_src": 5,
+   "fix": "get, win",
+   "variants": [
+    "garner",
+    "garners",
+    "garnered"
+   ]
+  },
+  {
+   "id": "L-inherently",
+   "word": "inherently",
+   "regex": "\\binherently\\b",
+   "tier": "conditional",
+   "src": [
+    "HP",
+    "KH",
+    "MS",
+    "PG",
+    "SP"
+   ],
+   "n_src": 5,
+   "fix": "cut, or 'by nature'",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-moreover",
+   "word": "moreover",
+   "regex": "\\bmoreover(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "HD",
+    "JP",
+    "KH",
+    "MS",
+    "SP"
+   ],
+   "n_src": 5,
+   "fix": "also"
+  },
+  {
+   "id": "L-myriad",
+   "word": "myriad",
+   "regex": "\\bmyriad(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "HD",
+    "JP",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 5,
+   "fix": "many"
+  },
+  {
+   "id": "L-paramount",
+   "word": "paramount",
+   "regex": "\\bparamount(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KJ",
+    "MS",
+    "PG",
+    "SP"
+   ],
+   "n_src": 5,
+   "fix": "most important"
+  },
+  {
+   "id": "L-profound",
+   "word": "profound",
+   "regex": "\\bprofound(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "JP",
+    "MS",
+    "SP"
+   ],
+   "n_src": 5,
+   "fix": "deep, big (say how)",
+   "variants": [
+    "profound",
+    "profoundly"
+   ]
+  },
+  {
+   "id": "L-resonate",
+   "word": "resonate",
+   "regex": "\\bresonat(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "JP",
+    "KJ",
+    "MS",
+    "SP"
+   ],
+   "n_src": 5,
+   "fix": "say how people reacted",
+   "variants": [
+    "resonate",
+    "resonates"
+   ]
+  },
+  {
+   "id": "L-unprecedented",
+   "word": "unprecedented",
+   "regex": "\\bunprecedented(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "JP",
+    "KH",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 5,
+   "fix": "give the comparison"
+  },
+  {
+   "id": "L-utilize",
+   "word": "utilize",
+   "regex": "\\butiliz(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "KJ",
+    "MS",
+    "PG",
+    "SP"
+   ],
+   "n_src": 5,
+   "fix": "use",
+   "variants": [
+    "utilize",
+    "utilizes",
+    "utilizing"
+   ]
+  },
+  {
+   "id": "L-burgeoning",
+   "word": "burgeoning",
+   "regex": "\\bburgeoning(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KJ",
+    "MS",
+    "SP"
+   ],
+   "n_src": 4,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-commitment-to",
+   "word": "commitment to",
+   "regex": "\\bcommitment\\s+to\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "HD",
+    "JP"
+   ],
+   "n_src": 4,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-comprehensive",
+   "word": "comprehensive",
+   "regex": "\\bcomprehensiv(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "JP",
+    "KH",
+    "KJ"
+   ],
+   "n_src": 4,
+   "fix": "full (say what it covers)",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-cultivate",
+   "word": "cultivate",
+   "regex": "\\bcultivat(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KH",
+    "KJ",
+    "SP"
+   ],
+   "n_src": 4,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-deep-dive",
+   "word": "deep dive",
+   "regex": "\\bdeep\\s+dive\\b",
+   "tier": "conditional",
+   "src": [
+    "BL",
+    "HP",
+    "KH",
+    "KJ"
+   ],
+   "n_src": 4,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-illuminate",
+   "word": "illuminate",
+   "regex": "\\billuminat(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KH",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 4,
+   "fix": "show, explain",
+   "variants": [
+    "illuminate",
+    "illuminates"
+   ]
+  },
+  {
+   "id": "L-industry-reports",
+   "word": "industry reports",
+   "regex": "\\bindustry\\s+reports\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "HD",
+    "JP"
+   ],
+   "n_src": 4,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-inevitably",
+   "word": "inevitably",
+   "regex": "\\binevitably\\b",
+   "tier": "conditional",
+   "src": [
+    "HP",
+    "KH",
+    "MS",
+    "PG"
+   ],
+   "n_src": 4,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-innovative",
+   "word": "innovative",
+   "regex": "\\binnovativ(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "JP",
+    "KH",
+    "KJ"
+   ],
+   "n_src": 4,
+   "fix": "new (say what is new)"
+  },
+  {
+   "id": "L-make-no-mistake",
+   "word": "make no mistake",
+   "regex": "\\bmake\\s+no\\s+mistake\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "HP",
+    "KH",
+    "MS"
+   ],
+   "n_src": 4,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-remarkable",
+   "word": "remarkable",
+   "regex": "\\bremarkabl(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KH",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 4,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-renowned",
+   "word": "renowned",
+   "regex": "\\brenowned(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "HD",
+    "JP"
+   ],
+   "n_src": 4,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-setting-the-stage-for",
+   "word": "setting the stage for",
+   "regex": "\\bsetting\\s+the\\s+stage\\s+for\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "HD",
+    "JP"
+   ],
+   "n_src": 4,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-the-reality-is",
+   "word": "the reality is",
+   "regex": "\\bthe\\s+reality\\s+is\\b",
+   "tier": "conditional",
+   "src": [
+    "HP",
+    "KH",
+    "MS",
+    "PG"
+   ],
+   "n_src": 4,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-unpack",
+   "word": "unpack",
+   "regex": "\\bunpack(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "HP",
+    "KH",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 4,
+   "fix": "plainer word, or say the concrete thing",
+   "variants": [
+    "unpack",
+    "unpack",
+    "unpacks",
+    "unpacking"
+   ]
+  },
+  {
+   "id": "L-actionable",
+   "word": "actionable",
+   "regex": "\\bactionabl(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KH",
+    "KJ"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-augment",
+   "word": "augment",
+   "regex": "\\baugment(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KH",
+    "KJ"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-catalyze",
+   "word": "catalyze",
+   "regex": "\\bcatalyz(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KH",
+    "KJ"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-circle-back",
+   "word": "circle back",
+   "regex": "\\bcircle\\s+back\\b",
+   "tier": "conditional",
+   "src": [
+    "HP",
+    "KH",
+    "MS"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-double-down",
+   "word": "double down",
+   "regex": "\\bdouble\\s+down\\b",
+   "tier": "conditional",
+   "src": [
+    "HP",
+    "KH",
+    "MS"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-dynamic",
+   "word": "dynamic",
+   "regex": "\\bdynamic(?:ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KH",
+    "KJ"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-embrace",
+   "word": "embrace",
+   "regex": "\\bembrac(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KH",
+    "KJ"
+   ],
+   "n_src": 3,
+   "fix": "adopt, accept",
+   "exclude": "embrac\\w+\\s+(?:him|her|them|each\\s+other)",
+   "variants": [
+    "embrace",
+    "embrace"
+   ]
+  },
+  {
+   "id": "L-encompass",
+   "word": "encompass",
+   "regex": "\\bencompass(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KJ",
+    "SP"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-exceptional",
+   "word": "exceptional",
+   "regex": "\\bexceptional(?:ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KH",
+    "KJ"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing",
+   "variants": [
+    "exceptional",
+    "exceptionally"
+   ]
+  },
+  {
+   "id": "L-experts-argue",
+   "word": "experts argue",
+   "regex": "\\bexperts\\s+argue\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "JP"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-full-stop",
+   "word": "full stop",
+   "regex": "\\bfull\\s+stop\\b",
+   "tier": "conditional",
+   "src": [
+    "HP",
+    "KH",
+    "MS"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-impactful",
+   "word": "impactful",
+   "regex": "\\bimpactful(?:ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KH",
+    "KJ"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-in-this-article",
+   "word": "in this article",
+   "regex": "\\bin\\s+this\\s+article\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "MS",
+    "PG"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-in-today-s-world",
+   "word": "in today's world",
+   "regex": "\\bin\\s+today's\\s+world\\b",
+   "tier": "conditional",
+   "src": [
+    "HD",
+    "MS",
+    "PG"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-innovation",
+   "word": "innovation",
+   "regex": "\\binnovation(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KH",
+    "KJ"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-keen",
+   "word": "keen",
+   "regex": "\\bkeen(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 3,
+   "fix": "eager, sharp",
+   "variants": [
+    "keen",
+    "keen"
+   ]
+  },
+  {
+   "id": "L-key-turning-point",
+   "word": "key turning point",
+   "regex": "\\bkey\\s+turning\\s+point\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "HD",
+    "JP"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-lean-into",
+   "word": "lean into",
+   "regex": "\\blean\\s+into\\b",
+   "tier": "conditional",
+   "src": [
+    "HP",
+    "KH",
+    "MS"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-natural-beauty",
+   "word": "natural beauty",
+   "regex": "\\bnatural\\s+beauty\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "JP"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-on-the-same-page",
+   "word": "on the same page",
+   "regex": "\\bon\\s+the\\s+same\\s+page\\b",
+   "tier": "conditional",
+   "src": [
+    "HP",
+    "KH",
+    "MS"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-overarching",
+   "word": "overarching",
+   "regex": "\\boverarching(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "JP",
+    "KJ"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-poised",
+   "word": "poised",
+   "regex": "\\bpoised(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing",
+   "variants": [
+    "poised",
+    "poised"
+   ]
+  },
+  {
+   "id": "L-quintessential",
+   "word": "quintessential",
+   "regex": "\\bquintessential(?:ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KJ",
+    "MS"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-reflects-a-broader",
+   "word": "reflects a broader",
+   "regex": "\\breflects\\s+a\\s+broader\\b",
+   "tier": "conditional",
+   "src": [
+    "BL",
+    "HD",
+    "MS"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-reimagine",
+   "word": "reimagine",
+   "regex": "\\breimagin(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KH",
+    "KJ"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-revolutionary",
+   "word": "revolutionary",
+   "regex": "\\brevolutionar(?:y|ies)\\b",
+   "tier": "conditional",
+   "src": [
+    "HD",
+    "KH",
+    "MS"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-scalability",
+   "word": "scalability",
+   "regex": "\\bscalabilit(?:y|ies)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KH",
+    "KJ"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-scalable",
+   "word": "scalable",
+   "regex": "\\bscalabl(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KH",
+    "KJ"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-sophisticated",
+   "word": "sophisticated",
+   "regex": "\\bsophisticated(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KH",
+    "KJ"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-stunning",
+   "word": "stunning",
+   "regex": "\\bstunning(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "JP"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-take-a-step-back",
+   "word": "take a step back",
+   "regex": "\\btake\\s+a\\s+step\\s+back\\b",
+   "tier": "conditional",
+   "src": [
+    "HP",
+    "KH",
+    "MS"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-the-real-question-is",
+   "word": "the real question is",
+   "regex": "\\bthe\\s+real\\s+question\\s+is\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL",
+    "CB"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-thriving",
+   "word": "thriving",
+   "regex": "\\bthriving(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KH",
+    "KJ"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-transformation",
+   "word": "transformation",
+   "regex": "\\btransformation(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KH",
+    "KJ"
+   ],
+   "n_src": 3,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-align",
+   "word": "align",
+   "regex": "\\balign(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "SP"
+   ],
+   "n_src": 2,
+   "fix": "match, agree",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-bedrock",
+   "word": "bedrock",
+   "regex": "\\bbedrock(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "SP"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-best-practices",
+   "word": "best practices",
+   "regex": "\\bbest\\s+practices\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "KJ"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-bustling",
+   "word": "bustling",
+   "regex": "\\bbustling(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KJ"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-complexities",
+   "word": "complexities",
+   "regex": "\\bcomplexities(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "KJ",
+    "SP"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-daunting",
+   "word": "daunting",
+   "regex": "\\bdaunting(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KJ"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-diverse-array",
+   "word": "diverse array",
+   "regex": "\\bdiverse\\s+array\\b",
+   "tier": "conditional",
+   "src": [
+    "BL",
+    "HD"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-elucidate",
+   "word": "elucidate",
+   "regex": "\\belucidat(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KJ"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-focal-point",
+   "word": "focal point",
+   "regex": "\\bfocal\\s+point\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "HD"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-galvanize",
+   "word": "galvanize",
+   "regex": "\\bgalvaniz(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KJ"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-harnessing",
+   "word": "harnessing",
+   "regex": "\\bharnessing(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "MS"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-here-s-what-i-find-interesting",
+   "word": "here's what i find interesting",
+   "regex": "\\bhere's\\s+what\\s+i\\s+find\\s+interesting\\b",
+   "tier": "conditional",
+   "src": [
+    "HP",
+    "KH"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-holistically",
+   "word": "holistically",
+   "regex": "\\bholistically\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KJ"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-i-ll-say-it-again",
+   "word": "i'll say it again",
+   "regex": "\\bi'll\\s+say\\s+it\\s+again\\b",
+   "tier": "conditional",
+   "src": [
+    "HP",
+    "KH"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-immense",
+   "word": "immense",
+   "regex": "\\bimmens(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "SP"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-indispensable",
+   "word": "indispensable",
+   "regex": "\\bindispensabl(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "SP"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-instrumental",
+   "word": "instrumental",
+   "regex": "\\binstrumental(?:ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KJ"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-invaluable",
+   "word": "invaluable",
+   "regex": "\\binvaluabl(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "MS"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-it-turns-out",
+   "word": "it turns out",
+   "regex": "\\bit\\s+turns\\s+out\\b",
+   "tier": "conditional",
+   "src": [
+    "HP",
+    "KH"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-journey",
+   "word": "journey",
+   "regex": "\\bjourney(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "MS"
+   ],
+   "n_src": 2,
+   "fix": "process, the actual steps",
+   "exclude": "(?:bus|train|car|flight)\\s+journey|journey\\s+(?:time|planner)"
+  },
+  {
+   "id": "L-juxtapose",
+   "word": "juxtapose",
+   "regex": "\\bjuxtapos(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KJ"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-learnings",
+   "word": "learnings",
+   "regex": "\\blearnings(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KJ"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-make-informed-decisions",
+   "word": "make informed decisions",
+   "regex": "\\bmake\\s+informed\\s+decisions\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "SP"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-mitigate",
+   "word": "mitigate",
+   "regex": "\\bmitigat(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "SP"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-move-the-needle",
+   "word": "move the needle",
+   "regex": "\\bmove\\s+the\\s+needle\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "MS"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-nascent",
+   "word": "nascent",
+   "regex": "\\bnascent(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KJ"
+   ],
+   "n_src": 2,
+   "fix": "new, early",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-noteworthy",
+   "word": "noteworthy",
+   "regex": "\\bnoteworth(?:y|ies)\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "MS"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-optimize",
+   "word": "optimize",
+   "regex": "\\boptimiz(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "SP"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-picture-this",
+   "word": "picture this",
+   "regex": "\\bpicture\\s+this\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "MS"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-plot-twist",
+   "word": "plot twist",
+   "regex": "\\bplot\\s+twist\\b",
+   "tier": "conditional",
+   "src": [
+    "HP",
+    "KH"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-relentless",
+   "word": "relentless",
+   "regex": "\\brelentless(?:ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "MS",
+    "SP"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-resilience",
+   "word": "resilience",
+   "regex": "\\bresilienc(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "SP"
+   ],
+   "n_src": 2,
+   "fix": "say what they withstood"
+  },
+  {
+   "id": "L-resilient",
+   "word": "resilient",
+   "regex": "\\bresilient(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "SP"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-rigorous",
+   "word": "rigorous",
+   "regex": "\\brigorous(?:ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "SP"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-sea-change",
+   "word": "sea change",
+   "regex": "\\bsea\\s+change\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "MS"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-symphony",
+   "word": "symphony",
+   "regex": "\\bsymphon(?:y|ies)\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KJ"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing",
+   "variants": [
+    "symphony",
+    "symphony"
+   ]
+  },
+  {
+   "id": "L-tailored",
+   "word": "tailored",
+   "regex": "\\btailored(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "SP"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-the-heart-of-the-matter",
+   "word": "the heart of the matter",
+   "regex": "\\bthe\\s+heart\\s+of\\s+the\\s+matter\\b",
+   "tier": "conditional",
+   "src": [
+    "AD",
+    "BL"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-transform-the-way",
+   "word": "transform the way",
+   "regex": "\\btransform\\s+the\\s+way\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "MS"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-undeniably",
+   "word": "undeniably",
+   "regex": "\\bundeniably\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "SP"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-underpin",
+   "word": "underpin",
+   "regex": "\\bunderpin(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KJ"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-underpinning",
+   "word": "underpinning",
+   "regex": "\\bunderpinning(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "CB",
+    "KJ"
+   ],
+   "n_src": 2,
+   "fix": "plainer word, or say the concrete thing",
+   "variants": [
+    "underpinning",
+    "underpinnings"
+   ]
+  },
+  {
+   "id": "L-unlock",
+   "word": "unlock",
+   "regex": "\\bunlock(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "HD",
+    "KH"
+   ],
+   "n_src": 2,
+   "fix": "open, enable"
+  },
+  {
+   "id": "L-vital",
+   "word": "vital",
+   "regex": "\\bvital(?:ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "KH",
+    "MS"
+   ],
+   "n_src": 2,
+   "fix": "important",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-closer-examination-reveals",
+   "word": "closer examination reveals",
+   "regex": "\\bcloser\\s+examination\\s+reveals\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-culture-of-continuous-improvement",
+   "word": "culture of continuous improvement",
+   "regex": "\\bculture\\s+of\\s+continuous\\s+improvement\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-culture-of-continuous-learning",
+   "word": "culture of continuous learning",
+   "regex": "\\bculture\\s+of\\s+continuous\\s+learning\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-entails",
+   "word": "entails",
+   "regex": "\\bentails(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-extend-far-beyond",
+   "word": "extend far beyond",
+   "regex": "\\bextend\\s+far\\s+beyond\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-extends-beyond-mere",
+   "word": "extends beyond mere",
+   "regex": "\\bextends\\s+beyond\\s+mere\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-extends-far-beyond",
+   "word": "extends far beyond",
+   "regex": "\\bextends\\s+far\\s+beyond\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-hinges",
+   "word": "hinges",
+   "regex": "\\bhinges(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-hurdles",
+   "word": "hurdles",
+   "regex": "\\bhurdles(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-identify-areas-for-improvement",
+   "word": "identify areas for improvement",
+   "regex": "\\bidentify\\s+areas\\s+for\\s+improvement\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-inextricably",
+   "word": "inextricably",
+   "regex": "\\binextricably\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-interconnected",
+   "word": "interconnected",
+   "regex": "\\binterconnected(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-made-significant-strides",
+   "word": "made significant strides",
+   "regex": "\\bmade\\s+significant\\s+strides\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-manifest-in-various-ways",
+   "word": "manifest in various ways",
+   "regex": "\\bmanifest\\s+in\\s+various\\s+ways\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-marked-a-turning-point",
+   "word": "marked a turning point",
+   "regex": "\\bmarked\\s+a\\s+turning\\s+point\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-merely-an-academic-exercise",
+   "word": "merely an academic exercise",
+   "regex": "\\bmerely\\s+an\\s+academic\\s+exercise\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-must-move-beyond",
+   "word": "must move beyond",
+   "regex": "\\bmust\\s+move\\s+beyond\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-necessitates",
+   "word": "necessitates",
+   "regex": "\\bnecessitates(?:s|es|ed|ing|ly)?\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-offers-valuable-insights",
+   "word": "offers valuable insights",
+   "regex": "\\boffers\\s+valuable\\s+insights\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-pervasive",
+   "word": "pervasive",
+   "regex": "\\bpervasiv(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-proactive",
+   "word": "proactive",
+   "regex": "\\bproactiv(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-provide-valuable-insights",
+   "word": "provide valuable insights",
+   "regex": "\\bprovide\\s+valuable\\s+insights\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-provides-valuable-insights",
+   "word": "provides valuable insights",
+   "regex": "\\bprovides\\s+valuable\\s+insights\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-tangible",
+   "word": "tangible",
+   "regex": "\\btangibl(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing",
+   "skip_genres": [
+    "report",
+    "paper",
+    "docs"
+   ]
+  },
+  {
+   "id": "L-undeniable",
+   "word": "undeniable",
+   "regex": "\\bundeniabl(?:e|es|ed|ing|ely)\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  },
+  {
+   "id": "L-various-factors-including",
+   "word": "various factors, including",
+   "regex": "\\bvarious\\s+factors,\\s+including\\b",
+   "tier": "conditional",
+   "src": [
+    "SP"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing"
+  }
+ ]
+}

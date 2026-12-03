@@ -1,0 +1,11 @@
+{
+  "name": "english-humanizer",
+  "description": "Edit AI-sounding English so it reads like the writer without changing what it says. Merges 12 public humanizers: metrics, 98 patterns, 186 words, a content check and a post-edit guard.",
+  "version": "1.0.0",
+  "author": { "name": "Sunlitkoreakorea", "url": "https://github.com/Sunlitkoreakorea" },
+  "homepage": "https://github.com/Sunlitkoreakorea/english-humanizer",
+  "repository": "https://github.com/Sunlitkoreakorea/english-humanizer",
+  "license": "MIT",
+  "keywords": ["writing", "editing", "humanize", "ai-writing", "prose"],
+  "skills": ["./"]
+}
