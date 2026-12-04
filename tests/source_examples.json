@@ -797,7 +797,8 @@
 "name": "\"despite challenges ... continues to thrive\" (formulaic challenge)",
 "kind": "regex",
 "category": "filler",
-"text": "Despite challenges, [subject] continues to thrive"
+"text": "Despite challenges, [subject] continues to thrive",
+"test_text": "Despite challenges, the local theater continues to thrive."
 },
 {
 "src": "CB",
@@ -989,7 +990,8 @@
 "name": "Tier 3 boilerplate phrases (repeated)",
 "kind": "regex",
 "category": "word-choice",
-"text": "the intersection of (X and Y)"
+"text": "the intersection of (X and Y)",
+"test_text": "The project sits at the intersection of art and science."
 },
 {
 "src": "CB",
@@ -1013,7 +1015,8 @@
 "name": "AI transition phrases",
 "kind": "regex",
 "category": "filler",
-"text": "In today's [X]"
+"text": "In today's [X]",
+"test_text": "In today's digital world, every brand needs a voice."
 },
 {
 "src": "CB",
@@ -1405,7 +1408,8 @@
 "name": "Template phrases (slot-fill constructions)",
 "kind": "regex",
 "category": "filler",
-"text": "a [adjective] step forward for [noun]"
+"text": "a [adjective] step forward for [noun]",
+"test_text": "This is a major step forward for accessibility."
 },
 {
 "src": "CB",
@@ -1421,7 +1425,8 @@
 "name": "Template phrases (slot-fill constructions)",
 "kind": "regex",
 "category": "filler",
-"text": "I recently had the pleasure of [verb]-ing"
+"text": "I recently had the pleasure of [verb]-ing",
+"test_text": "I recently had the pleasure of meeting the new team."
 },
 {
 "src": "CB",
@@ -1429,7 +1434,8 @@
 "name": "False concession structure",
 "kind": "regex",
 "category": "structure",
-"text": "While X is impressive, Y remains a challenge"
+"text": "While X is impressive, Y remains a challenge",
+"test_text": "While the battery life is impressive, the price remains a challenge."
 },
 {
 "src": "CB",
@@ -1437,7 +1443,8 @@
 "name": "False concession structure",
 "kind": "regex",
 "category": "structure",
-"text": "Although X has made strides, Y is still an open question"
+"text": "Although X has made strides, Y is still an open question",
+"test_text": "Although the city has made strides, housing is still an open question."
 },
 {
 "src": "CB",
@@ -1637,7 +1644,8 @@
 "name": "Negative parallelism, plain contrast and split-sentence reveal",
 "kind": "regex",
 "category": "structure",
-"text": "This isn't about X, it's about Y"
+"text": "This isn't about X, it's about Y",
+"test_text": "This isn't about money, it's about trust."
 },
 {
 "src": "CB",
@@ -1645,7 +1653,8 @@
 "name": "Negative parallelism, plain contrast and split-sentence reveal",
 "kind": "regex",
 "category": "structure",
-"text": "isn't just X. It's Y."
+"text": "isn't just X. It's Y.",
+"test_text": "The app isn't just a calendar. It's a coach."
 },
 {
 "src": "CB",
@@ -3181,7 +3190,8 @@
 "name": "Binary Contrasts",
 "kind": "regex",
 "category": "structure",
-"text": "The answer isn't X. It's Y."
+"text": "The answer isn't X. It's Y.",
+"test_text": "The answer isn't more meetings. It's fewer."
 },
 {
 "src": "HP",
@@ -3189,7 +3199,8 @@
 "name": "Binary Contrasts",
 "kind": "regex",
 "category": "structure",
-"text": "stops being X and starts being Y"
+"text": "stops being X and starts being Y",
+"test_text": "The tool stops being a toy and starts being infrastructure."
 },
 {
 "src": "HP",
@@ -3197,7 +3208,8 @@
 "name": "Negative Listing",
 "kind": "regex",
 "category": "structure",
-"text": "Not a X... Not a Y... A Z."
+"text": "Not a X... Not a Y... A Z.",
+"test_text": "Not a plan... Not a promise... A habit."
 },
 {
 "src": "HP",
@@ -3205,7 +3217,8 @@
 "name": "Negative Listing",
 "kind": "regex",
 "category": "structure",
-"text": "It wasn't X. It wasn't Y. It was Z."
+"text": "It wasn't X. It wasn't Y. It was Z.",
+"test_text": "It wasn't luck. It wasn't timing. It was work."
 },
 {
 "src": "HP",
@@ -3237,7 +3250,8 @@
 "name": "Formulaic Constructions: \"By the time X, I was Y.\"",
 "kind": "regex",
 "category": "structure",
-"text": "By the time X, I was Y."
+"text": "By the time X, I was Y.",
+"test_text": "By the time we landed, I was exhausted."
 },
 {
 "src": "HP",
@@ -3245,7 +3259,8 @@
 "name": "Formulaic Constructions: \"X that isn't Y\"",
 "kind": "regex",
 "category": "structure",
-"text": "X that isn't Y"
+"text": "X that isn't Y",
+"test_text": "It is an apology that isn't an apology."
 },
 {
 "src": "HP",
@@ -3733,7 +3748,8 @@
 "name": "Binary Contrasts",
 "kind": "regex",
 "category": "structure",
-"text": "The answer isn't X. It's Y."
+"text": "The answer isn't X. It's Y.",
+"test_text": "The answer isn't more meetings. It's fewer."
 },
 {
 "src": "KH",
@@ -3741,7 +3757,8 @@
 "name": "Binary Contrasts",
 "kind": "regex",
 "category": "structure",
-"text": "stops being X and starts being Y"
+"text": "stops being X and starts being Y",
+"test_text": "The tool stops being a toy and starts being infrastructure."
 },
 {
 "src": "KH",
@@ -3749,7 +3766,8 @@
 "name": "Negative Listing",
 "kind": "regex",
 "category": "structure",
-"text": "Not a X... Not a Y... A Z."
+"text": "Not a X... Not a Y... A Z.",
+"test_text": "Not a plan... Not a promise... A habit."
 },
 {
 "src": "KH",
@@ -3757,7 +3775,8 @@
 "name": "Negative Listing",
 "kind": "regex",
 "category": "structure",
-"text": "It wasn't X. It wasn't Y. It was Z."
+"text": "It wasn't X. It wasn't Y. It was Z.",
+"test_text": "It wasn't luck. It wasn't timing. It was work."
 },
 {
 "src": "KH",
@@ -3789,7 +3808,8 @@
 "name": "Formulaic Constructions: \"By the time X, I was Y.\"",
 "kind": "regex",
 "category": "structure",
-"text": "By the time X, I was Y."
+"text": "By the time X, I was Y.",
+"test_text": "By the time we landed, I was exhausted."
 },
 {
 "src": "KH",
@@ -3797,7 +3817,8 @@
 "name": "Formulaic Constructions: \"X that isn't Y\"",
 "kind": "regex",
 "category": "structure",
-"text": "X that isn't Y"
+"text": "X that isn't Y",
+"test_text": "It is an apology that isn't an apology."
 },
 {
 "src": "KH",
@@ -3933,7 +3954,8 @@
 "name": "Syntax-restating comments (Unacceptable Code Slop)",
 "kind": "judgment",
 "category": "other",
-"text": "# Check if user is None"
+"text": "# Check if user is None",
+"excluded": "about code, not prose"
 },
 {
 "src": "KH",
@@ -3941,7 +3963,8 @@
 "name": "Syntax-restating comments (Unacceptable Code Slop)",
 "kind": "judgment",
 "category": "other",
-"text": "# Loop through all items in the list"
+"text": "# Loop through all items in the list",
+"excluded": "about code, not prose"
 },
 {
 "src": "KH",
@@ -3949,7 +3972,8 @@
 "name": "Syntax-restating comments (Unacceptable Code Slop)",
 "kind": "judgment",
 "category": "other",
-"text": "# Function to calculate invoice discount"
+"text": "# Function to calculate invoice discount",
+"excluded": "about code, not prose"
 },
 {
 "src": "KH",
@@ -3957,7 +3981,8 @@
 "name": "The Lazy Stub",
 "kind": "regex",
 "category": "other",
-"text": "// TODO: Implement remaining 10 handlers"
+"text": "// TODO: Implement remaining 10 handlers",
+"excluded": "about code, not prose"
 },
 {
 "src": "KH",
@@ -3965,7 +3990,8 @@
 "name": "The Lazy Stub",
 "kind": "regex",
 "category": "other",
-"text": "pass # Logic goes here"
+"text": "pass # Logic goes here",
+"excluded": "about code, not prose"
 },
 {
 "src": "KH",
@@ -3973,7 +3999,8 @@
 "name": "The Lazy Stub",
 "kind": "regex",
 "category": "other",
-"text": "# TODO: Connect to payment gateway API"
+"text": "# TODO: Connect to payment gateway API",
+"excluded": "about code, not prose"
 },
 {
 "src": "KH",
@@ -3981,7 +4008,8 @@
 "name": "The Mock Disguised as Real",
 "kind": "judgment",
 "category": "other",
-"text": "# Mocking successful refund for now"
+"text": "# Mocking successful refund for now",
+"excluded": "about code, not prose"
 },
 {
 "src": "KH",
@@ -3989,7 +4017,8 @@
 "name": "The Mock Disguised as Real",
 "kind": "judgment",
 "category": "other",
-"text": "\"refund_id\": \"ref_mock_12345\","
+"text": "\"refund_id\": \"ref_mock_12345\",",
+"excluded": "about code, not prose"
 },
 {
 "src": "KH",
@@ -3997,7 +4026,8 @@
 "name": "Truncated Code Outputs",
 "kind": "regex",
 "category": "other",
-"text": "... [rest of code unchanged] ..."
+"text": "... [rest of code unchanged] ...",
+"excluded": "about code, not prose"
 },
 {
 "src": "KH",
@@ -4005,7 +4035,8 @@
 "name": "Truncated Code Outputs",
 "kind": "regex",
 "category": "other",
-"text": "// ... rest of code unchanged"
+"text": "// ... rest of code unchanged",
+"excluded": "about code, not prose"
 },
 {
 "src": "KH",
@@ -4013,7 +4044,8 @@
 "name": "Fabricated Tests (tautological assertions)",
 "kind": "judgment",
 "category": "other",
-"text": "assert True == True"
+"text": "assert True == True",
+"excluded": "about code, not prose"
 },
 {
 "src": "KH",
@@ -4021,7 +4053,8 @@
 "name": "Fabricated Tests (tautological assertions)",
 "kind": "judgment",
 "category": "other",
-"text": "assert client is not None"
+"text": "assert client is not None",
+"excluded": "about code, not prose"
 },
 {
 "src": "KH",
@@ -4029,7 +4062,8 @@
 "name": "Decorative visual elements (fake window controls, bars without values, non-functional buttons)",
 "kind": "judgment",
 "category": "formatting",
-"text": "✨ Unlock AI Insights"
+"text": "✨ Unlock AI Insights",
+"excluded": "about UI and dashboard design, not prose"
 },
 {
 "src": "KH",
@@ -4045,7 +4079,8 @@
 "name": "Artificial headings and dramatic slogans",
 "kind": "judgment",
 "category": "word-choice",
-"text": "Navigating the Horizon"
+"text": "Navigating the Horizon",
+"excluded": "about UI and dashboard design, not prose"
 },
 {
 "src": "KH",
@@ -4053,7 +4088,8 @@
 "name": "Artificial headings and dramatic slogans",
 "kind": "judgment",
 "category": "word-choice",
-"text": "Unlocking Growth"
+"text": "Unlocking Growth",
+"excluded": "about UI and dashboard design, not prose"
 },
 {
 "src": "KH",
@@ -4061,7 +4097,8 @@
 "name": "Artificial headings and dramatic slogans",
 "kind": "judgment",
 "category": "word-choice",
-"text": "Candidates in motion"
+"text": "Candidates in motion",
+"excluded": "about UI and dashboard design, not prose"
 },
 {
 "src": "KH",
@@ -4069,7 +4106,8 @@
 "name": "Emoji badges",
 "kind": "regex",
 "category": "formatting",
-"text": "Welcome back, Team! 👋 Your AI-powered growth command center 🚀"
+"text": "Welcome back, Team! 👋 Your AI-powered growth command center 🚀",
+"excluded": "about UI and dashboard design, not prose"
 },
 {
 "src": "KH",
@@ -4077,7 +4115,8 @@
 "name": "Emoji badges",
 "kind": "regex",
 "category": "formatting",
-"text": "✨ Unlock AI Insights"
+"text": "✨ Unlock AI Insights",
+"excluded": "about UI and dashboard design, not prose"
 },
 {
 "src": "KJ",
@@ -4093,7 +4132,8 @@
 "name": "Template / slot-fill phrases",
 "kind": "regex",
 "category": "filler",
-"text": "a [adjective] step toward [adjective] X"
+"text": "a [adjective] step toward [adjective] X",
+"test_text": "It is a bold step toward sustainable growth."
 },
 {
 "src": "KJ",
@@ -4101,7 +4141,8 @@
 "name": "Template / slot-fill phrases",
 "kind": "regex",
 "category": "filler",
-"text": "Whether you're [X] or [Y]"
+"text": "Whether you're [X] or [Y]",
+"test_text": "Whether you're a founder or an engineer, this guide helps."
 },
 {
 "src": "KJ",
@@ -4109,7 +4150,8 @@
 "name": "Template / slot-fill phrases",
 "kind": "regex",
 "category": "filler",
-"text": "I recently had the pleasure of [verb]-ing"
+"text": "I recently had the pleasure of [verb]-ing",
+"test_text": "I recently had the pleasure of meeting the new team."
 },
 {
 "src": "KJ",
@@ -4197,7 +4239,8 @@
 "name": "Binary contrasts (the fatal family) / negative parallelism",
 "kind": "regex",
 "category": "structure",
-"text": "Not because X. Because Y."
+"text": "Not because X. Because Y.",
+"test_text": "Not because it was easy. Because it was right."
 },
 {
 "src": "KJ",
@@ -4205,7 +4248,8 @@
 "name": "Binary contrasts (the fatal family) / negative parallelism",
 "kind": "regex",
 "category": "structure",
-"text": "The answer isn't X. It's Y."
+"text": "The answer isn't X. It's Y.",
+"test_text": "The answer isn't more meetings. It's fewer."
 },
 {
 "src": "KJ",
@@ -4301,7 +4345,8 @@
 "name": "Negative listing",
 "kind": "regex",
 "category": "structure",
-"text": "Not a X... Not a Y... A Z."
+"text": "Not a X... Not a Y... A Z.",
+"test_text": "Not a plan... Not a promise... A habit."
 },
 {
 "src": "KJ",
@@ -5645,7 +5690,8 @@
 "name": "Binary contrasts",
 "kind": "regex",
 "category": "structure",
-"text": "This is not X. It's Y."
+"text": "This is not X. It's Y.",
+"test_text": "This is not a bug. It's a choice."
 },
 {
 "src": "PG",
@@ -5653,7 +5699,8 @@
 "name": "Binary contrasts",
 "kind": "regex",
 "category": "structure",
-"text": "The question isn't X, it's Y."
+"text": "The question isn't X, it's Y.",
+"test_text": "The question isn't cost, it's speed."
 },
 {
 "src": "PG",
@@ -5725,7 +5772,8 @@
 "name": "Negative listing",
 "kind": "regex",
 "category": "structure",
-"text": "Not a X. Not a Y. A Z."
+"text": "Not a X. Not a Y. A Z.",
+"test_text": "Not a plan. Not a promise. A habit."
 },
 {
 "src": "PG",
@@ -5733,7 +5781,8 @@
 "name": "Dramatic fragmentation",
 "kind": "regex",
 "category": "rhythm",
-"text": "X. And Y. And Z."
+"text": "X. And Y. And Z.",
+"test_text": "We waited. And waited. And waited."
 },
 {
 "src": "PG",

@@ -6,6 +6,9 @@
   python catalog.py --check     정규식이 모두 컴파일되는지, 번호가 겹치지 않는지 본다
 
 공개된 영어 humanizer 12개(모두 MIT)에서 뽑은 645개 항목을 대조해 합쳤다 (2026-12-03).
+2026-12-04 다시 합치기: 처음 합칠 때 줄이거나 뺀 항목을 모두 되살렸다. 이 파일의 PATTERNS 뒤에
+catalog_full.py 의 WIDEN(기존 패턴에 더한 갈래)과 NEW(새 패턴)를 붙인다. 읽어야 아는 규칙은
+references/judgment-rules.md, 낱말은 references/lexicon.json (change, conditional, weak 세 등급).
 어떤 항목을 어디로 합치고 무엇을 뺐는지는 references/merge-map.md 에 있다. 출처 약자:
   BL blader/humanizer        AD adelaidasofia/humanizer     TS tseltze/ai_humanizer (blader 2.5.1 사본)
   HP hardikpandya/stop-slop  KH kenhuangus/stop-slop        MS misbahsy/anti-ai-slop
@@ -254,8 +257,8 @@ PATTERNS = [
     P("W09", W, "\"Quietly\" as hype (\"quietly reshaping\")", "S2",
       r"\bquietly\s+(?:becom\w*|reshap\w*|transform\w*|redefin\w*|revolutioni[sz]\w*|rewrit\w*|chang\w*\s+everything|powering|"
       r"winning|taking\s+over|eating)\b", "fix", "Say what changed and for whom", "KJ"),
-    P("W10", W, "Stock hyphenated compounds (data-driven, cross-functional, end-to-end)", "S3",
-      r"\b(?:data-driven|cross-functional|end-to-end|high-quality|real-time|decision-making|well-known|long-term|client-facing|"
+    P("W10", W, "Stock hyphenated compounds (data-driven, cross-functional, best-in-class)", "S3",
+      r"\b(?:data-driven|cross-functional|high-quality|real-time|decision-making|well-known|long-term|client-facing|"
       r"user-friendly|cutting-edge|game-changing|forward-thinking|results-driven|detail-oriented|future-proof|mission-critical|"
       r"best-in-class|world-class|state-of-the-art|next-generation|ever-evolving)\b", "density",
       "Keep the ones that carry meaning; cut the decorative ones", "BL:10 AD:26 TS:26 CB", min_doc=3),
@@ -450,6 +453,34 @@ PATTERNS = [
       r"\bthe\s+broader\s+(?:landscape|ecosystem|context)\b", "density", "Name the specific thing", "CB KH", min_doc=3),
 ]
 
+
+def _apply_full_merge():
+    """2026-12-04 다시 합치기: catalog_full.py 의 WIDEN 은 기존 패턴에 갈래를 더하고, NEW 는 같은 묶음 끝에 넣는다."""
+    from catalog_full import NEW, WIDEN
+    by = {p["id"]: p for p in PATTERNS}
+    for pid, extra, src in WIDEN:
+        p = by[pid]
+        p["regex"] = "(?:%s)|(?:%s)" % (_bare(p["regex"]), extra)
+        p["src"] = p["src"] + " " + src + "(+)"
+    for q in NEW:
+        last = max(i for i, p in enumerate(PATTERNS) if p["group"] == q["group"])
+        PATTERNS.insert(last + 1, q)
+    # branches of source regexes that the first merge dropped (source_regex.UNION, found by the branch check)
+    from source_regex import UNION
+    by = {p["id"]: p for p in PATTERNS}
+    added = {}
+    for pid, key, rx in UNION:
+        if pid == "S46":            # S46 is built from these rows in catalog_full
+            continue
+        p = by[pid]
+        p["regex"] = "(?:%s)|(?:%s)" % (_bare(p["regex"]), rx)
+        added.setdefault(pid, []).append(key)
+    for pid, keys in added.items():
+        by[pid]["src"] += " " + " ".join(sorted(set(k + "(u)" for k in keys)))
+
+
+_apply_full_merge()
+
 # 정규식으로는 못 찾고 읽어야 아는 것. 진단 뒤에 이 목록으로 한 번 훑는다.
 JUDGMENT = [
     ("J01", "Synonym cycling", "The same thing gets a new name each time (the city, the metropolis, the urban center). Pick one name.",
@@ -487,6 +518,35 @@ JUDGMENT = [
      "MS KJ CB"),
     ("J22", "Register drift", "One section casual, the next formal. Keep the writer's register throughout.", "KJ"),
 ]
+
+# J 점검표는 먼저 훑는 짧은 목록이다. 원본 규칙 226개 전체는 references/judgment-rules.md (JR 번호) 에 있고,
+# 아래는 J 하나가 어느 JR 규칙들의 요약인지 이름으로 잇는다 (JR 번호는 다시 만들 때 바뀔 수 있어 이름으로 찾는다).
+J_TO_RULES = {
+    "J01": ["Synonym cycling"], "J02": ["False ranges"], "J03": ["Every sentence the same length"],
+    "J04": ["Every paragraph or section ends on a neat takeaway", "One-line closers"],
+    "J05": ["Uniform paragraph length and shape", "One job per paragraph"],
+    "J06": ["Heading restated in the first line"], "J07": ["Re-explaining what the reader knows"],
+    "J08": ["Writing about the document"], "J09": ["Portability test"],
+    "J10": ["Canonical detail", "Chimera proper noun"], "J11": ["Instrumentless precision"],
+    "J12": ["Too balanced", "Too Positive"], "J13": ["Passive voice"], "J14": ["Mannered prose"],
+    "J15": ["Invented labels"], "J16": ["Scheduled humility beat"],
+    "J17": ["Bullets where prose belongs", "Headers over stub sections", "De-bulleted list"],
+    "J18": ["Deltas without comparative baselines"], "J19": ["Component figures that do not sum"],
+    "J20": ["Citation defects"], "J21": ["Scrubbed slop"], "J22": ["Register discontinuity"],
+}
+
+
+def judgment_links():
+    """J 번호 -> JR 번호 목록. judgment-rules.json 이 없거나 이름이 안 맞으면 빈 목록."""
+    path = os.path.join(HERE, "..", "references", "judgment-rules.json")
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as f:
+        rules = json.load(f)["rules"]
+    out = {}
+    for jid, names in J_TO_RULES.items():
+        out[jid] = [r["id"] for n in names for r in rules if r["name"].lower().startswith(n.lower())]
+    return out
 
 
 def compiled():
@@ -540,11 +600,13 @@ def dump():
             fix += " (제외 장르: %s)" % ", ".join(p["exempt"])
         lines.append("| %s | %s | %s | %s | %s | %s | %s | %s |" % (
             p["id"], p["name"].replace("|", "/"), p["sev"], act[p["action"]], crit, fix.replace("|", "/"), p["evidence"], p["src"]))
-    lines += ["", "## J 읽어야 아는 것 (정규식 없음)", "",
-              "진단 스크립트가 못 찾는다. 2층 결과를 본 뒤 글을 한 번 읽으며 이 목록으로 확인한다.", "",
-              "| 번호 | 이름 | 확인 방법 | 출처 |", "|---|---|---|---|"]
+    links = judgment_links()
+    lines += ["", "## J 읽어야 아는 것 (정규식 없음, 먼저 훑는 요약)", "",
+              "진단 스크립트가 못 찾는다. 아래 22개는 자주 나오는 것만 줄인 요약이다. 원본 규칙 전체(JR 번호)는 "
+              "`references/judgment-rules.md`에 있고, 진단 뒤에 그 파일을 처음부터 끝까지 읽는다.", "",
+              "| 번호 | 이름 | 확인 방법 | 전체 규칙 | 출처 |", "|---|---|---|---|---|"]
     for jid, name, test, src in JUDGMENT:
-        lines.append("| %s | %s | %s | %s |" % (jid, name, test, src))
+        lines.append("| %s | %s | %s | %s | %s |" % (jid, name, test, ", ".join(links.get(jid, [])) or "-", src))
     with open(os.path.join(ref, "pattern-catalog.md"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines) + "\n")
     return len(PATTERNS)

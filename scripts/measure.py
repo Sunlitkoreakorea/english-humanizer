@@ -8,7 +8,8 @@
 판정 문턱은 avoid-ai-writing 의 오탐 평가(사람 글 377편, 기계 글 517편, 2026-11-29)에서 사람 글에 거의 안 걸리고
 기계 글을 가른 지표만 쓴다. 문턱마다 그 평가의 건수를 붙였다 (fp 사람/기계).
   strong        문장 길이 균일 (fp 8/137)
-  machine-only  문단별 문장부호 밀도 균일 (0/24), 문단 사이 리듬 균일 (0/11), 낱말 다양성 낮음 (0/26), 짧은 명사구 글머리표 (0/9)
+  machine-only  문단별 문장부호 밀도 균일 (0/24), 문단 사이 리듬 균일 (0/11), 낱말 다양성 낮음 (0/26), 짧은 명사구 글머리표 (0/9),
+                기능어 3연쇄 엔트로피 낮음 (0/6, 2026-12-04 다시 합치기에서 추가)
   hint          문두 연결어 (같은 평가에서 판별력 없음 23/29), 셋씩 묶기, 고른 리듬(cv < 0.35)
 긴 줄표는 글쓴이 규칙(2026-12-03)에 따라 하나라도 있으면 지운다. 그 판정은 2층 패턴 P01 이 하고, 여기서는 개수만 보여 준다.
 (같은 평가에서는 사람 글에 더 많았지만(38/8) 글쓴이 규칙이 우선한다.)
@@ -57,7 +58,13 @@ METRIC_INFO = [
     ("punct_para_cv", "spread of punctuation density across paragraphs", 2),
     ("burst_cv_sd", "spread of rhythm across paragraphs (sd of per-paragraph spread)", 3),
     ("np_bullet_run", "longest run of bare noun-phrase bullets", 0),
+    ("fnword_tri_entropy", "grammar variety (function-word trigrams; needs 150+ words)", 3),
 ]
+
+# avoid-ai-writing detector 의 기능어 70개 (fnword-trigram-entropy). 나머지 낱말은 '_' 하나로 접는다.
+FNWORDS = set("""the a an and or but of to in on at by for with from as is was are were be been being have has had
+do does did will would should could may might must can this that these those it its they them their there here
+we our us i you your he she his her him not no so if then than when where which who what how why because""".split())
 
 FUNC_VERB = re.compile(r"\b(is|are|was|were|be|been|being|am|has|have|had|do|does|did|can|could|will|would|shall|should|"
                        r"may|might|must)\b|n['’]t\b", re.I)
@@ -80,6 +87,20 @@ def cv(xs):
     if m == 0:
         return 0.0
     return math.sqrt(sum((x - m) ** 2 for x in xs) / len(xs)) / m
+
+
+def fnword_entropy(W):
+    """기능어 3연쇄의 정규화 섀넌 엔트로피 (avoid-ai-writing 정의를 옮김). 150단어 미만이거나 3연쇄가 50개 미만이면 None."""
+    if len(W) < 150:
+        return None, 0
+    mapped = [t if t in FNWORDS else "_" for t in (w.lower() for w in W)]
+    seq = [x for i, x in enumerate(mapped) if x != "_" or (i > 0 and mapped[i - 1] != "_")]
+    total = len(seq) - 2
+    if total < 50:
+        return None, 0
+    tri = Counter(tuple(seq[i:i + 3]) for i in range(total))
+    h = -sum((c / total) * math.log2(c / total) for c in tri.values())
+    return (h / math.log2(len(tri)) if len(tri) > 1 else 1.0), len(tri)
 
 
 def measure_blocks(blocks):
@@ -150,6 +171,7 @@ def measure_blocks(blocks):
                 best = max(best, len(run))
         run = []
     M["np_bullet_run"] = best
+    M["fnword_tri_entropy"], M["fnword_tri_distinct"] = fnword_entropy(W)
     M["top_starters"] = Counter(STARTERS.match(s).group(1) for s in sents if STARTERS.match(s)).most_common(5)
     return M
 
@@ -180,6 +202,9 @@ def judge(M, genre="essay"):
             "low word variety (fp 0/26; narrow technical topics and second-language writing are also low)")
     if M["np_bullet_run"] >= 5 and genre != "docs":
         add("np_bullet_run", M["np_bullet_run"], "high", "machine-only", "5+ bullets of bare noun phrases (fp 0/9)")
+    if M.get("fnword_tri_entropy") is not None and (M["fnword_tri_entropy"] < 0.82 or M["fnword_tri_distinct"] == 1):
+        add("fnword_tri_entropy", M["fnword_tri_entropy"], "low", "machine-only",
+            "the same grammar skeleton repeats (function-word trigram entropy < 0.82; fp 0/6)")
     if M["starter_pct"] > (20.0 if formal else 15.0):
         add("starter_pct", M["starter_pct"], "high", "hint", "transition openers pile up (alone not a sign: fp 23/29)")
     if not formal and M["triad_1000"] > 6.0:

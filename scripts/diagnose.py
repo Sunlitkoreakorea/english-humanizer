@@ -252,6 +252,16 @@ def main(argv=None):
         print("\n  watch-list words once each (fine): " + ", ".join(cond_words))
     if not change and not cond and n_cond_words == 0:
         print("  none")
+    # weak: 목록 하나만 꼽았거나, 사람 글에도 흔하거나, 빈칸 틀인 낱말 (2026-12-04 다시 합치기). 3번 이상 되풀이될 때만 보이고 작업량은 바꾸지 않는다
+    weak_ids = {e["id"] for e in lexicon if e["id"] in lex and e["tier"] == "weak"}
+    weak_rep = [e for e in lexicon if e["id"] in weak_ids and len(lex[e["id"]]) >= 3]
+    if weak_rep:
+        print("\n[Weak list, repeated 3+ times] %d   (named by one source list, very common, or a slot template;"
+              " a hint only, never changes the amount of work)" % len(weak_rep))
+        for e in weak_rep:
+            print("  %s: %d   %s" % (e["word"], len(lex[e["id"]]), e.get("fix", "")))
+    if weak_ids:
+        print("  weak-list words seen once or twice are not shown (%d different)" % len(weak_ids - {e["id"] for e in weak_rep}))
 
     user_rules = load_user_rules()
     user_hits = []
@@ -282,7 +292,8 @@ def main(argv=None):
                  len([f for f in flags if f.get("strength") != "hint"]), len({h["name"] for h in user_hits}))
     print("\n" + "=" * 64)
     print("Suggested amount of work: " + hint)
-    print("Also read the judgment checklist in references/pattern-catalog.md (patterns no regex can find).")
+    print("Next: read references/judgment-rules.md from start to end (135 rules no regex can find; "
+          "rules with a 'Scripts' line are partly measured above, the rest only reading finds).")
     if a.json:
         out = {"file": a.file, "genre": a.genre, "metrics": M, "flags": flags, "route": hint,
                "patterns": {pid: {k: v for k, v in c.items()} for pid, c in counts.items()},

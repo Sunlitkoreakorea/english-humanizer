@@ -1,0 +1,5620 @@
+[
+{
+"word": "-",
+"src": [
+"KH"
+],
+"why": "needs its construction or position; the source regex (KH:structures/connecting-dashes) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "–",
+"src": [
+"BL",
+"KH"
+],
+"why": "covered by pattern P01"
+},
+{
+"word": "—",
+"src": [
+"AD",
+"BL",
+"CB",
+"HD",
+"HP",
+"JP",
+"KH",
+"PG"
+],
+"why": "covered by pattern P01"
+},
+{
+"word": "‘",
+"src": [
+"HD"
+],
+"why": "covered by pattern P02"
+},
+{
+"word": "’",
+"src": [
+"HD"
+],
+"why": "covered by pattern P02"
+},
+{
+"word": "“",
+"src": [
+"AD",
+"BL",
+"HD",
+"JP"
+],
+"why": "covered by pattern P02"
+},
+{
+"word": "”",
+"src": [
+"AD",
+"BL",
+"HD",
+"JP"
+],
+"why": "covered by pattern P02"
+},
+{
+"word": "→",
+"src": [
+"BL"
+],
+"why": "covered by pattern F04"
+},
+{
+"word": "+1",
+"src": [
+"HD"
+],
+"why": "needs its construction or position; the source regex (HD:rule12/copy-paste-artifacts) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "--",
+"src": [
+"BL",
+"CB",
+"JP"
+],
+"why": "covered by pattern P01"
+},
+{
+"word": "so",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S45"
+},
+{
+"word": "#ai",
+"src": [
+"CB"
+],
+"why": "covered by pattern F06"
+},
+{
+"word": "---",
+"src": [
+"KH"
+],
+"why": "covered by pattern F05"
+},
+{
+"word": "role",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:trailing-significance-participle) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "very",
+"src": [
+"MS"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "#web3",
+"src": [
+"CB"
+],
+"why": "covered by pattern F06"
+},
+{
+"word": "boast",
+"src": [
+"HD"
+],
+"why": "covered by pattern W01"
+},
+{
+"word": "never",
+"src": [
+"HP",
+"KH",
+"MS"
+],
+"why": "covered by pattern W06"
+},
+{
+"word": "quite",
+"src": [
+"MS"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "speed",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:tradeoff-free-promise) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "truly",
+"src": [
+"CB",
+"HP",
+"KH",
+"MS",
+"PG"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "[todo]",
+"src": [
+"CB"
+],
+"why": "covered by pattern C04"
+},
+{
+"word": "always",
+"src": [
+"HP",
+"KH",
+"MS"
+],
+"why": "covered by pattern W06"
+},
+{
+"word": "appeal",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:trailing-significance-participle) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "boasts",
+"src": [
+"CB",
+"HD",
+"JP",
+"KJ",
+"MS"
+],
+"why": "covered by pattern W01"
+},
+{
+"word": "deeply",
+"src": [
+"HP",
+"KH",
+"MS"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "fairly",
+"src": [
+"MS"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "highly",
+"src": [
+"MS"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "legacy",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:trailing-significance-participle) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "nobody",
+"src": [
+"HP",
+"KH",
+"MS"
+],
+"why": "covered by pattern W06"
+},
+{
+"word": "really",
+"src": [
+"HP",
+"KH",
+"MS"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "simply",
+"src": [
+"HP",
+"KH",
+"MS",
+"PG"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "#crypto",
+"src": [
+"CB"
+],
+"why": "covered by pattern F06"
+},
+{
+"word": "control",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:tradeoff-free-promise) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "footgun",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W08"
+},
+{
+"word": "genuine",
+"src": [
+"CB"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "oaicite",
+"src": [
+"HD",
+"KJ"
+],
+"why": "covered by pattern C05"
+},
+{
+"word": "quality",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:tradeoff-free-promise) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "summary",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:skill:formulaic-section-headers) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "tied to",
+"src": [
+"BL"
+],
+"why": "covered by pattern I14"
+},
+{
+"word": "accuracy",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:tradeoff-free-promise) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "actually",
+"src": [
+"AD",
+"BL",
+"HP",
+"KH",
+"KJ",
+"MS",
+"PG"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "as an ai",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "boasts a",
+"src": [
+"AD",
+"JP"
+],
+"why": "covered by pattern W01"
+},
+{
+"word": "commence",
+"src": [
+"CB",
+"KJ"
+],
+"why": "covered by pattern W02"
+},
+{
+"word": "everyone",
+"src": [
+"HP",
+"KH",
+"MS"
+],
+"why": "covered by pattern W06"
+},
+{
+"word": "heads up",
+"src": [
+"BL"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "honestly",
+"src": [
+"HP",
+"KH",
+"MS",
+"PG"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "overview",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:skill:formulaic-section-headers) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "security",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:tradeoff-free-promise) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "somewhat",
+"src": [
+"MS"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "stand as",
+"src": [
+"CB"
+],
+"why": "covered by pattern W01"
+},
+{
+"word": "[cite: n]",
+"src": [
+"KJ"
+],
+"why": "needs its construction or position; the source regex (KJ:machine-reference-artifacts) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "ascertain",
+"src": [
+"CB",
+"KJ"
+],
+"why": "covered by pattern W02"
+},
+{
+"word": "basically",
+"src": [
+"MS"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "buckle up",
+"src": [
+"MS"
+],
+"why": "covered by pattern S26"
+},
+{
+"word": "certainly",
+"src": [
+"AD",
+"BL",
+"CB",
+"JP",
+"KH",
+"MS"
+],
+"why": "covered by pattern W04,W05"
+},
+{
+"word": "commenced",
+"src": [
+"CB"
+],
+"why": "covered by pattern W02"
+},
+{
+"word": "commences",
+"src": [
+"CB"
+],
+"why": "covered by pattern W02"
+},
+{
+"word": "everybody",
+"src": [
+"HP",
+"KH",
+"MS"
+],
+"why": "covered by pattern W06"
+},
+{
+"word": "extremely",
+"src": [
+"MS"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "genuinely",
+"src": [
+"CB",
+"HP",
+"KH",
+"MS"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "grok_card",
+"src": [
+"CB",
+"HD",
+"KJ"
+],
+"why": "covered by pattern C05"
+},
+{
+"word": "honestly?",
+"src": [
+"BL"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "i cannot…",
+"src": [
+"HD"
+],
+"why": "needs its construction or position; the source regex (HD:tells/9-historical-fading-tells) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "influence",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:trailing-significance-participle) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "linked to",
+"src": [
+"BL"
+],
+"why": "covered by pattern I14"
+},
+{
+"word": "literally",
+"src": [
+"HP",
+"KH",
+"MS",
+"PG"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "long-term",
+"src": [
+"AD",
+"BL"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "real talk",
+"src": [
+"BL"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "real-time",
+"src": [
+"AD",
+"BL"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "serves as",
+"src": [
+"BL",
+"CB",
+"HD",
+"JP",
+"KH",
+"KJ"
+],
+"why": "covered by pattern W01,I01"
+},
+{
+"word": "stands as",
+"src": [
+"BL",
+"CB",
+"HD",
+"JP"
+],
+"why": "covered by pattern W01,I01"
+},
+{
+"word": "to sum up",
+"src": [
+"JP",
+"KH",
+"MS"
+],
+"why": "covered by pattern S22"
+},
+{
+"word": "*mic drop*",
+"src": [
+"CB"
+],
+"why": "covered by pattern V03"
+},
+{
+"word": "*sips tea*",
+"src": [
+"CB"
+],
+"why": "covered by pattern V03"
+},
+{
+"word": "[your ...]",
+"src": [
+"CB"
+],
+"why": "covered by pattern C04"
+},
+{
+"word": "absolutely",
+"src": [
+"CB",
+"JP",
+"MS"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "all in all",
+"src": [
+"MS"
+],
+"why": "covered by pattern S22"
+},
+{
+"word": "ascertains",
+"src": [
+"CB"
+],
+"why": "covered by pattern W02"
+},
+{
+"word": "boasts [a]",
+"src": [
+"AD",
+"BL"
+],
+"why": "covered by pattern W01"
+},
+{
+"word": "commencing",
+"src": [
+"CB"
+],
+"why": "covered by pattern W02"
+},
+{
+"word": "commitment",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:trailing-significance-participle) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "conclusion",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:skill:formulaic-section-headers) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "dedication",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:trailing-significance-participle) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "definitely",
+"src": [
+"MS"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "guardrails",
+"src": [
+"KH",
+"KJ"
+],
+"why": "covered by pattern W08"
+},
+{
+"word": "here's how",
+"src": [
+"KH"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "here's why",
+"src": [
+"KH"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "importance",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:trailing-significance-participle) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "in summary",
+"src": [
+"CB",
+"HD",
+"KH",
+"MS"
+],
+"why": "covered by pattern S22"
+},
+{
+"word": "incredibly",
+"src": [
+"MS"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "inevitably",
+"src": [
+"HP",
+"KH",
+"MS",
+"PG"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "inherently",
+"src": [
+"HP",
+"KH",
+"MS",
+"PG",
+"SP"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "isn't just",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:negative-parallelism:reveal) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "key points",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:skill:formulaic-section-headers) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "many argue",
+"src": [
+"HD",
+"MS",
+"PG"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "must-visit",
+"src": [
+"AD",
+"BL",
+"JP"
+],
+"why": "covered by pattern I03"
+},
+{
+"word": "put simply",
+"src": [
+"KH"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "quick note",
+"src": [
+"BL"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "seamlessly",
+"src": [
+"CB",
+"KJ",
+"MS"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "simply put",
+"src": [
+"KH",
+"MS"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "sure thing",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "well-known",
+"src": [
+"AD",
+"BL"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "xx/xx/yyyy",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:ai-placeholder) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "yyyy-xx-xx",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:ai-placeholder) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "#futuretech",
+"src": [
+"CB"
+],
+"why": "covered by pattern F06"
+},
+{
+"word": "#innovation",
+"src": [
+"CB"
+],
+"why": "covered by pattern F06"
+},
+{
+"word": "#technology",
+"src": [
+"CB"
+],
+"why": "covered by pattern F06"
+},
+{
+"word": "[recipient]",
+"src": [
+"CB"
+],
+"why": "covered by pattern C04"
+},
+{
+"word": "any and all",
+"src": [
+"MS"
+],
+"why": "covered by pattern W06"
+},
+{
+"word": "ascertained",
+"src": [
+"CB"
+],
+"why": "covered by pattern W02"
+},
+{
+"word": "data-driven",
+"src": [
+"AD"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "do the work",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "effectively",
+"src": [
+"CB",
+"KJ",
+"MS"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "essentially",
+"src": [
+"KH",
+"MS"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "experts say",
+"src": [
+"HD",
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "flexibility",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:tradeoff-free-promise) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "focal point",
+"src": [
+"AD",
+"HD"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "great point",
+"src": [
+"MS"
+],
+"why": "covered by pattern C02,C08"
+},
+{
+"word": "importantly",
+"src": [
+"CB",
+"HD",
+"HP",
+"KH",
+"KJ",
+"MS",
+"PG"
+],
+"why": "covered by pattern W05"
+},
+{
+"word": "in order to",
+"src": [
+"AD",
+"CB",
+"JP",
+"KJ",
+"MS",
+"PG"
+],
+"why": "covered by pattern W02,X01"
+},
+{
+"word": "in terms of",
+"src": [
+"CB",
+"PG"
+],
+"why": "covered by pattern X02"
+},
+{
+"word": "let me know",
+"src": [
+"AD",
+"BL"
+],
+"why": "covered by pattern C12"
+},
+{
+"word": "let's delve",
+"src": [
+"CB"
+],
+"why": "covered by pattern S26"
+},
+{
+"word": "marking the",
+"src": [
+"BL"
+],
+"why": "covered by pattern I02"
+},
+{
+"word": "most people",
+"src": [
+"MS"
+],
+"why": "covered by pattern A02"
+},
+{
+"word": "no guessing",
+"src": [
+"AD"
+],
+"why": "needs its construction or position; the source regex (AD:9) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "not x but y",
+"src": [
+"BL"
+],
+"why": "needs its construction or position; the source regex (BL:1) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "performance",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:tradeoff-free-promise) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "reliability",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:tradeoff-free-promise) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "shaping the",
+"src": [
+"BL"
+],
+"why": "covered by pattern I02"
+},
+{
+"word": "the pull of",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "turn0search",
+"src": [
+"KJ"
+],
+"why": "needs its construction or position; the source regex (KJ:machine-reference-artifacts) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "undoubtedly",
+"src": [
+"CB",
+"KH",
+"KJ",
+"MS"
+],
+"why": "covered by pattern W05"
+},
+{
+"word": "utm_source=",
+"src": [
+"HD"
+],
+"why": "covered by pattern C05"
+},
+{
+"word": "we all know",
+"src": [
+"MS"
+],
+"why": "covered by pattern A02"
+},
+{
+"word": "world-class",
+"src": [
+"CB",
+"HD",
+"KH",
+"KJ",
+"MS"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "zero config",
+"src": [
+"CB"
+],
+"why": "covered by pattern I12"
+},
+{
+"word": "[insert ...]",
+"src": [
+"CB"
+],
+"why": "covered by pattern C04"
+},
+{
+"word": "as an ai, i…",
+"src": [
+"HD"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "as of [date]",
+"src": [
+"AD",
+"BL",
+"JP"
+],
+"why": "needs its construction or position; the source regex (AD:21) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "as requested",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "as we'll see",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S27"
+},
+{
+"word": "ascertaining",
+"src": [
+"CB"
+],
+"why": "covered by pattern W02"
+},
+{
+"word": "breathtaking",
+"src": [
+"AD",
+"BL",
+"JP"
+],
+"why": "covered by pattern I03"
+},
+{
+"word": "connected to",
+"src": [
+"BL"
+],
+"why": "covered by pattern I14"
+},
+{
+"word": "cutting-edge",
+"src": [
+"CB",
+"HD",
+"JP",
+"KH",
+"KJ",
+"MS",
+"PG"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "deeply human",
+"src": [
+"CB"
+],
+"why": "covered by pattern W04,W07"
+},
+{
+"word": "every single",
+"src": [
+"MS"
+],
+"why": "covered by pattern W06"
+},
+{
+"word": "everyone can",
+"src": [
+"KH"
+],
+"why": "covered by pattern W06"
+},
+{
+"word": "failure mode",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W08"
+},
+{
+"word": "feel free to",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "future-proof",
+"src": [
+"KH"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "ground truth",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W08"
+},
+{
+"word": "high-quality",
+"src": [
+"AD",
+"BL"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "in an era of",
+"src": [
+"JP",
+"MS"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "introduction",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:skill:formulaic-section-headers) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "isn't merely",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:negative-parallelism:reveal) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "isn't simply",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:negative-parallelism:reveal) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "let's unpack",
+"src": [
+"CB",
+"KH"
+],
+"why": "covered by pattern S26"
+},
+{
+"word": "load-bearing",
+"src": [
+"CB",
+"KJ"
+],
+"why": "covered by pattern W08"
+},
+{
+"word": "many believe",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "matters most",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "not x, but y",
+"src": [
+"JP",
+"KH"
+],
+"why": "covered by pattern S01,S04"
+},
+{
+"word": "not x. but y",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S04"
+},
+{
+"word": "oai_citation",
+"src": [
+"CB",
+"HD"
+],
+"why": "covered by pattern C05"
+},
+{
+"word": "picture this",
+"src": [
+"KH",
+"MS"
+],
+"why": "covered by pattern S33"
+},
+{
+"word": "real results",
+"src": [
+"KH"
+],
+"why": "covered by pattern W03"
+},
+{
+"word": "real-time ai",
+"src": [
+"KH"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "rich history",
+"src": [
+"HD"
+],
+"why": "covered by pattern I03"
+},
+{
+"word": "significance",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:trailing-significance-participle) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "some critics",
+"src": [
+"BL"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "studies show",
+"src": [
+"HD",
+"MS",
+"PG"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "successfully",
+"src": [
+"MS"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "surface area",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W08"
+},
+{
+"word": "surprisingly",
+"src": [
+"CB",
+"KJ"
+],
+"why": "covered by pattern W05"
+},
+{
+"word": "surveys show",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "testament to",
+"src": [
+"AD",
+"CB",
+"KH",
+"KJ"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "the thing is",
+"src": [
+"BL"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "the truth is",
+"src": [
+"CB",
+"HP",
+"KH",
+"MS",
+"PG"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "this matters",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "to be honest",
+"src": [
+"CB"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "to summarize",
+"src": [
+"CB",
+"KH",
+"MS"
+],
+"why": "covered by pattern S22"
+},
+{
+"word": "turn0search0",
+"src": [
+"HD"
+],
+"why": "covered by pattern C05"
+},
+{
+"word": "what's next?",
+"src": [
+"CB"
+],
+"why": "covered by pattern S16"
+},
+{
+"word": "worth a look",
+"src": [
+"CB"
+],
+"why": "covered by pattern X04"
+},
+{
+"word": "worth naming",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I06"
+},
+{
+"word": "you're right",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "*chef's kiss*",
+"src": [
+"CB"
+],
+"why": "covered by pattern V03"
+},
+{
+"word": "*sips coffee*",
+"src": [
+"CB"
+],
+"why": "covered by pattern V03"
+},
+{
+"word": "attached_file",
+"src": [
+"HD"
+],
+"why": "covered by pattern C05"
+},
+{
+"word": "best-in-class",
+"src": [
+"CB",
+"HD",
+"KH",
+"KJ",
+"MS"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "bookmark this",
+"src": [
+"CB"
+],
+"why": "covered by pattern I09"
+},
+{
+"word": "client-facing",
+"src": [
+"AD",
+"BL"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "data suggests",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "deeply flawed",
+"src": [
+"CB"
+],
+"why": "covered by pattern W04,W07"
+},
+{
+"word": "deeply rooted",
+"src": [
+"AD",
+"CB",
+"HD",
+"JP"
+],
+"why": "covered by pattern W04,W07,I01"
+},
+{
+"word": "ever-evolving",
+"src": [
+"CB",
+"KJ",
+"MS",
+"PG"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "experts agree",
+"src": [
+"MS",
+"PG"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "experts argue",
+"src": [
+"AD",
+"BL",
+"JP"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "game-changing",
+"src": [
+"CB",
+"KH",
+"KJ"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "happy to help",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "in conclusion",
+"src": [
+"CB",
+"HD",
+"JP",
+"KH",
+"MS",
+"PG"
+],
+"why": "covered by pattern S22"
+},
+{
+"word": "in the age of",
+"src": [
+"MS",
+"PG"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "interestingly",
+"src": [
+"CB",
+"HP",
+"KH",
+"KJ",
+"MS"
+],
+"why": "covered by pattern W05"
+},
+{
+"word": "is not simply",
+"src": [
+"CB"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "it just works",
+"src": [
+"CB"
+],
+"why": "covered by pattern I12"
+},
+{
+"word": "it's not just",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:negative-parallelism:reveal) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "let's discuss",
+"src": [
+"CB"
+],
+"why": "covered by pattern S26"
+},
+{
+"word": "let's dive in",
+"src": [
+"AD",
+"BL",
+"CB",
+"KH",
+"MS",
+"PG"
+],
+"why": "covered by pattern S26,C01"
+},
+{
+"word": "let's examine",
+"src": [
+"CB"
+],
+"why": "covered by pattern S26"
+},
+{
+"word": "let's explore",
+"src": [
+"AD",
+"BL",
+"CB",
+"KH"
+],
+"why": "covered by pattern S26"
+},
+{
+"word": "not x, it's y",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S02,S04"
+},
+{
+"word": "quite frankly",
+"src": [
+"CB"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "rich tapestry",
+"src": [
+"JP",
+"KH"
+],
+"why": "covered by pattern I03"
+},
+{
+"word": "sane defaults",
+"src": [
+"CB"
+],
+"why": "covered by pattern I12"
+},
+{
+"word": "serves as [a]",
+"src": [
+"AD"
+],
+"why": "covered by pattern I01,W01"
+},
+{
+"word": "significantly",
+"src": [
+"CB",
+"KH",
+"KJ",
+"MS"
+],
+"why": "covered by pattern W04,W05"
+},
+{
+"word": "sit with that",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I06,I08"
+},
+{
+"word": "sit with that (for a moment)",
+"src": [
+"CB"
+],
+"why": "covered by pattern I06,I08"
+},
+{
+"word": "stands as [a]",
+"src": [
+"AD"
+],
+"why": "covered by pattern I01,W01"
+},
+{
+"word": "substantially",
+"src": [
+"MS"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "user-friendly",
+"src": [
+"KH"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "why x matters",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I07,S44"
+},
+{
+"word": "worth reading",
+"src": [
+"CB"
+],
+"why": "covered by pattern X04"
+},
+{
+"word": "*checks notes*",
+"src": [
+"CB"
+],
+"why": "covered by pattern V03"
+},
+{
+"word": "as we all know",
+"src": [
+"MS"
+],
+"why": "covered by pattern A02"
+},
+{
+"word": "as you can see",
+"src": [
+"PG"
+],
+"why": "covered by pattern S27"
+},
+{
+"word": "context window",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W08"
+},
+{
+"word": "everyone knows",
+"src": [
+"MS"
+],
+"why": "covered by pattern W06,A02"
+},
+{
+"word": "future outlook",
+"src": [
+"AD",
+"BL",
+"HD",
+"JP"
+],
+"why": "covered by pattern S21,I01"
+},
+{
+"word": "great question",
+"src": [
+"AD",
+"BL",
+"CB",
+"JP",
+"MS"
+],
+"why": "covered by pattern C02,C08,C12"
+},
+{
+"word": "here's why [x]",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "hits different",
+"src": [
+"CB",
+"KJ"
+],
+"why": "covered by pattern V06"
+},
+{
+"word": "i'll be honest",
+"src": [
+"PG"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "i'm not saying",
+"src": [
+"BL"
+],
+"why": "covered by pattern S35"
+},
+{
+"word": "in other words",
+"src": [
+"PG"
+],
+"why": "covered by pattern S27"
+},
+{
+"word": "indelible mark",
+"src": [
+"AD",
+"BL",
+"JP"
+],
+"why": "covered by pattern I01,X05"
+},
+{
+"word": "is the whole x",
+"src": [
+"KJ"
+],
+"why": "needs its construction or position; the source regex (KJ:weight-assignment-phrases) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "lasting legacy",
+"src": [
+"BL"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "let me know if",
+"src": [
+"AD",
+"MS"
+],
+"why": "covered by pattern C08,C12"
+},
+{
+"word": "let's be clear",
+"src": [
+"CB"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "let's consider",
+"src": [
+"CB"
+],
+"why": "covered by pattern S26"
+},
+{
+"word": "might arguably",
+"src": [
+"BL"
+],
+"why": "covered by pattern H01"
+},
+{
+"word": "more than just",
+"src": [
+"HD"
+],
+"why": "covered by pattern S46"
+},
+{
+"word": "most companies",
+"src": [
+"MS"
+],
+"why": "covered by pattern A02"
+},
+{
+"word": "not only...but",
+"src": [
+"AD"
+],
+"why": "covered by pattern S01,S03,S04"
+},
+{
+"word": "pivotal moment",
+"src": [
+"AD"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "research shows",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "the happy path",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W08"
+},
+{
+"word": "want me to...?",
+"src": [
+"BL"
+],
+"why": "covered by pattern C12,S17"
+},
+{
+"word": "why it matters",
+"src": [
+"JP",
+"KH"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "with regard to",
+"src": [
+"PG"
+],
+"why": "covered by pattern W02"
+},
+{
+"word": "would you like",
+"src": [
+"AD",
+"BL"
+],
+"why": "covered by pattern C12"
+},
+{
+"word": "x that isn't y",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S43"
+},
+{
+"word": "a wide range of",
+"src": [
+"MS"
+],
+"why": "covered by pattern W02"
+},
+{
+"word": "and that's okay",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S16"
+},
+{
+"word": "associated with",
+"src": [
+"BL"
+],
+"why": "covered by pattern I14"
+},
+{
+"word": "built different",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "certainly! here",
+"src": [
+"MS"
+],
+"why": "covered by pattern W04,W05,C08"
+},
+{
+"word": "decision-making",
+"src": [
+"AD"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "deeply embedded",
+"src": [
+"CB"
+],
+"why": "covered by pattern W04,W07"
+},
+{
+"word": "deeply personal",
+"src": [
+"CB"
+],
+"why": "covered by pattern W04,W07"
+},
+{
+"word": "deeply resonant",
+"src": [
+"CB"
+],
+"why": "covered by pattern W04,W07"
+},
+{
+"word": "enduring legacy",
+"src": [
+"BL"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "excellent point",
+"src": [
+"AD",
+"CB"
+],
+"why": "covered by pattern C02"
+},
+{
+"word": "here's what [x]",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "hit differently",
+"src": [
+"CB",
+"KJ"
+],
+"why": "covered by pattern V06"
+},
+{
+"word": "hope that helps",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "hope this helps",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "i cannot browse",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "i'd be happy to",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "in an era where",
+"src": [
+"CB"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "in the heart of",
+"src": [
+"AD",
+"BL",
+"HD",
+"JP"
+],
+"why": "covered by pattern I03"
+},
+{
+"word": "in the realm of",
+"src": [
+"KH",
+"MS"
+],
+"why": "covered by pattern S33"
+},
+{
+"word": "is the entire x",
+"src": [
+"KJ"
+],
+"why": "needs its construction or position; the source regex (KJ:weight-assignment-phrases) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "isn't x, it's y",
+"src": [
+"CB",
+"HP",
+"KH"
+],
+"why": "covered by pattern S02,S04"
+},
+{
+"word": "it's like a [x]",
+"src": [
+"KH"
+],
+"why": "covered by pattern S33"
+},
+{
+"word": "let me be clear",
+"src": [
+"HP",
+"KH",
+"PG"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "let's dive into",
+"src": [
+"MS"
+],
+"why": "covered by pattern S26"
+},
+{
+"word": "needless to say",
+"src": [
+"HD",
+"KH",
+"MS"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "next-generation",
+"src": [
+"KH",
+"MS"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "not only... but",
+"src": [
+"JP"
+],
+"why": "covered by pattern S01,S03,S04"
+},
+{
+"word": "read that again",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I06"
+},
+{
+"word": "send the signal",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "the entire x is",
+"src": [
+"KJ"
+],
+"why": "needs its construction or position; the source regex (KJ:weight-assignment-phrases) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "think of [x] as",
+"src": [
+"KH"
+],
+"why": "covered by pattern S33"
+},
+{
+"word": "think x meets y",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:launch-intro) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "user engagement",
+"src": [
+"CB"
+],
+"why": "covered by pattern X05"
+},
+{
+"word": "without a doubt",
+"src": [
+"CB"
+],
+"why": "covered by pattern W05"
+},
+{
+"word": "worth exploring",
+"src": [
+"CB"
+],
+"why": "covered by pattern X04"
+},
+{
+"word": "x rather than y",
+"src": [
+"BL",
+"HD"
+],
+"why": "covered by pattern R05"
+},
+{
+"word": "x. and y. and z",
+"src": [
+"HP",
+"KH",
+"PG"
+],
+"why": "covered by pattern R01,R02"
+},
+{
+"word": "(sustainable) reward emissions",
+"src": [
+"CB"
+],
+"why": "covered by pattern X05"
+},
+{
+"word": "a crucial moment",
+"src": [
+"BL"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "a pivotal moment",
+"src": [
+"BL"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "actually matters",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "citeturn0search0",
+"src": [
+"CB"
+],
+"why": "covered by pattern C05"
+},
+{
+"word": "community-driven",
+"src": [
+"CB",
+"KH"
+],
+"why": "covered by pattern X05"
+},
+{
+"word": "contentreference",
+"src": [
+"HD"
+],
+"why": "covered by pattern C05"
+},
+{
+"word": "cross-functional",
+"src": [
+"AD"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "deeply committed",
+"src": [
+"CB"
+],
+"why": "covered by pattern W04,W07"
+},
+{
+"word": "deeply ingrained",
+"src": [
+"CB"
+],
+"why": "covered by pattern W04,W07"
+},
+{
+"word": "drive efficiency",
+"src": [
+"KH"
+],
+"why": "covered by pattern I15"
+},
+{
+"word": "excited to share",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "here's the thing",
+"src": [
+"BL",
+"HP",
+"KH",
+"PG"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "here's the twist",
+"src": [
+"KJ"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "in a world where",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "in the age of ai",
+"src": [
+"KH"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "industry reports",
+"src": [
+"AD",
+"BL",
+"HD",
+"JP"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "let that sink in",
+"src": [
+"HP",
+"KH",
+"KJ",
+"MS"
+],
+"why": "covered by pattern I06"
+},
+{
+"word": "let's delve into",
+"src": [
+"KH"
+],
+"why": "covered by pattern S26"
+},
+{
+"word": "mission-critical",
+"src": [
+"KH"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "no x, no y, no z",
+"src": [
+"CB"
+],
+"why": "covered by pattern S07"
+},
+{
+"word": "not surprisingly",
+"src": [
+"KH"
+],
+"why": "covered by pattern W05"
+},
+{
+"word": "plays a key role",
+"src": [
+"BL",
+"KH",
+"MS"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "quietly becoming",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W09"
+},
+{
+"word": "quietly powering",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W09"
+},
+{
+"word": "rather than just",
+"src": [
+"CB"
+],
+"why": "covered by pattern S06,R05"
+},
+{
+"word": "reflects broader",
+"src": [
+"AD",
+"JP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "reports indicate",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "some would argue",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "stands/serves as",
+"src": [
+"AD",
+"JP"
+],
+"why": "covered by pattern I01,W01"
+},
+{
+"word": "state-of-the-art",
+"src": [
+"CB",
+"HD",
+"KH",
+"KJ",
+"MS"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "the deeper issue",
+"src": [
+"AD",
+"BL"
+],
+"why": "covered by pattern S34"
+},
+{
+"word": "the hard part is",
+"src": [
+"BL"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "the key point is",
+"src": [
+"PG"
+],
+"why": "covered by pattern S27"
+},
+{
+"word": "the magic bullet",
+"src": [
+"KH"
+],
+"why": "covered by pattern S33"
+},
+{
+"word": "the part worth x",
+"src": [
+"BL"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "the punchline is",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I06"
+},
+{
+"word": "this isn't (mainly) about",
+"src": [
+"BL"
+],
+"why": "covered by pattern S35"
+},
+{
+"word": "trust me, you'll",
+"src": [
+"CB"
+],
+"why": "covered by pattern I09"
+},
+{
+"word": "watershed moment",
+"src": [
+"CB",
+"KJ"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "when it comes to",
+"src": [
+"CB",
+"HD",
+"HP",
+"JP",
+"KH",
+"MS",
+"PG"
+],
+"why": "covered by pattern X02"
+},
+{
+"word": "x becomes a trap",
+"src": [
+"BL"
+],
+"why": "covered by pattern S34"
+},
+{
+"word": "[attached_file:1]",
+"src": [
+"CB"
+],
+"why": "covered by pattern C05"
+},
+{
+"word": "can we talk about",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "confidently wrong",
+"src": [
+"KJ"
+],
+"why": "covered by pattern W08"
+},
+{
+"word": "could potentially",
+"src": [
+"BL"
+],
+"why": "covered by pattern H01"
+},
+{
+"word": "deeply integrated",
+"src": [
+"CB"
+],
+"why": "covered by pattern W04,W07"
+},
+{
+"word": "deeply meaningful",
+"src": [
+"CB"
+],
+"why": "covered by pattern W04,W07"
+},
+{
+"word": "don't hesitate to",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "evidence suggests",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "fits in your head",
+"src": [
+"CB"
+],
+"why": "covered by pattern I12"
+},
+{
+"word": "here's what i did",
+"src": [
+"KH"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "i hope this helps",
+"src": [
+"AD",
+"BL",
+"CB",
+"JP",
+"MS"
+],
+"why": "covered by pattern C01,C08,C12"
+},
+{
+"word": "i understand that",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "i'll say it again",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "in the event that",
+"src": [
+"AD",
+"JP"
+],
+"why": "covered by pattern W02,X01"
+},
+{
+"word": "it's worth noting",
+"src": [
+"HD",
+"HP",
+"KH",
+"MS",
+"PG"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "just as important",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "key turning point",
+"src": [
+"AD",
+"HD",
+"JP"
+],
+"why": "covered by pattern I01,X05"
+},
+{
+"word": "let's take a look",
+"src": [
+"CB"
+],
+"why": "covered by pattern S26"
+},
+{
+"word": "let's unpack this",
+"src": [
+"KH"
+],
+"why": "covered by pattern S26"
+},
+{
+"word": "not just x, but y",
+"src": [
+"BL",
+"HD"
+],
+"why": "covered by pattern S01,S03,S04"
+},
+{
+"word": "not only x, but y",
+"src": [
+"BL"
+],
+"why": "covered by pattern S01,S03,S04"
+},
+{
+"word": "play a vital role",
+"src": [
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "referrer=grok.com",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:ai-utm-source) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "research suggests",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "the silver bullet",
+"src": [
+"KH"
+],
+"why": "covered by pattern S33"
+},
+{
+"word": "utm_source=openai",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:ai-utm-source) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "what sets x apart",
+"src": [
+"KH"
+],
+"why": "covered by pattern S44"
+},
+{
+"word": "*nervous laughter*",
+"src": [
+"CB"
+],
+"why": "covered by pattern V03"
+},
+{
+"word": "as we move forward",
+"src": [
+"CB"
+],
+"why": "covered by pattern S18,S23"
+},
+{
+"word": "breaking this down",
+"src": [
+"CB"
+],
+"why": "covered by pattern C07,C13"
+},
+{
+"word": "certainly! here is",
+"src": [
+"KH"
+],
+"why": "covered by pattern W04,W05,C08"
+},
+{
+"word": "decisions compound",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "delighted to share",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "despite challenges",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:tier1:despite-challenges-thrive) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "didn't x, didn't y",
+"src": [
+"CB"
+],
+"why": "covered by pattern S07"
+},
+{
+"word": "don't get me wrong",
+"src": [
+"BL"
+],
+"why": "covered by pattern S35"
+},
+{
+"word": "enhance efficiency",
+"src": [
+"KH"
+],
+"why": "covered by pattern I15"
+},
+{
+"word": "evolving landscape",
+"src": [
+"AD",
+"BL",
+"HD",
+"JP",
+"KH"
+],
+"why": "covered by pattern I01,X05"
+},
+{
+"word": "excellent question",
+"src": [
+"CB",
+"MS"
+],
+"why": "covered by pattern C02,C08"
+},
+{
+"word": "has the ability to",
+"src": [
+"AD",
+"JP"
+],
+"why": "covered by pattern W02,X01"
+},
+{
+"word": "here's what i mean",
+"src": [
+"HP",
+"KH",
+"PG"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "in connection with",
+"src": [
+"BL"
+],
+"why": "covered by pattern I14"
+},
+{
+"word": "in today's digital",
+"src": [
+"MS"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "it is worth noting",
+"src": [
+"KH",
+"MS"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "it should be noted",
+"src": [
+"KH"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "it's not x, it's y",
+"src": [
+"BL",
+"HD"
+],
+"why": "covered by pattern S02,S04"
+},
+{
+"word": "let's walk through",
+"src": [
+"CB"
+],
+"why": "covered by pattern S26"
+},
+{
+"word": "no x, no y, just z",
+"src": [
+"HD"
+],
+"why": "covered by pattern S08"
+},
+{
+"word": "nobody talks about",
+"src": [
+"MS"
+],
+"why": "covered by pattern W06,A02"
+},
+{
+"word": "not only… but also",
+"src": [
+"HD"
+],
+"why": "covered by pattern S01,S03,S04"
+},
+{
+"word": "plays a vital role",
+"src": [
+"MS",
+"PG",
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "please let me know",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08,C12"
+},
+{
+"word": "rather than merely",
+"src": [
+"CB"
+],
+"why": "covered by pattern S06,R05"
+},
+{
+"word": "rather than simply",
+"src": [
+"CB"
+],
+"why": "covered by pattern S06,R05,W04"
+},
+{
+"word": "reflects a broader",
+"src": [
+"BL",
+"HD",
+"MS"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "remains unanswered",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:false-concession) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "represents a shift",
+"src": [
+"HD"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "research indicates",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "should i continue?",
+"src": [
+"BL"
+],
+"why": "covered by pattern C12"
+},
+{
+"word": "some critics argue",
+"src": [
+"AD",
+"HD"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "studies have shown",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "that's not nothing",
+"src": [
+"CB",
+"KJ"
+],
+"why": "covered by pattern I06,I08"
+},
+{
+"word": "the integration of",
+"src": [
+"CB"
+],
+"why": "covered by pattern X05"
+},
+{
+"word": "this is not to say",
+"src": [
+"BL"
+],
+"why": "covered by pattern S35"
+},
+{
+"word": "trade publications",
+"src": [
+"BL"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "what if [reframe]?",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S17,S39,S44"
+},
+{
+"word": "what if i told you",
+"src": [
+"MS",
+"PG"
+],
+"why": "covered by pattern S16"
+},
+{
+"word": "what struck me was",
+"src": [
+"CB"
+],
+"why": "covered by pattern V01"
+},
+{
+"word": "widely regarded as",
+"src": [
+"MS",
+"PG"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "worth checking out",
+"src": [
+"CB"
+],
+"why": "covered by pattern X04"
+},
+{
+"word": "zero configuration",
+"src": [
+"CB"
+],
+"why": "covered by pattern I12"
+},
+{
+"word": "as a language model",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "connecting the dots",
+"src": [
+"KH"
+],
+"why": "covered by pattern S33"
+},
+{
+"word": "continues to thrive",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:tier1:despite-challenges-thrive) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "contributing to the",
+"src": [
+"AD"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "don't sleep on this",
+"src": [
+"CB"
+],
+"why": "covered by pattern I09"
+},
+{
+"word": "don't x it ... x it",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:negation-chain) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "excited to announce",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "here's what i found",
+"src": [
+"MS"
+],
+"why": "covered by pattern S13,C08"
+},
+{
+"word": "i was fascinated to",
+"src": [
+"CB"
+],
+"why": "covered by pattern V01"
+},
+{
+"word": "i would be happy to",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "i'm an ai assistant",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:cutoff-disclaimer) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "i've gone ahead and",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "improved efficiency",
+"src": [
+"KH"
+],
+"why": "covered by pattern I15"
+},
+{
+"word": "in association with",
+"src": [
+"BL"
+],
+"why": "covered by pattern I14"
+},
+{
+"word": "it is believed that",
+"src": [
+"BL",
+"MS"
+],
+"why": "covered by pattern A01,C03"
+},
+{
+"word": "less as ... more as",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:less-more-reframe) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "marking/shaping the",
+"src": [
+"AD",
+"JP"
+],
+"why": "covered by pattern I02"
+},
+{
+"word": "not merely x, but y",
+"src": [
+"BL"
+],
+"why": "covered by pattern S01,S03,S04"
+},
+{
+"word": "only time will tell",
+"src": [
+"CB",
+"JP",
+"KJ",
+"MS"
+],
+"why": "covered by pattern S23"
+},
+{
+"word": "play a crucial role",
+"src": [
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "play a pivotal role",
+"src": [
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "remains a challenge",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:false-concession) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "the intersection of",
+"src": [
+"CB"
+],
+"why": "covered by pattern X05"
+},
+{
+"word": "the reality is that",
+"src": [
+"CB"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "the stakes are high",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern I10"
+},
+{
+"word": "what really matters",
+"src": [
+"AD",
+"BL"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "without further ado",
+"src": [
+"AD",
+"BL"
+],
+"why": "covered by pattern S26"
+},
+{
+"word": "without sacrificing",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:tradeoff-free-promise) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "a double-edged sword",
+"src": [
+"KH"
+],
+"why": "covered by pattern S33"
+},
+{
+"word": "according to experts",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "as of my last update",
+"src": [
+"CB"
+],
+"why": "covered by pattern C03"
+},
+{
+"word": "at the crossroads of",
+"src": [
+"KH"
+],
+"why": "covered by pattern S33"
+},
+{
+"word": "based on my training",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "but here's the catch",
+"src": [
+"KH"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "cannot be overstated",
+"src": [
+"KH"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "didactic disclaimers",
+"src": [
+"HD"
+],
+"why": "needs its construction or position; the source regex (HD:tells/9-historical-fading-tells) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "due to the fact that",
+"src": [
+"AD",
+"CB",
+"JP",
+"KJ"
+],
+"why": "covered by pattern W02,X01"
+},
+{
+"word": "enhance productivity",
+"src": [
+"KH"
+],
+"why": "covered by pattern I15"
+},
+{
+"word": "exciting times ahead",
+"src": [
+"BL"
+],
+"why": "covered by pattern S23,I01"
+},
+{
+"word": "in the ever-evolving",
+"src": [
+"MS"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "increased efficiency",
+"src": [
+"KH"
+],
+"why": "covered by pattern I15"
+},
+{
+"word": "independent coverage",
+"src": [
+"AD",
+"BL"
+],
+"why": "covered by pattern A01,A03"
+},
+{
+"word": "is about x but not y",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S04"
+},
+{
+"word": "isn't just x. it's y",
+"src": [
+"CB"
+],
+"why": "covered by pattern S02,S04"
+},
+{
+"word": "not widely disclosed",
+"src": [
+"BL"
+],
+"why": "covered by pattern C03"
+},
+{
+"word": "observers have cited",
+"src": [
+"AD",
+"BL",
+"HD",
+"JP"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "observers have noted",
+"src": [
+"HD"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "one thing is certain",
+"src": [
+"CB"
+],
+"why": "covered by pattern S23"
+},
+{
+"word": "plays a central role",
+"src": [
+"KH"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "plays a crucial role",
+"src": [
+"MS",
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "plays a pivotal role",
+"src": [
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "several publications",
+"src": [
+"BL"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "the new part is that",
+"src": [
+"BL"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "the real question is",
+"src": [
+"AD",
+"BL",
+"CB"
+],
+"why": "covered by pattern S34"
+},
+{
+"word": "this matters because",
+"src": [
+"HP",
+"KH",
+"KJ"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "thrilled to announce",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "utm_source=claude.ai",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:ai-utm-source) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "you've probably seen",
+"src": [
+"MS"
+],
+"why": "covered by pattern A02"
+},
+{
+"word": "*takes a deep breath*",
+"src": [
+"CB"
+],
+"why": "covered by pattern V03"
+},
+{
+"word": "all things considered",
+"src": [
+"KH"
+],
+"why": "covered by pattern X02"
+},
+{
+"word": "at the end of the day",
+"src": [
+"CB",
+"HP",
+"JP",
+"KH",
+"MS",
+"PG"
+],
+"why": "covered by pattern X02"
+},
+{
+"word": "at this point in time",
+"src": [
+"AD",
+"JP"
+],
+"why": "covered by pattern W02,X01"
+},
+{
+"word": "challenges and legacy",
+"src": [
+"AD",
+"BL",
+"HD"
+],
+"why": "covered by pattern S21,I01"
+},
+{
+"word": "data-driven decisions",
+"src": [
+"KH"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "decentralized compute",
+"src": [
+"CB"
+],
+"why": "covered by pattern X05"
+},
+{
+"word": "deeply interconnected",
+"src": [
+"CB"
+],
+"why": "covered by pattern W04,W07"
+},
+{
+"word": "deeply transformative",
+"src": [
+"CB"
+],
+"why": "covered by pattern W04,W07"
+},
+{
+"word": "end-of-section recaps",
+"src": [
+"HD"
+],
+"why": "needs its construction or position; the source regex (HD:tells/9-historical-fading-tells) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "first, let's consider",
+"src": [
+"CB"
+],
+"why": "covered by pattern S26,C07"
+},
+{
+"word": "here's what stood out",
+"src": [
+"CB"
+],
+"why": "covered by pattern S13,X03"
+},
+{
+"word": "imagine a world where",
+"src": [
+"CB",
+"KH"
+],
+"why": "covered by pattern S19,S33"
+},
+{
+"word": "in today's fast-paced",
+"src": [
+"MS"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "it is widely believed",
+"src": [
+"HD",
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "it's not just x but y",
+"src": [
+"PG"
+],
+"why": "covered by pattern S01,S03,S04"
+},
+{
+"word": "let's break this down",
+"src": [
+"AD",
+"BL",
+"CB"
+],
+"why": "covered by pattern S26"
+},
+{
+"word": "not a x. not a y. a z",
+"src": [
+"PG"
+],
+"why": "covered by pattern S08"
+},
+{
+"word": "not just x but also y",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S01,S03,S04"
+},
+{
+"word": "not widely documented",
+"src": [
+"BL"
+],
+"why": "covered by pattern C03"
+},
+{
+"word": "played a pivotal role",
+"src": [
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "plays a critical role",
+"src": [
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "seamlessly connecting",
+"src": [
+"HD"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "serves as a testament",
+"src": [
+"HD"
+],
+"why": "covered by pattern W01,I01"
+},
+{
+"word": "setting the stage for",
+"src": [
+"AD",
+"BL",
+"HD",
+"JP"
+],
+"why": "covered by pattern I01,X05"
+},
+{
+"word": "some might say... but",
+"src": [
+"BL"
+],
+"why": "covered by pattern S35"
+},
+{
+"word": "stands as a testament",
+"src": [
+"BL",
+"MS",
+"PG"
+],
+"why": "covered by pattern W01,I01"
+},
+{
+"word": "that's why x mattered",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I08"
+},
+{
+"word": "this is not x. it's y",
+"src": [
+"PG"
+],
+"why": "covered by pattern S01,S04"
+},
+{
+"word": "what nobody tells you",
+"src": [
+"CB"
+],
+"why": "covered by pattern S12,W06"
+},
+{
+"word": "whether you're x or y",
+"src": [
+"CB"
+],
+"why": "covered by pattern S28"
+},
+{
+"word": "while x is impressive",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:false-concession) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "a watershed moment for",
+"src": [
+"CB"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "awards and recognition",
+"src": [
+"BL"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "by the time x, i was y",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S37"
+},
+{
+"word": "designed for long-term",
+"src": [
+"CB"
+],
+"why": "covered by pattern W10,X05"
+},
+{
+"word": "envision a world where",
+"src": [
+"CB"
+],
+"why": "covered by pattern S19"
+},
+{
+"word": "feel free to reach out",
+"src": [
+"CB"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "hope you're doing well",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "i was excited to learn",
+"src": [
+"CB"
+],
+"why": "covered by pattern V01"
+},
+{
+"word": "i'm going to be honest",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S13,W04"
+},
+{
+"word": "in an/the (digital) age where/of",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:formulaic-opener) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "in this section, we'll",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S27"
+},
+{
+"word": "in today's competitive",
+"src": [
+"MS"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "in today's digital age",
+"src": [
+"KH"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "increased productivity",
+"src": [
+"KH"
+],
+"why": "covered by pattern I15"
+},
+{
+"word": "it goes without saying",
+"src": [
+"MS"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "it's important to note",
+"src": [
+"HD",
+"JP",
+"MS",
+"PG"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "it's worth noting that",
+"src": [
+"CB",
+"JP"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "left an indelible mark",
+"src": [
+"SP"
+],
+"why": "covered by pattern I01,X05"
+},
+{
+"word": "marked a turning point",
+"src": [
+"SP"
+],
+"why": "covered by pattern X05"
+},
+{
+"word": "marks a pivotal moment",
+"src": [
+"HD",
+"MS",
+"PG"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "meet x, your new go-to",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:launch-intro) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "navigating the maze of",
+"src": [
+"KH"
+],
+"why": "covered by pattern S33"
+},
+{
+"word": "not publicly available",
+"src": [
+"BL"
+],
+"why": "covered by pattern C03"
+},
+{
+"word": "rich cultural heritage",
+"src": [
+"HD"
+],
+"why": "covered by pattern I03"
+},
+{
+"word": "so why should you care",
+"src": [
+"CB"
+],
+"why": "covered by pattern S16,S45"
+},
+{
+"word": "the evolving landscape",
+"src": [
+"MS"
+],
+"why": "covered by pattern I01,X05"
+},
+{
+"word": "this is genuinely hard",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern W04"
+},
+{
+"word": "this one's a must-read",
+"src": [
+"CB"
+],
+"why": "covered by pattern I03,I09"
+},
+{
+"word": "utm_source=chatgpt.com",
+"src": [
+"CB",
+"KJ"
+],
+"why": "covered by pattern C05,C06"
+},
+{
+"word": "utm_source=copilot.com",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:ai-utm-source) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "what surprised me most",
+"src": [
+"CB"
+],
+"why": "covered by pattern V01"
+},
+{
+"word": "you have probably seen",
+"src": [
+"MS"
+],
+"why": "covered by pattern A02"
+},
+{
+"word": "you might think... but",
+"src": [
+"BL"
+],
+"why": "covered by pattern S35"
+},
+{
+"word": "as an ai language model",
+"src": [
+"CB"
+],
+"why": "covered by pattern C03,C08"
+},
+{
+"word": "crucial role in shaping",
+"src": [
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "cutting-edge technology",
+"src": [
+"KH"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "deepseek dagger symbols",
+"src": [
+"KJ"
+],
+"why": "needs its construction or position; the source regex (KJ:machine-reference-artifacts) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "here's why that matters",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S13,I07"
+},
+{
+"word": "hope you are doing well",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "in the provided sources",
+"src": [
+"BL"
+],
+"why": "covered by pattern C03"
+},
+{
+"word": "is a testament/reminder",
+"src": [
+"AD",
+"JP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "isn't only x, they're y",
+"src": [
+"CB"
+],
+"why": "covered by pattern S02"
+},
+{
+"word": "it is important to note",
+"src": [
+"KH",
+"MS"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "less like ... more like",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:less-more-reframe) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "let me walk you through",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S27"
+},
+{
+"word": "maintains a low profile",
+"src": [
+"BL"
+],
+"why": "covered by pattern C03"
+},
+{
+"word": "one might be tempted to",
+"src": [
+"BL"
+],
+"why": "covered by pattern S35"
+},
+{
+"word": "pivotal role in shaping",
+"src": [
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "reflects broader trends",
+"src": [
+"JP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "solidifies its position",
+"src": [
+"MS",
+"PG"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "that's a great question",
+"src": [
+"CB"
+],
+"why": "covered by pattern C02,C08,C12"
+},
+{
+"word": "that's why ... mattered",
+"src": [
+"CB"
+],
+"why": "covered by pattern I08"
+},
+{
+"word": "the future looks bright",
+"src": [
+"AD",
+"BL",
+"CB",
+"JP",
+"KJ"
+],
+"why": "covered by pattern S23,I01"
+},
+{
+"word": "the heart of the matter",
+"src": [
+"AD",
+"BL"
+],
+"why": "covered by pattern S34"
+},
+{
+"word": "the only x that matters",
+"src": [
+"CB"
+],
+"why": "covered by pattern I08"
+},
+{
+"word": "you're absolutely right",
+"src": [
+"AD",
+"BL",
+"CB",
+"JP"
+],
+"why": "covered by pattern W04,C02,C12"
+},
+{
+"word": "building bridges between",
+"src": [
+"KH"
+],
+"why": "covered by pattern S33"
+},
+{
+"word": "despite these challenges",
+"src": [
+"AD"
+],
+"why": "covered by pattern S21,I01"
+},
+{
+"word": "exciting times lie ahead",
+"src": [
+"AD",
+"JP"
+],
+"why": "covered by pattern S23,I01"
+},
+{
+"word": "in the available sources",
+"src": [
+"BL",
+"CB"
+],
+"why": "covered by pattern C03"
+},
+{
+"word": "industry reports suggest",
+"src": [
+"MS",
+"PG"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "is not widely documented",
+"src": [
+"CB"
+],
+"why": "covered by pattern C03"
+},
+{
+"word": "it would be easy to just",
+"src": [
+"BL"
+],
+"why": "covered by pattern S35"
+},
+{
+"word": "it's not this. it's that",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S04"
+},
+{
+"word": "just wanted to reach out",
+"src": [
+"MS"
+],
+"why": "covered by pattern C08"
+},
+{
+"word": "leaves an indelible mark",
+"src": [
+"HD"
+],
+"why": "covered by pattern I01,X05"
+},
+{
+"word": "long-term sustainability",
+"src": [
+"CB"
+],
+"why": "covered by pattern W10,X05"
+},
+{
+"word": "marking a pivotal moment",
+"src": [
+"CB",
+"KJ"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "more important than ever",
+"src": [
+"KH"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "not because x. because y",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S04,S05"
+},
+{
+"word": "plays a significant role",
+"src": [
+"MS",
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "represents/marks a shift",
+"src": [
+"AD",
+"JP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "symbolizing its enduring",
+"src": [
+"HD"
+],
+"why": "covered by pattern I01,I02"
+},
+{
+"word": "the part everyone misses",
+"src": [
+"PG"
+],
+"why": "covered by pattern S12,W06"
+},
+{
+"word": "the part that matters is",
+"src": [
+"BL"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "utm_source=perplexity.ai",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:ai-utm-source) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "as of my knowledge cutoff",
+"src": [
+"CB"
+],
+"why": "covered by pattern C03"
+},
+{
+"word": "don't take my word for it",
+"src": [
+"CB",
+"KJ"
+],
+"why": "covered by pattern I08"
+},
+{
+"word": "here's my thought process",
+"src": [
+"CB"
+],
+"why": "covered by pattern C07,C13"
+},
+{
+"word": "here's the problem though",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "here's what caught my eye",
+"src": [
+"CB"
+],
+"why": "covered by pattern S13,X03"
+},
+{
+"word": "here's what's interesting",
+"src": [
+"CB"
+],
+"why": "covered by pattern S13,X03"
+},
+{
+"word": "i've been chewing on this",
+"src": [
+"CB"
+],
+"why": "covered by pattern V02"
+},
+{
+"word": "in an ever-evolving world",
+"src": [
+"KH"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "is still an open question",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:false-concession) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "journey toward excellence",
+"src": [
+"AD"
+],
+"why": "covered by pattern S23"
+},
+{
+"word": "less about ... more about",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:less-more-reframe) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "let me think step by step",
+"src": [
+"CB"
+],
+"why": "covered by pattern C07,C13"
+},
+{
+"word": "meet x, your new favorite",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:launch-intro) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "not a x... not a y... a z",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S08"
+},
+{
+"word": "not always. not perfectly",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S08,W06"
+},
+{
+"word": "not this, not that, but z",
+"src": [
+"KH"
+],
+"why": "needs its construction or position; the source regex (KH:structures/negative-listing) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "picture a future in which",
+"src": [
+"CB"
+],
+"why": "covered by pattern S19"
+},
+{
+"word": "studies consistently find",
+"src": [
+"MS"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "that's an excellent point",
+"src": [
+"AD"
+],
+"why": "covered by pattern C02"
+},
+{
+"word": "the consequences are real",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern I10"
+},
+{
+"word": "the fact of the matter is",
+"src": [
+"MS"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "the issue isn't x, it's y",
+"src": [
+"KH"
+],
+"why": "covered by pattern S02,S04,S46"
+},
+{
+"word": "there is still work to do",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:false-concession) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "future-proof your business",
+"src": [
+"KH"
+],
+"why": "covered by pattern W10"
+},
+{
+"word": "plays a vital/crucial role",
+"src": [
+"HD"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "rapidly evolving landscape",
+"src": [
+"SP"
+],
+"why": "covered by pattern I01,X05"
+},
+{
+"word": "rattling around in my head",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:lingering-attention) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "that's a really insightful",
+"src": [
+"CB"
+],
+"why": "covered by pattern W04,C02"
+},
+{
+"word": "the answer isn't x. it's y",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S04,S46"
+},
+{
+"word": "the reasons are structural",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern I10"
+},
+{
+"word": "the uncomfortable truth is",
+"src": [
+"HP",
+"KH",
+"PG"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "underscores its importance",
+"src": [
+"BL"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "what most people get wrong",
+"src": [
+"PG"
+],
+"why": "covered by pattern S12,A02"
+},
+{
+"word": "although x has made strides",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:false-concession) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "but what does this mean for",
+"src": [
+"CB"
+],
+"why": "covered by pattern S16"
+},
+{
+"word": "here's the interesting part",
+"src": [
+"CB"
+],
+"why": "covered by pattern X03"
+},
+{
+"word": "i can't stop thinking about",
+"src": [
+"CB"
+],
+"why": "covered by pattern V02"
+},
+{
+"word": "in today's fast-paced world",
+"src": [
+"JP",
+"KH"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "isn't about x, it's about y",
+"src": [
+"CB"
+],
+"why": "covered by pattern S02,S04"
+},
+{
+"word": "it's important to note that",
+"src": [
+"CB",
+"JP"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "my training data goes up to",
+"src": [
+"CB"
+],
+"why": "covered by pattern C03"
+},
+{
+"word": "this is the deepest problem",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern I10"
+},
+{
+"word": "this one is worth your time",
+"src": [
+"CB"
+],
+"why": "covered by pattern I09"
+},
+{
+"word": "written by a leading expert",
+"src": [
+"AD"
+],
+"why": "covered by pattern A03"
+},
+{
+"word": "you already know the answer",
+"src": [
+"CB"
+],
+"why": "covered by pattern I08"
+},
+{
+"word": "you won't want to miss this",
+"src": [
+"CB"
+],
+"why": "covered by pattern I09"
+},
+{
+"word": "a pivotal/defining moment in",
+"src": [
+"CB"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "a problem nobody talks about",
+"src": [
+"CB"
+],
+"why": "covered by pattern S12,W06,A02"
+},
+{
+"word": "a tempting approach would be",
+"src": [
+"BL"
+],
+"why": "covered by pattern S35"
+},
+{
+"word": "abrupt mid-sentence cut-offs",
+"src": [
+"HD"
+],
+"why": "needs its construction or position; the source regex (HD:tells/9-historical-fading-tells) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "active social media presence",
+"src": [
+"AD",
+"BL"
+],
+"why": "covered by pattern A01,A03"
+},
+{
+"word": "an obvious approach would be",
+"src": [
+"BL"
+],
+"why": "covered by pattern S35"
+},
+{
+"word": "here's what nobody tells you",
+"src": [
+"PG"
+],
+"why": "covered by pattern S12,S13,W06"
+},
+{
+"word": "here's what you need to know",
+"src": [
+"AD",
+"BL"
+],
+"why": "covered by pattern S13,S26"
+},
+{
+"word": "in today's digital landscape",
+"src": [
+"JP"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "it is important to note that",
+"src": [
+"AD",
+"CB",
+"JP"
+],
+"why": "covered by pattern X01"
+},
+{
+"word": "it's not just about..., it's",
+"src": [
+"AD"
+],
+"why": "covered by pattern S01,S04"
+},
+{
+"word": "not because x, but because y",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S01,S04,S05"
+},
+{
+"word": "several sources/publications (when few cited)",
+"src": [
+"AD"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "the question isn't x, it's y",
+"src": [
+"PG"
+],
+"why": "covered by pattern S02,S04,S46"
+},
+{
+"word": "the question isn't x. it's y",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S04,S46"
+},
+{
+"word": "treating servers like cattle",
+"src": [
+"KH"
+],
+"why": "covered by pattern S33"
+},
+{
+"word": "underscores its significance",
+"src": [
+"MS",
+"PG"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "x is not a tool but a mirror",
+"src": [
+"BL"
+],
+"why": "covered by pattern S34"
+},
+{
+"word": "[x] isn't the problem. [y] is",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S04"
+},
+{
+"word": "a step in the right direction",
+"src": [
+"BL"
+],
+"why": "covered by pattern S23,I01"
+},
+{
+"word": "in today's competitive market",
+"src": [
+"JP"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "industry observers have noted",
+"src": [
+"AD"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "still thinking about this one",
+"src": [
+"CB"
+],
+"why": "covered by pattern V02"
+},
+{
+"word": "studies show/suggest/indicate",
+"src": [
+"CB"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "the possibilities are endless",
+"src": [
+"MS"
+],
+"why": "covered by pattern S23"
+},
+{
+"word": "up to my last training update",
+"src": [
+"AD",
+"BL"
+],
+"why": "covered by pattern C03"
+},
+{
+"word": "based on available information",
+"src": [
+"AD",
+"BL",
+"CB",
+"JP"
+],
+"why": "covered by pattern C03"
+},
+{
+"word": "doesn't mean x, but actually y",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S04,W04"
+},
+{
+"word": "here's what i find interesting",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S13"
+},
+{
+"word": "i recently had the pleasure of",
+"src": [
+"CB"
+],
+"why": "covered by pattern S28"
+},
+{
+"word": "keeps personal details private",
+"src": [
+"BL"
+],
+"why": "covered by pattern C03"
+},
+{
+"word": "that's the number i care about",
+"src": [
+"KJ"
+],
+"why": "covered by pattern I07"
+},
+{
+"word": "the insight everyone's missing",
+"src": [
+"CB"
+],
+"why": "covered by pattern S12,W06"
+},
+{
+"word": "this unlocks something. [word]",
+"src": [
+"HP",
+"KH"
+],
+"why": "needs its construction or position; the source regex (HP:structures/dramatic-fragmentation) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "tokenized incentive structures",
+"src": [
+"CB"
+],
+"why": "covered by pattern X05"
+},
+{
+"word": "working through this logically",
+"src": [
+"CB"
+],
+"why": "covered by pattern C07"
+},
+{
+"word": "challenges and future prospects",
+"src": [
+"JP"
+],
+"why": "covered by pattern S21"
+},
+{
+"word": "stands/serves as a testament to",
+"src": [
+"JP"
+],
+"why": "covered by pattern I01,W01"
+},
+{
+"word": "testament to the enduring power",
+"src": [
+"SP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "that's the part nobody mentions",
+"src": [
+"CB"
+],
+"why": "covered by pattern W06,I08"
+},
+{
+"word": "the rest of this essay explains",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S27"
+},
+{
+"word": "to approach this systematically",
+"src": [
+"CB"
+],
+"why": "covered by pattern C07"
+},
+{
+"word": "challenges and future directions",
+"src": [
+"HD"
+],
+"why": "covered by pattern S21"
+},
+{
+"word": "here's where it gets interesting",
+"src": [
+"KH"
+],
+"why": "covered by pattern X03"
+},
+{
+"word": "in this article, we will explore",
+"src": [
+"CB"
+],
+"why": "covered by pattern C01"
+},
+{
+"word": "it feels like x. it's actually y",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S04,W04"
+},
+{
+"word": "let me know if you need anything",
+"src": [
+"CB"
+],
+"why": "covered by pattern C08,C12"
+},
+{
+"word": "likely [grew up, studied, began]",
+"src": [
+"BL"
+],
+"why": "needs its construction or position; the source regex (BL:23) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "stops being x and starts being y",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S01,S04"
+},
+{
+"word": "the failure mode nobody's naming",
+"src": [
+"CB"
+],
+"why": "covered by pattern S12,W06,W08"
+},
+{
+"word": "the glue that holds [x] together",
+"src": [
+"KH"
+],
+"why": "covered by pattern S33"
+},
+{
+"word": "the implications are significant",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern I10"
+},
+{
+"word": "this does not mean x. it means y",
+"src": [
+"BL"
+],
+"why": "needs its construction or position; the source regex (BL:1) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "do yourself a favor and read this",
+"src": [
+"CB"
+],
+"why": "covered by pattern I09"
+},
+{
+"word": "experts believe/say/suggest/agree",
+"src": [
+"CB"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "research shows/suggests/indicates",
+"src": [
+"CB"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "that's it. that's the whole thing",
+"src": [
+"PG"
+],
+"why": "covered by pattern S24,R01,R02"
+},
+{
+"word": "this is the part most people skip",
+"src": [
+"PG"
+],
+"why": "covered by pattern S12,I08,A02"
+},
+{
+"word": "industry leaders agree/believe/say",
+"src": [
+"CB"
+],
+"why": "covered by pattern A01"
+},
+{
+"word": "it wasn't x. it wasn't y. it was z",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern S01,S04,S08"
+},
+{
+"word": "this is what x actually looks like",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern I10,W04"
+},
+{
+"word": "while specific details are limited",
+"src": [
+"BL",
+"JP"
+],
+"why": "covered by pattern C03"
+},
+{
+"word": "a major step in the right direction",
+"src": [
+"AD"
+],
+"why": "covered by pattern S23"
+},
+{
+"word": "highly recommend giving this a read",
+"src": [
+"CB"
+],
+"why": "covered by pattern W04,I09"
+},
+{
+"word": "it's not just about x, it's about y",
+"src": [
+"JP"
+],
+"why": "covered by pattern S01,S04"
+},
+{
+"word": "markdown leaking where it shouldn't (*asterisks*, #hashtags in wikitext)",
+"src": [
+"HD"
+],
+"why": "needs its construction or position; the source regex (HD:rule12/copy-paste-artifacts) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "while everyone else played catch-up",
+"src": [
+"CB"
+],
+"why": "covered by pattern S31,W06"
+},
+{
+"word": "contentreference[oaicite:0]{index=0}",
+"src": [
+"CB"
+],
+"why": "covered by pattern C05"
+},
+{
+"word": "interesting part/thing/aspect/piece: (line-initial header)",
+"src": [
+"CB"
+],
+"why": "covered by pattern F12,V01"
+},
+{
+"word": "while there are certainly challenges",
+"src": [
+"JP"
+],
+"why": "covered by pattern W04,W05"
+},
+{
+"word": "[noun]. that's it. that's the [thing]",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern R01,R02"
+},
+{
+"word": "i don't have access to real-time data",
+"src": [
+"CB"
+],
+"why": "covered by pattern W10,C03"
+},
+{
+"word": "local/regional/national media outlets",
+"src": [
+"AD"
+],
+"why": "covered by pattern A03"
+},
+{
+"word": "underscores/highlights its importance",
+"src": [
+"JP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "while everyone else wrote think-pieces",
+"src": [
+"CB"
+],
+"why": "covered by pattern S31,W06"
+},
+{
+"word": "despite its... faces several challenges",
+"src": [
+"AD"
+],
+"why": "covered by pattern S21"
+},
+{
+"word": "emerging sector/space/category/industry",
+"src": [
+"CB"
+],
+"why": "covered by pattern X05"
+},
+{
+"word": "one thing that bit me, so pay attention",
+"src": [
+"BL"
+],
+"why": "needs its construction or position; the source regex (BL:4) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "self-answered \"question? answer.\" pairs",
+"src": [
+"PG"
+],
+"why": "needs its construction or position; the source regex (PG:patterns/rhetorical-setups) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "has emerged as a leading/key/major/... x",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:formulaic-opener) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "symbolizing its ongoing/enduring/lasting",
+"src": [
+"AD",
+"JP"
+],
+"why": "covered by pattern I01,I02"
+},
+{
+"word": "despite challenges... continues to thrive",
+"src": [
+"KJ"
+],
+"why": "needs its construction or position; the source regex (KJ:tier-1) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "maintains an active social media presence",
+"src": [
+"HD"
+],
+"why": "covered by pattern A01,A03"
+},
+{
+"word": "while specific details are limited/scarce",
+"src": [
+"AD"
+],
+"why": "covered by pattern C03"
+},
+{
+"word": "that last part matters more than it sounds",
+"src": [
+"PG"
+],
+"why": "covered by pattern S27"
+},
+{
+"word": "sit with the discomfort/tension/uncertainty",
+"src": [
+"CB"
+],
+"why": "covered by pattern I08"
+},
+{
+"word": "this is what leadership actually looks like",
+"src": [
+"HP",
+"KH"
+],
+"why": "covered by pattern W04,I10"
+},
+{
+"word": "marking a pivotal moment in the evolution of",
+"src": [
+"JP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "the most interesting part/thing/aspect/piece",
+"src": [
+"CB"
+],
+"why": "covered by pattern V01"
+},
+{
+"word": "despite its [positives], it faces challenges…",
+"src": [
+"HD"
+],
+"why": "covered by pattern S21"
+},
+{
+"word": "the real story (here) is/was + the/that/how/why/what",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:performed-insight:staged-discovery) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "marking a pivotal/significant/important moment",
+"src": [
+"CB"
+],
+"why": "covered by pattern I01,I02"
+},
+{
+"word": "meet x, the new home of / way to / standard in",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:launch-intro) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "a [vague-praise adjective] step towards/forward",
+"src": [
+"CB"
+],
+"why": "covered by pattern S28"
+},
+{
+"word": "despite these challenges... continues to thrive",
+"src": [
+"BL"
+],
+"why": "covered by pattern I01,S21"
+},
+{
+"word": "i cannot provide legal/medical/financial advice",
+"src": [
+"CB"
+],
+"why": "covered by pattern C03"
+},
+{
+"word": "<!-- add/fill in/insert/todo/placeholder ... -->",
+"src": [
+"CB"
+],
+"why": "covered by pattern C04"
+},
+{
+"word": "potentially/eventually/ultimately could/may/might",
+"src": [
+"CB"
+],
+"why": "covered by pattern H01,R04"
+},
+{
+"word": "underscores/highlights its importance/significance",
+"src": [
+"AD"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "a vital/significant/crucial/pivotal/key role/moment",
+"src": [
+"AD",
+"JP"
+],
+"why": "covered by pattern I01"
+},
+{
+"word": "let me know if you'd like me to expand on any section",
+"src": [
+"JP"
+],
+"why": "covered by pattern C08,C12"
+},
+{
+"word": "that's the whole point / is the entire business model",
+"src": [
+"CB"
+],
+"why": "covered by pattern I08,S24"
+},
+{
+"word": "one of the most important narratives of the next/coming x",
+"src": [
+"CB"
+],
+"why": "covered by pattern S23"
+},
+{
+"word": "could potentially possibly be argued that... might have some",
+"src": [
+"JP"
+],
+"why": "covered by pattern H01"
+},
+{
+"word": "could/may/might (+ one word) potentially/eventually/ultimately/possibly/conceivably",
+"src": [
+"CB"
+],
+"why": "covered by pattern H01"
+},
+{
+"word": "despite its [strength]... faces challenges... despite these challenges",
+"src": [
+"JP"
+],
+"why": "covered by pattern I01,S21"
+},
+{
+"word": "in the rapidly evolving world/landscape/realm/space/field/domain/era of",
+"src": [
+"CB"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "the line/quote/bit/part/idea/point/framing/comment/thing i keep coming back to",
+"src": [
+"CB"
+],
+"why": "covered by pattern V02"
+},
+{
+"word": "as we/the world/society/industries continue to evolve / move forward / navigate",
+"src": [
+"CB"
+],
+"why": "needs its construction or position; the source regex (CB:formulaic-opener) matches it only inside that, and the branch check tests that regex"
+},
+{
+"word": "has become increasingly important/critical/popular/relevant/prominent/essential",
+"src": [
+"CB"
+],
+"why": "covered by pattern S18"
+},
+{
+"word": "align with",
+"src": [
+"AD",
+"BL",
+"HD"
+],
+"why": "contains entry align"
+},
+{
+"word": "delve into",
+"src": [
+"CB",
+"JP",
+"KJ"
+],
+"why": "contains entry delve"
+},
+{
+"word": "enhancing its",
+"src": [
+"AD",
+"JP"
+],
+"why": "contains entry enhance"
+},
+{
+"word": "paradigm shift",
+"src": [
+"JP",
+"PG"
+],
+"why": "contains entry paradigm"
+},
+{
+"word": "now let's look at",
+"src": [
+"AD",
+"BL"
+],
+"why": "contains entry look"
+},
+{
+"word": "transform the way",
+"src": [
+"KH",
+"MS"
+],
+"why": "contains entry transform"
+},
+{
+"word": "compelling case study",
+"src": [
+"SP"
+],
+"why": "contains entry compelling"
+},
+{
+"word": "revolutionize the way",
+"src": [
+"KH",
+"MS"
+],
+"why": "contains entry revolutionize"
+},
+{
+"word": "they exist, i promise",
+"src": [
+"HP",
+"KH"
+],
+"why": "contains entry i promise"
+},
+{
+"word": "offers valuable insights",
+"src": [
+"SP"
+],
+"why": "contains entry offer"
+},
+{
+"word": "landscape continues to evolve",
+"src": [
+"SP"
+],
+"why": "contains entry landscape"
+},
+{
+"word": "fostering a sense of community",
+"src": [
+"SP"
+],
+"why": "contains entry foster"
+},
+{
+"word": "essay explores the multifaceted",
+"src": [
+"SP"
+],
+"why": "contains entry explore"
+},
+{
+"word": "requires a multifaceted approach",
+"src": [
+"SP"
+],
+"why": "contains entry multifaceted"
+},
+{
+"word": "increasingly interconnected world",
+"src": [
+"SP"
+],
+"why": "contains entry interconnected"
+}
+]

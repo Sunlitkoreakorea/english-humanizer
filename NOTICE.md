@@ -1,6 +1,6 @@
 # 출처와 라이선스
 
-이 스킬의 패턴 목록(`scripts/catalog.py`, `references/pattern-catalog.md`), 낱말 목록(`references/lexicon.json`), 지표 문턱(`scripts/measure.py`)은 아래 공개 프로젝트 12개를 읽고 대조해 합쳤다 (2026-12-03). 저장소의 스크립트와 훅은 하나도 실행하지 않았고 파일을 글로만 읽었다. 각 패턴이 어디서 왔는지는 목록의 "출처" 칸에 약자로 적었다.
+이 스킬의 패턴 목록(`scripts/catalog.py`, `references/pattern-catalog.md`), 낱말 목록(`references/lexicon.json`), 지표 문턱(`scripts/measure.py`)은 아래 공개 프로젝트 12개를 읽고 대조해 합쳤다 (2026-12-03, 2026-12-04 다시 합침). 저장소의 스크립트와 훅은 하나도 실행하지 않았고 파일을 글로만 읽었다. 각 패턴이 어디서 왔는지는 목록의 "출처" 칸에 약자로 적었다.
 
 | 약자 | 프로젝트 | 저작권 표시 (LICENSE 원문) | 주소 |
 |---|---|---|---|
@@ -20,8 +20,10 @@
 모두 MIT 라이선스다. 다음은 원본 자료를 그대로 옮긴 것이라 위 저작권 표시와 아래 허가 문구를 함께 둔다.
 
 - `scripts/ported_regex.py`: CB `detector/patterns.js`, MS slopcheck 규칙, KJ 규칙의 정규식 95개. JS 정규식을 Python 으로 옮겼고, CB 의 224개 부분 정규식은 원본 시험 문자열 2,374개로 JS 와 Python 의 일치 위치가 같은지 대조했다 (모두 같음). CB chatbot 규칙의 결함 하나("Certainly!" 뒤의 `\b` 때문에 "Certainly! Here"를 못 잡음)만 고쳤다.
-- `references/lexicon.json`: 12개 목록의 낱말을 합쳐 두 목록 이상이 꼽은 것을 남겼다. SP 의 구(phrase)는 말뭉치에서 잰 것이라 한 목록만 꼽아도 남겼다.
-- `tests/source_examples.json`: 원본들이 든 나쁜 예문 766개 (각 200자 이하). 시험에만 쓴다. KJ 와 HD 는 일부 예문이 Wikipedia "Signs of AI writing"에서 왔다고 밝힌다. 그 부분은 CC BY-SA 4.0 이다.
+- `scripts/source_regex.py`: 처음 합칠 때 빠진 원본 정규식 갈래 94개와, 새 패턴 7개의 바탕이 된 원본 정규식 11개를 원문대로 옮겼다 (2026-12-04).
+- `references/lexicon.json`: 12개 목록의 낱말을 모두 합쳤다 (996개). 두 목록 이상이 꼽은 것과 SP 의 구(말뭉치에서 잰 것)는 change 나 conditional, 한 목록만 꼽았거나 사람 글에도 흔한 것은 weak 등급이다.
+- `references/judgment-rules.md`, `judgment-rules.json`: 원본의 판단 항목 226개의 설명, 예문, 고치는 법, 예외를 원문(영어) 그대로 짧게 옮겼다.
+- `tests/source_examples.json`: 원본들이 든 나쁜 예문 766개 (각 200자 이하). 빈칸 틀 예문 31개에는 시험용으로 채운 문장(test_text)을 붙였다. 시험에만 쓴다. KJ 와 HD 는 일부 예문이 Wikipedia "Signs of AI writing"에서 왔다고 밝힌다. 그 부분은 CC BY-SA 4.0 이다.
 
 MIT 라이선스 본문 (12개 공통):
 

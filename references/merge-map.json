@@ -1,0 +1,5807 @@
+[
+{
+"src": "AD",
+"src_id": "1",
+"name": "Undue Emphasis on Significance, Legacy, and Broader Trends",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I01, L:change:pivotal, L:weak:the evolution of, L:weak:evolution",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 17"
+},
+{
+"src": "AD",
+"src_id": "2",
+"name": "Undue Emphasis on Notability and Media Coverage",
+"kind": "wordlist",
+"status": "pattern",
+"where": "A03, L:weak:cited in [a list of outlets], L:weak:maintains [a], A01",
+"note": "regex branches 1/1 caught; examples 2/2 caught; words: covered 4"
+},
+{
+"src": "AD",
+"src_id": "3",
+"name": "Superficial Analyses with -ing Endings",
+"kind": "regex",
+"status": "pattern",
+"where": "L:conditional:symbolizing, L:weak:land, L:weak:diverse, L:conditional:reflecting",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: lexicon:change 2, lexicon:conditional 7, lexicon:weak 2"
+},
+{
+"src": "AD",
+"src_id": "4",
+"name": "Promotional and Advertisement-like Language",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:rich, I01, L:conditional:nestled, L:conditional:vibrant",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 5, lexicon:change 2, lexicon:conditional 8, lexicon:weak 1"
+},
+{
+"src": "AD",
+"src_id": "5",
+"name": "Vague Attributions and Weasel Words",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I01, A01, L:conditional:crucial, L:conditional:ecosystem",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 6"
+},
+{
+"src": "AD",
+"src_id": "6",
+"name": "Outline-like \"Challenges and Future Prospects\" Sections",
+"kind": "wordlist",
+"status": "pattern",
+"where": "S21",
+"note": "regex branches 2/2 caught; examples 1/1 caught; words: covered 4"
+},
+{
+"src": "AD",
+"src_id": "7",
+"name": "Overused \"AI Vocabulary\" Words",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:conditional:additionally, L:weak:x is the y of z, R04, L:change:testament",
+"note": "regex branches 1/1 caught; examples 2/2 caught; words: covered 2, lexicon:change 6, lexicon:conditional 11, lexicon:weak 4"
+},
+{
+"src": "AD",
+"src_id": "8",
+"name": "Avoidance of \"is\"/\"are\" (Copula Avoidance)",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I01, L:weak:features, L:weak:features [a], W01",
+"note": "regex branches 2/2 caught; examples 1/1 caught; words: covered 3, lexicon:weak 4"
+},
+{
+"src": "AD",
+"src_id": "9",
+"name": "Negative Parallelisms and Tailing Negations",
+"kind": "regex",
+"status": "pattern",
+"where": "S04, S01, S09, L:weak:no guessing",
+"note": "regex branches 5/5 caught; examples 2/2 caught; words: covered 1, lexicon:weak 3"
+},
+{
+"src": "AD",
+"src_id": "10",
+"name": "Rule of Three Overuse",
+"kind": "judgment",
+"status": "rule",
+"where": "JR023",
+"note": "scripts: pattern R03 and measure.py triad_1000"
+},
+{
+"src": "AD",
+"src_id": "11",
+"name": "Elegant Variation (Synonym Cycling)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR107",
+"note": "reading only"
+},
+{
+"src": "AD",
+"src_id": "12",
+"name": "False Ranges",
+"kind": "judgment",
+"status": "rule",
+"where": "JR049",
+"note": "reading only"
+},
+{
+"src": "AD",
+"src_id": "13",
+"name": "Passive Voice and Subjectless Fragments",
+"kind": "judgment",
+"status": "rule",
+"where": "JR016",
+"note": "reading only"
+},
+{
+"src": "AD",
+"src_id": "14",
+"name": "Em Dash Overuse",
+"kind": "regex",
+"status": "pattern",
+"where": "P01",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 1"
+},
+{
+"src": "AD",
+"src_id": "15",
+"name": "Overuse of Boldface",
+"kind": "regex",
+"status": "pattern",
+"where": "L:weak:results, F01, F07, L:weak:key",
+"note": "regex branches 1/1 caught; examples 1/1 caught"
+},
+{
+"src": "AD",
+"src_id": "16",
+"name": "Inline-Header Vertical Lists",
+"kind": "regex",
+"status": "pattern",
+"where": "F02, F01, F07, W05",
+"note": "regex branches 1/1 caught; examples 2/2 caught"
+},
+{
+"src": "AD",
+"src_id": "17",
+"name": "Title Case in Headings",
+"kind": "regex",
+"status": "pattern",
+"where": "F03, L:weak:strategic, F07",
+"note": "regex branches 1/1 caught; examples 1/1 caught"
+},
+{
+"src": "AD",
+"src_id": "18",
+"name": "Emojis",
+"kind": "regex",
+"status": "pattern",
+"where": "F04, F07, F01",
+"note": "regex branches 1/1 caught, 1 by hand test; examples 2/2 caught"
+},
+{
+"src": "AD",
+"src_id": "19",
+"name": "Curly Quotation Marks",
+"kind": "regex",
+"status": "pattern",
+"where": "P02",
+"note": "regex branches 1/1 caught, 1 by hand test; examples 1/1 caught; words: covered 2"
+},
+{
+"src": "AD",
+"src_id": "20",
+"name": "Collaborative Communication Artifacts",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:revolution, C01, C08, C12",
+"note": "regex branches 2/2 caught; examples 1/1 caught; words: covered 8, lexicon:conditional 1"
+},
+{
+"src": "AD",
+"src_id": "21",
+"name": "Knowledge-Cutoff Disclaimers",
+"kind": "wordlist",
+"status": "pattern",
+"where": "C03",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 3, in construction 1"
+},
+{
+"src": "AD",
+"src_id": "22",
+"name": "Sycophantic/Servile Tone",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:complex, W04, C12, C02",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 4, lexicon:conditional 1"
+},
+{
+"src": "AD",
+"src_id": "23",
+"name": "Filler Phrases",
+"kind": "wordlist",
+"status": "pattern",
+"where": "X01, W02, L:weak:note that, L:weak:important",
+"note": "regex branches 1/1 caught; examples 3/3 caught; words: covered 6"
+},
+{
+"src": "AD",
+"src_id": "24",
+"name": "Excessive Hedging",
+"kind": "judgment",
+"status": "rule",
+"where": "JR110",
+"note": "scripts: pattern H01 and guard.py hedge counts"
+},
+{
+"src": "AD",
+"src_id": "25",
+"name": "Generic Positive Conclusions",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:excellence, L:conditional:look, I01, L:conditional:journey",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 4"
+},
+{
+"src": "AD",
+"src_id": "26",
+"name": "Hyphenated Word Pair Overuse",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:deliver, W10",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 8, lexicon:weak 2"
+},
+{
+"src": "AD",
+"src_id": "27",
+"name": "Persuasive Authority Tropes",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:conditional:what, L:weak:matters, W04, L:conditional:at its core",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 3, lexicon:conditional 2, lexicon:weak 2"
+},
+{
+"src": "AD",
+"src_id": "28",
+"name": "Signposting and Announcements",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:conditional:dive into, L:conditional:what, L:conditional:how, S26",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 6"
+},
+{
+"src": "AD",
+"src_id": "29",
+"name": "Fragmented Headers",
+"kind": "judgment",
+"status": "rule",
+"where": "JR005",
+"note": "reading only"
+},
+{
+"src": "AD",
+"src_id": "soul-1",
+"name": "Every sentence is the same length and structure",
+"kind": "judgment",
+"status": "rule",
+"where": "JR027",
+"note": "scripts: measure.py sent_len_cv (strong)"
+},
+{
+"src": "AD",
+"src_id": "soul-2",
+"name": "No opinions, just neutral reporting",
+"kind": "judgment",
+"status": "rule",
+"where": "JR088",
+"note": "reading only"
+},
+{
+"src": "AD",
+"src_id": "soul-3",
+"name": "No acknowledgment of uncertainty or mixed feelings",
+"kind": "judgment",
+"status": "rule",
+"where": "JR086",
+"note": "reading only"
+},
+{
+"src": "AD",
+"src_id": "soul-4",
+"name": "No first-person perspective when appropriate",
+"kind": "judgment",
+"status": "rule",
+"where": "JR087",
+"note": "reading only"
+},
+{
+"src": "AD",
+"src_id": "soul-5",
+"name": "No humor, no edge, no personality",
+"kind": "judgment",
+"status": "rule",
+"where": "JR093",
+"note": "reading only"
+},
+{
+"src": "AD",
+"src_id": "soul-6",
+"name": "Reads like a Wikipedia article or press release",
+"kind": "judgment",
+"status": "rule",
+"where": "JR089",
+"note": "reading only"
+},
+{
+"src": "AD",
+"src_id": "es-1",
+"name": "Spanish: inflated connectors",
+"kind": "wordlist",
+"status": "excluded",
+"where": "-",
+"note": "Spanish rules; this skill is English only"
+},
+{
+"src": "AD",
+"src_id": "es-2",
+"name": "Spanish: formulaic openers",
+"kind": "wordlist",
+"status": "excluded",
+"where": "-",
+"note": "Spanish rules; this skill is English only"
+},
+{
+"src": "AD",
+"src_id": "es-3",
+"name": "Spanish: promotional inflation",
+"kind": "wordlist",
+"status": "excluded",
+"where": "-",
+"note": "Spanish rules; this skill is English only"
+},
+{
+"src": "AD",
+"src_id": "es-4",
+"name": "Spanish: copula avoidance",
+"kind": "wordlist",
+"status": "excluded",
+"where": "-",
+"note": "Spanish rules; this skill is English only"
+},
+{
+"src": "AD",
+"src_id": "es-5",
+"name": "Spanish: generic closers",
+"kind": "wordlist",
+"status": "excluded",
+"where": "-",
+"note": "Spanish rules; this skill is English only"
+},
+{
+"src": "AD",
+"src_id": "es-6",
+"name": "Spanish: signposting",
+"kind": "wordlist",
+"status": "excluded",
+"where": "-",
+"note": "Spanish rules; this skill is English only"
+},
+{
+"src": "AD",
+"src_id": "es-7",
+"name": "Spanish: academic inflation",
+"kind": "wordlist",
+"status": "excluded",
+"where": "-",
+"note": "Spanish rules; this skill is English only"
+},
+{
+"src": "AD",
+"src_id": "es-8",
+"name": "Spanish: sycophantic openers",
+"kind": "wordlist",
+"status": "excluded",
+"where": "-",
+"note": "Spanish rules; this skill is English only"
+},
+{
+"src": "AD",
+"src_id": "density-abstract",
+"name": "Abstract nouns dominate over concrete ones",
+"kind": "judgment",
+"status": "rule",
+"where": "JR099",
+"note": "reading only"
+},
+{
+"src": "AD",
+"src_id": "density-contractions",
+"name": "Absence of contractions, colloquialisms, slang",
+"kind": "judgment",
+"status": "rule",
+"where": "JR080",
+"note": "scripts: guard.py contraction checks"
+},
+{
+"src": "AD",
+"src_id": "density-paragraphs",
+"name": "Uniform paragraph lengths",
+"kind": "judgment",
+"status": "rule",
+"where": "JR039",
+"note": "scripts: measure.py para_len_cv"
+},
+{
+"src": "AD",
+"src_id": "doctype-linkedin",
+"name": "LinkedIn: generic 'this made me think' openers",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (weak)",
+"note": "regex branches 1/1 caught; words: lexicon:weak 1"
+},
+{
+"src": "AD",
+"src_id": "doctype-email",
+"name": "Email: warmup phrases and sign-off sycophancy",
+"kind": "judgment",
+"status": "rule",
+"where": "JR131",
+"note": "reading only"
+},
+{
+"src": "BL",
+"src_id": "1",
+"name": "Not X but Y",
+"kind": "regex",
+"status": "pattern",
+"where": "S01, S04, L:conditional:which, L:weak:every",
+"note": "regex branches 5/5 caught; examples 3/3 caught; words: covered 7, in construction 1"
+},
+{
+"src": "BL",
+"src_id": "2",
+"name": "One-line closers and dramatic fragments",
+"kind": "judgment",
+"status": "rule",
+"where": "JR014",
+"note": "scripts: patterns S24, I06 (surface forms)"
+},
+{
+"src": "BL",
+"src_id": "3",
+"name": "Sayings that sound deep",
+"kind": "wordlist",
+"status": "pattern",
+"where": "S34, L:conditional:what, L:weak:matters, W04",
+"note": "regex branches 1/1 caught; examples 2/2 caught; words: covered 5, lexicon:conditional 2, lexicon:weak 6"
+},
+{
+"src": "BL",
+"src_id": "4",
+"name": "Staged run-up before the point",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:conditional:how, S13, L:conditional:dive into, L:conditional:what",
+"note": "regex branches 2/2 caught; examples 3/3 caught; words: covered 16, in construction 1, lexicon:conditional 1, lexicon:weak 1"
+},
+{
+"src": "BL",
+"src_id": "5",
+"name": "Arguing with no one",
+"kind": "wordlist",
+"status": "pattern",
+"where": "S35, L:weak:every",
+"note": "regex branches 1/1 caught; examples 2/2 caught; words: covered 10, lexicon:conditional 1"
+},
+{
+"src": "BL",
+"src_id": "6",
+"name": "Forced triads",
+"kind": "judgment",
+"status": "rule",
+"where": "JR023",
+"note": "scripts: pattern R03 and measure.py triad_1000"
+},
+{
+"src": "BL",
+"src_id": "7",
+"name": "Repeated sentence openings",
+"kind": "judgment",
+"status": "rule",
+"where": "JR033",
+"note": "scripts: pattern R04 and measure.py starter_pct"
+},
+{
+"src": "BL",
+"src_id": "8",
+"name": "Dashes as the universal connector",
+"kind": "regex",
+"status": "pattern",
+"where": "P01",
+"note": "regex branches 3/3 caught, 1 by hand test; examples 2/2 caught; words: covered 3"
+},
+{
+"src": "BL",
+"src_id": "9",
+"name": "Stacked qualifiers",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:outcomes, H01, L:weak:potential",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 2, lexicon:weak 4"
+},
+{
+"src": "BL",
+"src_id": "10",
+"name": "Hyphenated pairs everywhere",
+"kind": "regex",
+"status": "pattern",
+"where": "L:weak:well-documented, W10, L:weak:process",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 5, lexicon:weak 1"
+},
+{
+"src": "BL",
+"src_id": "11",
+"name": "Passive voice and missing subjects",
+"kind": "judgment",
+"status": "rule",
+"where": "JR016",
+"note": "reading only"
+},
+{
+"src": "BL",
+"src_id": "12",
+"name": "Overused AI words",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:conditional:additionally, L:weak:x is the y of z, R04, L:change:testament",
+"note": "regex branches 1/1 caught; examples 2/2 caught; words: covered 2, lexicon:change 8, lexicon:conditional 13, lexicon:weak 7"
+},
+{
+"src": "BL",
+"src_id": "13",
+"name": "Inflated significance",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I01, L:change:pivotal, L:weak:the evolution of, L:weak:evolution",
+"note": "regex branches 1/1 caught; examples 3/3 caught; words: covered 20"
+},
+{
+"src": "BL",
+"src_id": "14",
+"name": "Vague connection or association",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I14, L:conditional:which",
+"note": "regex branches 1/1 caught; examples 2/2 caught; words: covered 6"
+},
+{
+"src": "BL",
+"src_id": "15",
+"name": "Shallow -ing phrases",
+"kind": "regex",
+"status": "pattern",
+"where": "L:conditional:symbolizing, L:weak:land, L:weak:diverse, L:conditional:reflecting",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: lexicon:change 2, lexicon:conditional 7, lexicon:weak 2"
+},
+{
+"src": "BL",
+"src_id": "16",
+"name": "Sales language",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:rich, I01, L:conditional:nestled, L:conditional:vibrant",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 3, lexicon:change 1, lexicon:conditional 8, lexicon:weak 2"
+},
+{
+"src": "BL",
+"src_id": "17",
+"name": "Borrowed authority",
+"kind": "wordlist",
+"status": "pattern",
+"where": "A01, A03, I01, L:conditional:crucial",
+"note": "regex branches 1/1 caught; examples 3/3 caught; words: covered 8, lexicon:weak 4"
+},
+{
+"src": "BL",
+"src_id": "18",
+"name": "Avoiding is, are, and has",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I01, L:weak:features, L:weak:features [a], W01",
+"note": "regex branches 2/2 caught; examples 1/1 caught; words: covered 3, lexicon:weak 8"
+},
+{
+"src": "BL",
+"src_id": "19",
+"name": "Bold as decoration",
+"kind": "regex",
+"status": "pattern",
+"where": "F01, F07, L:weak:results, L:weak:key",
+"note": "regex branches 1/1 caught; examples 2/2 caught"
+},
+{
+"src": "BL",
+"src_id": "20",
+"name": "Decorative headings",
+"kind": "regex",
+"status": "pattern",
+"where": "F07, F03, L:weak:strategic, F04",
+"note": "regex branches 2/2 caught, 1 by hand test; examples 3/3 caught; words: covered 1"
+},
+{
+"src": "BL",
+"src_id": "21",
+"name": "Curly quotation marks",
+"kind": "regex",
+"status": "pattern",
+"where": "P02",
+"note": "regex branches 1/1 caught, 1 by hand test; examples 1/1 caught; words: covered 2"
+},
+{
+"src": "BL",
+"src_id": "22",
+"name": "Chatbot residue",
+"kind": "wordlist",
+"status": "pattern",
+"where": "C12, C01, C08, C02",
+"note": "regex branches 2/2 caught; examples 2/2 caught; words: covered 9, lexicon:conditional 1"
+},
+{
+"src": "BL",
+"src_id": "23",
+"name": "Knowledge-limit disclaimers and guesses",
+"kind": "wordlist",
+"status": "pattern",
+"where": "C03, L:weak:maintains [a], L:weak:maintains, L:conditional:shape",
+"note": "regex branches 1/1 caught; examples 3/3 caught; words: covered 10, in construction 2, lexicon:weak 1"
+},
+{
+"src": "BL",
+"src_id": "24",
+"name": "A heading repeated in the first sentence",
+"kind": "judgment",
+"status": "rule",
+"where": "JR005",
+"note": "reading only"
+},
+{
+"src": "BL",
+"src_id": "25",
+"name": "Writing about the document instead of its subject",
+"kind": "judgment",
+"status": "rule",
+"where": "JR064",
+"note": "reading only"
+},
+{
+"src": "BL",
+"src_id": "26",
+"name": "Re-explaining what the reader knows",
+"kind": "judgment",
+"status": "rule",
+"where": "JR056",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "tier1:words",
+"name": "Tier 1A AI vocabulary (single words)",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:change:delve, L:weak:results",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 3, lexicon:change 11, lexicon:conditional 19"
+},
+{
+"src": "CB",
+"src_id": "tier1:delve-into",
+"name": "\"delve into\"",
+"kind": "regex",
+"status": "pattern",
+"where": "L:change:delve",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 1"
+},
+{
+"src": "CB",
+"src_id": "tier1:landscape",
+"name": "\"landscape\" (metaphor)",
+"kind": "regex",
+"status": "pattern",
+"where": "L:conditional:landscape",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: lexicon:conditional 1"
+},
+{
+"src": "CB",
+"src_id": "tier1:realm",
+"name": "\"realm\"",
+"kind": "regex",
+"status": "pattern",
+"where": "lexicon.json (change)",
+"note": "regex branches 1/1 caught; words: lexicon:change 1"
+},
+{
+"src": "CB",
+"src_id": "tier1:testament-to",
+"name": "\"testament to\"",
+"kind": "regex",
+"status": "pattern",
+"where": "I01, L:change:testament",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 1"
+},
+{
+"src": "CB",
+"src_id": "tier1:leverage",
+"name": "\"leverage\" (verb)",
+"kind": "regex",
+"status": "pattern",
+"where": "L:conditional:leverage",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: lexicon:conditional 4"
+},
+{
+"src": "CB",
+"src_id": "tier1:watershed-moment",
+"name": "\"watershed moment\"",
+"kind": "regex",
+"status": "pattern",
+"where": "I01",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 1"
+},
+{
+"src": "CB",
+"src_id": "tier1:marking-a-pivotal-moment",
+"name": "\"marking a pivotal moment\"",
+"kind": "regex",
+"status": "pattern",
+"where": "I01, L:change:pivotal",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 1"
+},
+{
+"src": "CB",
+"src_id": "tier1:future-looks-bright",
+"name": "\"the future looks bright\"",
+"kind": "regex",
+"status": "pattern",
+"where": "I01, S23, L:conditional:look",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 1"
+},
+{
+"src": "CB",
+"src_id": "tier1:only-time-will-tell",
+"name": "\"only time will tell\"",
+"kind": "regex",
+"status": "pattern",
+"where": "S23",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 1"
+},
+{
+"src": "CB",
+"src_id": "tier1:despite-challenges-thrive",
+"name": "\"despite challenges ... continues to thrive\" (formulaic challenge)",
+"kind": "regex",
+"status": "pattern",
+"where": "I01, S21",
+"note": "regex branches 1/1 caught; examples 2/2 caught; words: in construction 2"
+},
+{
+"src": "CB",
+"src_id": "tier1:deep-dive",
+"name": "\"deep dive\"",
+"kind": "regex",
+"status": "pattern",
+"where": "L:conditional:dive into, L:weak:dive, L:conditional:deep dive",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: lexicon:conditional 1"
+},
+{
+"src": "CB",
+"src_id": "tier1:dive-into",
+"name": "\"dive into\"",
+"kind": "regex",
+"status": "pattern",
+"where": "L:conditional:dive into, L:weak:dive, L:conditional:deep dive",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: lexicon:conditional 1"
+},
+{
+"src": "CB",
+"src_id": "tier1:unpack",
+"name": "\"unpack / unpacking\"",
+"kind": "regex",
+"status": "pattern",
+"where": "L:conditional:unpack",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: lexicon:conditional 2"
+},
+{
+"src": "CB",
+"src_id": "tier1:complexities",
+"name": "\"complexities\"",
+"kind": "regex",
+"status": "pattern",
+"where": "L:weak:complexity",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: lexicon:weak 1"
+},
+{
+"src": "CB",
+"src_id": "tier1:thought-leader",
+"name": "\"thought leader / thought leadership\"",
+"kind": "regex",
+"status": "pattern",
+"where": "L:conditional:thought leader, L:change:thought leadership",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: lexicon:change 1, lexicon:conditional 1"
+},
+{
+"src": "CB",
+"src_id": "tier1:best-practices",
+"name": "\"best practices\"",
+"kind": "regex",
+"status": "pattern",
+"where": "L:conditional:best practices",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: lexicon:conditional 1"
+},
+{
+"src": "CB",
+"src_id": "tier1:at-its-core",
+"name": "\"at its core\"",
+"kind": "regex",
+"status": "pattern",
+"where": "L:conditional:at its core",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: lexicon:conditional 1"
+},
+{
+"src": "CB",
+"src_id": "tier1-clarity:in-order-to",
+"name": "\"in order to\" (Tier 1B clarity)",
+"kind": "regex",
+"status": "pattern",
+"where": "X01, W02",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 1"
+},
+{
+"src": "CB",
+"src_id": "tier1-clarity:due-to-the-fact-that",
+"name": "\"due to the fact that\" (Tier 1B clarity)",
+"kind": "regex",
+"status": "pattern",
+"where": "X01, W02",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 1"
+},
+{
+"src": "CB",
+"src_id": "tier1-clarity:serves-as",
+"name": "\"serves as\" (Tier 1B clarity, copula avoidance)",
+"kind": "regex",
+"status": "pattern",
+"where": "I01, W01",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 1"
+},
+{
+"src": "CB",
+"src_id": "tier1-clarity:features-verb",
+"name": "\"features\" as a verb (Tier 1B clarity, copula avoidance)",
+"kind": "regex",
+"status": "pattern",
+"where": "L:weak:features [a], L:weak:features, W01",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: lexicon:weak 1"
+},
+{
+"src": "CB",
+"src_id": "tier1-clarity:boasts",
+"name": "\"boasts\" (Tier 1B clarity, copula avoidance)",
+"kind": "regex",
+"status": "pattern",
+"where": "lexicon.json ()",
+"note": "regex branches 1/1 caught; words: covered 1"
+},
+{
+"src": "CB",
+"src_id": "tier1-clarity:utilize",
+"name": "\"utilize\" (Tier 1B clarity)",
+"kind": "regex",
+"status": "pattern",
+"where": "lexicon.json (conditional)",
+"note": "regex branches 1/1 caught; words: lexicon:conditional 4"
+},
+{
+"src": "CB",
+"src_id": "tier1:showcase",
+"name": "\"showcase / showcasing\"",
+"kind": "regex",
+"status": "pattern",
+"where": "L:change:showcase",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: lexicon:change 4"
+},
+{
+"src": "CB",
+"src_id": "tier1:embark",
+"name": "\"embark\"",
+"kind": "regex",
+"status": "pattern",
+"where": "lexicon.json (change)",
+"note": "regex branches 1/1 caught; words: lexicon:change 4"
+},
+{
+"src": "CB",
+"src_id": "tier1-clarity:commence",
+"name": "\"commence\" (Tier 1B clarity)",
+"kind": "regex",
+"status": "pattern",
+"where": "W02",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 4"
+},
+{
+"src": "CB",
+"src_id": "tier1-clarity:ascertain",
+"name": "\"ascertain\" (Tier 1B clarity)",
+"kind": "regex",
+"status": "pattern",
+"where": "W02",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 4"
+},
+{
+"src": "CB",
+"src_id": "tier1-clarity:endeavor",
+"name": "\"endeavor / endeavour\" (Tier 1B clarity)",
+"kind": "regex",
+"status": "pattern",
+"where": "L:conditional:endeavor",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: lexicon:conditional 2"
+},
+{
+"src": "CB",
+"src_id": "tier1:underscores",
+"name": "\"underscores / underscoring / underscored\"",
+"kind": "regex",
+"status": "pattern",
+"where": "L:change:underscore",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: lexicon:change 3"
+},
+{
+"src": "CB",
+"src_id": "tier1:load-bearing",
+"name": "\"load-bearing\" (metaphor, abstract-noun boundary)",
+"kind": "regex",
+"status": "pattern",
+"where": "W08, W04, W06",
+"note": "regex branches 1/1 caught, 1 by hand test; examples 1/1 caught; words: covered 1"
+},
+{
+"src": "CB",
+"src_id": "tier2:words",
+"name": "Tier 2 cluster words",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:conditional:navigate, L:weak:shift, L:conditional:paradigm, L:change:paradigm-shifting",
+"note": "regex branches 1/1 caught; examples 2/2 caught; words: lexicon:change 7, lexicon:conditional 36, lexicon:weak 5"
+},
+{
+"src": "CB",
+"src_id": "tier2:deeply",
+"name": "\"deeply\" significance collocations (conditional Tier 2)",
+"kind": "regex",
+"status": "pattern",
+"where": "W04, W07, L:conditional:integrate, I01",
+"note": "regex branches 1/1 caught; examples 3/3 caught; words: covered 12"
+},
+{
+"src": "CB",
+"src_id": "tier3:words",
+"name": "Tier 3 density words",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:verbatim",
+"note": "regex branches 1/1 caught, 1 with some forms left out: joined spellings without hyphens (stateoftheart, bestinclass): not an AI sign; examples 1/1 caught; words: covered 3, lexicon:conditional 12, lexicon:weak 7"
+},
+{
+"src": "CB",
+"src_id": "tier3-phrase",
+"name": "Tier 3 boilerplate phrases (repeated)",
+"kind": "regex",
+"status": "pattern",
+"where": "X05",
+"note": "regex branches 10/10 caught; examples 2/2 caught; words: covered 10"
+},
+{
+"src": "CB",
+"src_id": "tier3-phrase-cluster",
+"name": "Tier 3 boilerplate phrase cluster",
+"kind": "regex",
+"status": "pattern",
+"where": "X05, W10",
+"note": "regex branches 10/10 caught"
+},
+{
+"src": "CB",
+"src_id": "transition",
+"name": "AI transition phrases",
+"kind": "regex",
+"status": "pattern",
+"where": "L:conditional:moreover, R04, L:weak:in today's [x], S18",
+"note": "regex branches 13/13 caught; examples 3/3 caught; words: covered 7, lexicon:conditional 4, lexicon:weak 3"
+},
+{
+"src": "CB",
+"src_id": "chatbot",
+"name": "Chatbot artifacts",
+"kind": "regex",
+"status": "pattern",
+"where": "C01, C08, C12, L:conditional:in this article",
+"note": "regex branches 9/9 caught, 4 by hand test; examples 3/3 caught; words: covered 9"
+},
+{
+"src": "CB",
+"src_id": "sycophantic",
+"name": "Sycophantic tone",
+"kind": "regex",
+"status": "pattern",
+"where": "C02, C12, W04, C01",
+"note": "regex branches 4/4 caught; examples 3/3 caught; words: covered 4"
+},
+{
+"src": "CB",
+"src_id": "filler",
+"name": "Filler phrases",
+"kind": "regex",
+"status": "pattern",
+"where": "X01, L:weak:note that, L:weak:important, X02",
+"note": "regex branches 4/4 caught; examples 3/3 caught; words: covered 4"
+},
+{
+"src": "CB",
+"src_id": "generic-conclusion",
+"name": "Generic conclusions",
+"kind": "regex",
+"status": "pattern",
+"where": "S23, I01, L:conditional:look",
+"note": "regex branches 4/4 caught; examples 3/3 caught; words: covered 4"
+},
+{
+"src": "CB",
+"src_id": "lets-construction",
+"name": "\"Let's\" constructions",
+"kind": "regex",
+"status": "pattern",
+"where": "S26, L:conditional:explore, L:conditional:look",
+"note": "regex branches 5/5 caught; examples 3/3 caught; words: covered 9"
+},
+{
+"src": "CB",
+"src_id": "reasoning-artifact",
+"name": "Reasoning chain artifacts",
+"kind": "regex",
+"status": "pattern",
+"where": "C07, C13, L:weak:process",
+"note": "regex branches 6/6 caught; examples 3/3 caught; words: covered 6"
+},
+{
+"src": "CB",
+"src_id": "significance-inflation",
+"name": "Significance inflation",
+"kind": "regex",
+"status": "pattern",
+"where": "I01, L:weak:the evolution of, L:weak:evolution, L:change:pivotal",
+"note": "regex branches 4/4 caught; examples 2/2 caught; words: covered 4"
+},
+{
+"src": "CB",
+"src_id": "vague-attribution",
+"name": "Vague attributions",
+"kind": "regex",
+"status": "pattern",
+"where": "A01",
+"note": "regex branches 4/4 caught; examples 3/3 caught; words: covered 4"
+},
+{
+"src": "CB",
+"src_id": "hollow-intensifier",
+"name": "Hollow intensifiers",
+"kind": "regex",
+"status": "pattern",
+"where": "W04",
+"note": "regex branches 5/5 caught; examples 3/3 caught; words: covered 6"
+},
+{
+"src": "CB",
+"src_id": "emotional-flatline",
+"name": "Stock reaction framing (emotional flatline)",
+"kind": "regex",
+"status": "pattern",
+"where": "V01, S44, L:conditional:what, L:weak:discover",
+"note": "regex branches 6/6 caught; examples 3/3 caught; words: covered 6"
+},
+{
+"src": "CB",
+"src_id": "lingering-attention",
+"name": "Lingering-attention claims",
+"kind": "regex",
+"status": "pattern",
+"where": "V02, L:weak:thinking",
+"note": "regex branches 5/5 caught; examples 3/3 caught; words: covered 4, in construction 1"
+},
+{
+"src": "CB",
+"src_id": "novelty-inflation",
+"name": "Novelty inflation (scarcity-of-knowledge framings)",
+"kind": "regex",
+"status": "pattern",
+"where": "S12, W06, W08, A02",
+"note": "regex branches 4/4 caught; examples 3/3 caught; words: covered 4"
+},
+{
+"src": "CB",
+"src_id": "cutoff-disclaimer",
+"name": "Cutoff disclaimers and AI self-identification",
+"kind": "regex",
+"status": "pattern",
+"where": "C03, L:weak:model, C08, L:weak:real",
+"note": "regex branches 8/8 caught; examples 3/3 caught; words: covered 7, in construction 1"
+},
+{
+"src": "CB",
+"src_id": "ai-placeholder",
+"name": "Unfilled placeholders",
+"kind": "regex",
+"status": "pattern",
+"where": "C04",
+"note": "regex branches 6/6 caught; examples 3/3 caught; words: covered 6, in construction 2"
+},
+{
+"src": "CB",
+"src_id": "ai-citation-markup",
+"name": "Chatbot citation markup leaks",
+"kind": "regex",
+"status": "pattern",
+"where": "C05",
+"note": "regex branches 5/5 caught; examples 3/3 caught; words: covered 5"
+},
+{
+"src": "CB",
+"src_id": "ai-utm-source",
+"name": "AI-tool URL parameters",
+"kind": "regex",
+"status": "pattern",
+"where": "C06, C05",
+"note": "regex branches 2/2 caught; examples 3/3 caught; words: covered 1, in construction 5"
+},
+{
+"src": "CB",
+"src_id": "template-phrase",
+"name": "Template phrases (slot-fill constructions)",
+"kind": "regex",
+"status": "pattern",
+"where": "S28, L:weak:whether you're a, L:weak:architect",
+"note": "regex branches 3/3 caught; examples 3/3 caught; words: covered 3"
+},
+{
+"src": "CB",
+"src_id": "false-concession",
+"name": "False concession structure",
+"kind": "regex",
+"status": "pattern",
+"where": "S10, L:weak:impressive",
+"note": "regex branches 2/2 caught; examples 2/2 caught; words: in construction 6"
+},
+{
+"src": "CB",
+"src_id": "rhetorical-question",
+"name": "Rhetorical question openers",
+"kind": "regex",
+"status": "pattern",
+"where": "S16, L:conditional:what, L:conditional:why, S45",
+"note": "regex branches 3/3 caught; examples 3/3 caught; words: covered 3"
+},
+{
+"src": "CB",
+"src_id": "hedge-stack",
+"name": "Hedge-stacked predictions",
+"kind": "regex",
+"status": "pattern",
+"where": "H01, L:conditional:create, L:weak:potential, L:conditional:unlock",
+"note": "regex branches 2/2 caught; examples 3/3 caught; words: covered 2"
+},
+{
+"src": "CB",
+"src_id": "future-narrative",
+"name": "Generic future-narrative closers",
+"kind": "regex",
+"status": "pattern",
+"where": "S23, L:weak:important",
+"note": "regex branches 2/2 caught; examples 2/2 caught; words: covered 2"
+},
+{
+"src": "CB",
+"src_id": "real-actual-inflation",
+"name": "\"Real/actual\" adjective inflation",
+"kind": "regex",
+"status": "pattern",
+"where": "W03, L:weak:real, W04",
+"note": "regex branches 1/1 caught; examples 3/3 caught; words: covered 1"
+},
+{
+"src": "CB",
+"src_id": "social-cta-closer",
+"name": "Social endorsement / engagement-bait closers",
+"kind": "regex",
+"status": "pattern",
+"where": "I09, L:weak:worth your time, L:weak:thank me later",
+"note": "regex branches 10/10 caught; examples 3/3 caught; words: covered 8, lexicon:weak 2"
+},
+{
+"src": "CB",
+"src_id": "performed-insight",
+"name": "Performed-insight phrases",
+"kind": "regex",
+"status": "pattern",
+"where": "I08, I06, L:weak:matters",
+"note": "regex branches 10/10 caught; examples 3/3 caught; words: covered 9, lexicon:weak 1"
+},
+{
+"src": "CB",
+"src_id": "performed-insight:staged-discovery",
+"name": "Staged discovery (performed insight)",
+"kind": "regex",
+"status": "pattern",
+"where": "I08, L:weak:real",
+"note": "regex branches 2/2 caught, 1 by hand test; examples 2/2 caught; words: in construction 1, lexicon:weak 1"
+},
+{
+"src": "CB",
+"src_id": "negation-chain",
+"name": "Negation chains",
+"kind": "regex",
+"status": "pattern",
+"where": "S07, S36",
+"note": "regex branches 3/3 caught, 1 by hand test; examples 3/3 caught; words: covered 2, in construction 1"
+},
+{
+"src": "CB",
+"src_id": "negative-parallelism:reveal",
+"name": "Negative parallelism, minimizer reveal (\"isn't just X, it's Y\")",
+"kind": "regex",
+"status": "pattern",
+"where": "S01, L:weak:trust, L:weak:just, S04",
+"note": "regex branches 1/1 caught; examples 2/2 caught; words: in construction 4"
+},
+{
+"src": "CB",
+"src_id": "negative-parallelism:contrast",
+"name": "Negative parallelism, plain contrast and split-sentence reveal",
+"kind": "regex",
+"status": "pattern",
+"where": "S04, S02, S35, L:weak:trust",
+"note": "regex branches 2/2 caught; examples 2/2 caught; words: covered 4"
+},
+{
+"src": "CB",
+"src_id": "negative-parallelism:minimizer",
+"name": "Minimizer contrast (\"rather than merely/simply/just\", \"is not simply\")",
+"kind": "regex",
+"status": "pattern",
+"where": "S06, L:weak:the goal is, R05, W04",
+"note": "regex branches 2/2 caught, 1 by hand test; examples 1/1 caught; words: covered 4"
+},
+{
+"src": "CB",
+"src_id": "tradeoff-free-promise",
+"name": "Tradeoff-free promises (\"without sacrificing quality\")",
+"kind": "regex",
+"status": "pattern",
+"where": "I05, L:weak:faster, L:conditional:without compromising",
+"note": "regex branches 1/1 caught; examples 2/2 caught; words: in construction 9, lexicon:conditional 1"
+},
+{
+"src": "CB",
+"src_id": "trailing-significance-participle",
+"name": "Trailing significance participle (\", highlighting its commitment to...\")",
+"kind": "regex",
+"status": "pattern",
+"where": "L:conditional:commitment to, I02, X05, L:weak:highlight",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: in construction 8, lexicon:change 2, lexicon:conditional 3, lexicon:weak 7"
+},
+{
+"src": "CB",
+"src_id": "less-more-reframe",
+"name": "\"Less like X, more like Y\" reframes",
+"kind": "regex",
+"status": "pattern",
+"where": "S11, L:weak:think of, S33",
+"note": "regex branches 1/1 caught; examples 2/2 caught; words: in construction 3"
+},
+{
+"src": "CB",
+"src_id": "dev-blog-boilerplate",
+"name": "Dev-blog boilerplate",
+"kind": "regex",
+"status": "pattern",
+"where": "I12, L:weak:just",
+"note": "regex branches 4/4 caught; examples 3/3 caught; words: covered 5"
+},
+{
+"src": "CB",
+"src_id": "formulaic-opener",
+"name": "Formulaic openers",
+"kind": "regex",
+"status": "pattern",
+"where": "L:weak:rapidly-evolving, S18, L:weak:evolve",
+"note": "regex branches 5/5 caught; examples 1/1 caught; words: covered 2, in construction 3"
+},
+{
+"src": "CB",
+"src_id": "speculative-opener",
+"name": "Speculative scenario openers",
+"kind": "regex",
+"status": "pattern",
+"where": "S19, L:conditional:where, S33, L:weak:imagine a world",
+"note": "regex branches 1/1 caught; examples 3/3 caught; words: covered 3"
+},
+{
+"src": "CB",
+"src_id": "launch-intro",
+"name": "Launch-copy dramatic introductions",
+"kind": "regex",
+"status": "pattern",
+"where": "S20",
+"note": "regex branches 2/2 caught; examples 2/2 caught; words: in construction 4"
+},
+{
+"src": "CB",
+"src_id": "crowd-contrast",
+"name": "Dramatized contrast against the crowd",
+"kind": "regex",
+"status": "pattern",
+"where": "S31, W06",
+"note": "regex branches 3/3 caught; examples 2/2 caught; words: covered 3"
+},
+{
+"src": "CB",
+"src_id": "fake-casual-prop",
+"name": "Fake-casual props (stage directions and wink asides)",
+"kind": "regex",
+"status": "pattern",
+"where": "V03, L:weak:real, W04",
+"note": "regex branches 2/2 caught; examples 3/3 caught; words: covered 11"
+},
+{
+"src": "CB",
+"src_id": "parenthetical-hedge",
+"name": "Parenthetical hedging asides",
+"kind": "regex",
+"status": "pattern",
+"where": "H02, L:weak:precise, W05, L:weak:perhaps",
+"note": "regex branches 4/4 caught; examples 3/3 caught; words: covered 5"
+},
+{
+"src": "CB",
+"src_id": "title-case-header",
+"name": "Title Case section headers",
+"kind": "regex",
+"status": "pattern",
+"where": "F03, L:weak:strategic, L:weak:key, F07",
+"note": "regex branches 1/1 caught; examples 2/2 caught"
+},
+{
+"src": "CB",
+"src_id": "confidence-calibration",
+"name": "Confidence calibration phrases (emphasis stacking)",
+"kind": "regex",
+"status": "pattern",
+"where": "W05, R04",
+"note": "regex branches 7/7 caught; examples 3/3 caught; words: covered 5, lexicon:weak 2"
+},
+{
+"src": "CB",
+"src_id": "unnecessary-hyphenation:open",
+"name": "Unnecessary hyphenation: welded open noun phrases",
+"kind": "regex",
+"status": "pattern",
+"where": "W12, L:weak:impact, L:weak:strategy",
+"note": "regex branches 7/7 caught; examples 3/3 caught"
+},
+{
+"src": "CB",
+"src_id": "unnecessary-hyphenation:closed",
+"name": "Unnecessary hyphenation: compounds whose standard spelling is closed",
+"kind": "regex",
+"status": "pattern",
+"where": "W12, L:weak:map",
+"note": "regex branches 4/4 caught; examples 3/3 caught"
+},
+{
+"src": "CB",
+"src_id": "unnecessary-hyphenation:attributive",
+"name": "Unnecessary hyphenation: attributive-only forms used adverbially or as nouns",
+"kind": "regex",
+"status": "pattern",
+"where": "W12, W10, L:weak:real",
+"note": "regex branches 3/3 caught; examples 3/3 caught"
+},
+{
+"src": "CB",
+"src_id": "em-dash",
+"name": "Em dash overuse",
+"kind": "regex",
+"status": "pattern",
+"where": "lexicon.json ()",
+"note": "regex branches 1/1 caught; words: covered 2"
+},
+{
+"src": "CB",
+"src_id": "formatting:bold",
+"name": "Bold overuse",
+"kind": "regex",
+"status": "pattern",
+"where": "F01",
+"note": "regex branches 1/1 caught"
+},
+{
+"src": "CB",
+"src_id": "hashtag-stuff",
+"name": "Hashtag stuffing",
+"kind": "regex",
+"status": "pattern",
+"where": "L:conditional:innovation, F06",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 6"
+},
+{
+"src": "CB",
+"src_id": "normalization-flag:zero-width",
+"name": "Bypass-trick characters: zero-width chars inside words",
+"kind": "regex",
+"status": "pattern",
+"where": "lexicon.json (weak)",
+"note": "regex branches 1/1 caught, 1 by hand test; words: lexicon:weak 5"
+},
+{
+"src": "CB",
+"src_id": "normalization-flag:homoglyph",
+"name": "Bypass-trick characters: Cyrillic/Greek homoglyphs in Latin words",
+"kind": "regex",
+"status": "pattern",
+"where": "lexicon.json (weak)",
+"note": "regex branches 1/1 caught, 1 by hand test; words: lexicon:weak 15"
+},
+{
+"src": "CB",
+"src_id": "normalization-flag:roleplay",
+"name": "Roleplay *action* markers",
+"kind": "regex",
+"status": "pattern",
+"where": "lexicon.json (conditional, weak)",
+"note": "regex branches 1/1 caught, 1 by hand test; words: lexicon:conditional 1, lexicon:weak 28"
+},
+{
+"src": "CB",
+"src_id": "metric:uniformity-sentence",
+"name": "Sentence-length uniformity",
+"kind": "judgment",
+"status": "rule",
+"where": "JR027",
+"note": "scripts: measure.py sent_len_cv (strong)"
+},
+{
+"src": "CB",
+"src_id": "metric:uniformity-paragraph",
+"name": "Paragraph-length uniformity",
+"kind": "judgment",
+"status": "rule",
+"where": "JR039",
+"note": "scripts: measure.py para_len_cv"
+},
+{
+"src": "CB",
+"src_id": "metric:low-ttr",
+"name": "Low vocabulary diversity (moving-average TTR)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR104",
+"note": "scripts: measure.py mattr200"
+},
+{
+"src": "CB",
+"src_id": "metric:punct-distribution",
+"name": "Uniform punctuation density across paragraphs",
+"kind": "judgment",
+"status": "rule",
+"where": "JR128",
+"note": "scripts: measure.py punct_para_cv"
+},
+{
+"src": "CB",
+"src_id": "metric:fnword-trigram-entropy",
+"name": "Low function-word trigram entropy (grammar repetition)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR030",
+"note": "scripts: measure.py fnword_tri_entropy (shown only)"
+},
+{
+"src": "CB",
+"src_id": "metric:cross-para-burstiness",
+"name": "Cross-paragraph rhythm uniformity",
+"kind": "judgment",
+"status": "rule",
+"where": "JR024",
+"note": "scripts: measure.py burst_cv_sd"
+},
+{
+"src": "CB",
+"src_id": "metric:bullet-np-list",
+"name": "Bullet lists of bare noun phrases",
+"kind": "judgment",
+"status": "rule",
+"where": "JR117",
+"note": "scripts: measure.py np_bullet_run"
+},
+{
+"src": "CB",
+"src_id": "metric:smart-punct-signature",
+"name": "Smart-punctuation co-occurrence signature",
+"kind": "judgment",
+"status": "rule",
+"where": "JR127",
+"note": "scripts: pattern P02"
+},
+{
+"src": "CB",
+"src_id": "metric:hard-wrap-artifact",
+"name": "Hard-wrapped prose run (destination-gated)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR119",
+"note": "scripts: pattern F11"
+},
+{
+"src": "CB",
+"src_id": "skill:aphorism-formulas",
+"name": "Aphorism formulas",
+"kind": "judgment",
+"status": "rule",
+"where": "JR066",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:mannered-prose",
+"name": "Mannered prose (figure instead of a plain statement)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR105",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:transformation-crutch",
+"name": "Transformation crutch (unexplained relabeling)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR062",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:subjectless-fragments",
+"name": "Subjectless fragments and agentless passives",
+"kind": "judgment",
+"status": "rule",
+"where": "JR016",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:false-agency",
+"name": "False agency (obscured decision-maker)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR083",
+"note": "scripts: pattern V04 (surface forms)"
+},
+{
+"src": "CB",
+"src_id": "skill:synonym-cycling",
+"name": "Synonym cycling",
+"kind": "judgment",
+"status": "rule",
+"where": "JR107",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:notability-name-dropping",
+"name": "Notability name-dropping and historical analogy stacking",
+"kind": "judgment",
+"status": "rule",
+"where": "JR076",
+"note": "scripts: pattern A03 (surface forms)"
+},
+{
+"src": "CB",
+"src_id": "skill:vague-third-party-validation",
+"name": "Vague third-party validation",
+"kind": "judgment",
+"status": "rule",
+"where": "JR077",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:false-ranges",
+"name": "False ranges",
+"kind": "judgment",
+"status": "rule",
+"where": "JR049",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:inline-header-lists",
+"name": "Inline-header lists (label repeats itself)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR122",
+"note": "scripts: patterns F02, F10"
+},
+{
+"src": "CB",
+"src_id": "skill:list-label-periods",
+"name": "List-label periods",
+"kind": "judgment",
+"status": "rule",
+"where": "JR126",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:hyphenated-modifier-stacking",
+"name": "Hyphenated modifier stacking",
+"kind": "judgment",
+"status": "rule",
+"where": "JR102",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:speculative-gap-filling",
+"name": "Speculative gap-filling",
+"kind": "judgment",
+"status": "rule",
+"where": "JR059",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:infomercial-hooks",
+"name": "Infomercial engagement hooks and fake-candid openers",
+"kind": "judgment",
+"status": "rule",
+"where": "JR029",
+"note": "scripts: pattern S16"
+},
+{
+"src": "CB",
+"src_id": "skill:numbered-list-inflation",
+"name": "Numbered list inflation",
+"kind": "judgment",
+"status": "rule",
+"where": "JR012",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:narrated-candor",
+"name": "Narrated candor",
+"kind": "judgment",
+"status": "rule",
+"where": "JR084",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:acknowledgment-loops",
+"name": "Acknowledgment loops (restating the prompt)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR129",
+"note": "scripts: pattern C09"
+},
+{
+"src": "CB",
+"src_id": "skill:self-labeling-significance",
+"name": "Self-labeling significance",
+"kind": "judgment",
+"status": "rule",
+"where": "JR072",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:wall-of-text-replies",
+"name": "Wall-of-text replies (missing line breaks)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR124",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:recap-flattery-opener",
+"name": "Recap-flattery opener",
+"kind": "judgment",
+"status": "rule",
+"where": "JR133",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:excessive-structure",
+"name": "Excessive structure (headers and list items)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR120",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:formulaic-section-headers",
+"name": "Formulaic section headers",
+"kind": "wordlist",
+"status": "pattern",
+"where": "F08, L:weak:key",
+"note": "regex branches 1/1 caught; examples 2/2 caught; words: in construction 5"
+},
+{
+"src": "CB",
+"src_id": "skill:fragmented-headers",
+"name": "Fragmented headers (warm-up line restating the heading)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR005",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:diff-anchored-writing",
+"name": "Diff-anchored writing",
+"kind": "judgment",
+"status": "rule",
+"where": "JR048",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:stacked-rhetorical-questions",
+"name": "Stacked rhetorical questions",
+"kind": "judgment",
+"status": "rule",
+"where": "JR037",
+"note": "scripts: pattern S17"
+},
+{
+"src": "CB",
+"src_id": "skill:same-opener-runs",
+"name": "Same-opener sentence runs",
+"kind": "judgment",
+"status": "rule",
+"where": "JR033",
+"note": "scripts: pattern R04 and measure.py starter_pct"
+},
+{
+"src": "CB",
+"src_id": "skill:stranded-auxiliary-contrast",
+"name": "Stranded auxiliary contrast",
+"kind": "judgment",
+"status": "rule",
+"where": "JR038",
+"note": "scripts: patterns S01, S02 (surface forms)"
+},
+{
+"src": "CB",
+"src_id": "skill:colon-into-triple",
+"name": "Colon into a triple",
+"kind": "judgment",
+"status": "rule",
+"where": "JR001",
+"note": "scripts: pattern R03 and measure.py triad_1000"
+},
+{
+"src": "CB",
+"src_id": "skill:staccato-drama",
+"name": "Manufactured punchlines and staccato drama",
+"kind": "judgment",
+"status": "rule",
+"where": "JR036",
+"note": "scripts: pattern R02"
+},
+{
+"src": "CB",
+"src_id": "skill:repeated-empty-concessions",
+"name": "Repeated empty concessions",
+"kind": "judgment",
+"status": "rule",
+"where": "JR032",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:repeated-setup-reversal",
+"name": "Repeated setup/reversal punchlines",
+"kind": "judgment",
+"status": "rule",
+"where": "JR034",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:paragraph-reshuffle-immunity",
+"name": "Paragraph-reshuffle immunity (structure test)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR015",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:treadmill-effect",
+"name": "Treadmill effect / low information density",
+"kind": "judgment",
+"status": "rule",
+"where": "JR063",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:missing-bridge-sentences",
+"name": "Missing bridge sentences",
+"kind": "judgment",
+"status": "rule",
+"where": "JR009",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:rule-of-three",
+"name": "Compulsive rule of three",
+"kind": "judgment",
+"status": "rule",
+"where": "JR023",
+"note": "scripts: pattern R03 and measure.py triad_1000"
+},
+{
+"src": "CB",
+"src_id": "skill:excessive-bullet-lists",
+"name": "Excessive bullet lists (non-list content)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR118",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:emoji-in-headers",
+"name": "Emoji in headers",
+"kind": "regex",
+"status": "pattern",
+"where": "F04, F07, L:conditional:what",
+"note": "regex branches 1/1 caught, 1 by hand test; examples 1/1 caught"
+},
+{
+"src": "CB",
+"src_id": "skill:immaculate-typography",
+"name": "Immaculate typography in casual registers",
+"kind": "judgment",
+"status": "rule",
+"where": "JR121",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:hollow-actually-real",
+"name": "Context-dependent hollow intensifiers (\"actually\", \"real\")",
+"kind": "judgment",
+"status": "rule",
+"where": "JR114",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:vague-endorsement-worth",
+"name": "Vague endorsement (\"worth [verb]ing\")",
+"kind": "wordlist",
+"status": "pattern",
+"where": "X04, L:conditional:look",
+"note": "regex branches 1/1 caught; examples 3/3 caught; words: covered 4, lexicon:weak 2"
+},
+{
+"src": "CB",
+"src_id": "skill:negation-judgment-forms",
+"name": "Negation forms left to judgment (split-sentence, countdown, tailing negation, bare \"rather than\" / \"X, not Y\")",
+"kind": "judgment",
+"status": "rule",
+"where": "JR011",
+"note": "scripts: patterns S01, S02 (surface forms)"
+},
+{
+"src": "CB",
+"src_id": "skill:reader-steering-frames",
+"name": "Reader-steering frames (\"Here's what's interesting\")",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:conditional:what, X03, S13",
+"note": "regex branches 2/2 caught; examples 3/3 caught; words: covered 4, lexicon:weak 1"
+},
+{
+"src": "CB",
+"src_id": "skill:persuasive-authority-tropes",
+"name": "Persuasive-authority tropes",
+"kind": "wordlist",
+"status": "pattern",
+"where": "S34, L:weak:real, L:weak:the real [x] is, L:conditional:make no mistake",
+"note": "regex branches 4/4 caught; examples 3/3 caught; words: covered 1, lexicon:conditional 3, lexicon:weak 1"
+},
+{
+"src": "CB",
+"src_id": "skill:consequence-free-explanation",
+"name": "Consequence-free \"This matters because\"",
+"kind": "judgment",
+"status": "rule",
+"where": "JR113",
+"note": "scripts: pattern I07"
+},
+{
+"src": "CB",
+"src_id": "skill:source-availability-hedges",
+"name": "Source-availability hedges (cutoff disclaimer, uncovered by the detector)",
+"kind": "wordlist",
+"status": "pattern",
+"where": "C03, L:weak:specific details are limited",
+"note": "regex branches 3/3 caught; examples 3/3 caught; words: covered 2, lexicon:weak 1"
+},
+{
+"src": "CB",
+"src_id": "skill:novelty-coined-claims",
+"name": "Novelty claims (\"coined the phrase\", \"introduced a term\")",
+"kind": "judgment",
+"status": "rule",
+"where": "JR068",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:invented-labels",
+"name": "Invented labels and undefined compound labels",
+"kind": "judgment",
+"status": "rule",
+"where": "JR103",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:launch-intro-judgment",
+"name": "Launch-copy intros left to judgment (\"Enter X.\", \"Say hello to X\")",
+"kind": "judgment",
+"status": "rule",
+"where": "JR008",
+"note": "scripts: pattern S20"
+},
+{
+"src": "CB",
+"src_id": "skill:fake-casual-judgment",
+"name": "Fake-casual register devices left to judgment",
+"kind": "judgment",
+"status": "rule",
+"where": "JR082",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:lingering-attention-bare",
+"name": "Bare \"I keep coming back to X\"",
+"kind": "judgment",
+"status": "rule",
+"where": "JR079",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:crowd-teaser",
+"name": "Crowd teaser form (invented lagging crowd without \"while\")",
+"kind": "judgment",
+"status": "rule",
+"where": "JR067",
+"note": "scripts: pattern S31"
+},
+{
+"src": "CB",
+"src_id": "skill:cold-outreach-flattery",
+"name": "Cold-outreach flattery asks",
+"kind": "judgment",
+"status": "rule",
+"where": "JR130",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:moral-adjective-category-errors",
+"name": "Moral-adjective category errors",
+"kind": "judgment",
+"status": "rule",
+"where": "JR106",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:ontological-slop-universal-quantifiers",
+"name": "Ontological slop on assumptions and gratuitous universal quantifiers",
+"kind": "judgment",
+"status": "rule",
+"where": "JR054",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:invented-contrast-pair",
+"name": "Invented contrast-pair mirroring",
+"kind": "judgment",
+"status": "rule",
+"where": "JR006",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:performed-insight-judgment",
+"name": "Performed-insight forms left to judgment",
+"kind": "judgment",
+"status": "rule",
+"where": "JR069",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:batteries-included",
+"name": "\"batteries included\" (dev-blog slogan, judgment)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR065",
+"note": "scripts: pattern I12"
+},
+{
+"src": "CB",
+"src_id": "skill:reasoning-step-monologue",
+"name": "Numbered reasoning steps as internal monologue (\"Step 1:\")",
+"kind": "judgment",
+"status": "rule",
+"where": "JR132",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:superficial-ing-strings",
+"name": "Superficial -ing analysis strings and meaning-telling glosses",
+"kind": "judgment",
+"status": "rule",
+"where": "JR061",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:promotional-language",
+"name": "Promotional language (beyond the Tier 1 words)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR070",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:tradeoff-free-judgment",
+"name": "Tradeoff-free promises with \"without losing / without requiring\"",
+"kind": "judgment",
+"status": "rule",
+"where": "JR073",
+"note": "scripts: pattern I05"
+},
+{
+"src": "CB",
+"src_id": "skill:formulaic-challenges",
+"name": "Formulaic challenges (beyond \"despite challenges ... thrive\")",
+"kind": "judgment",
+"status": "rule",
+"where": "JR115",
+"note": "reading only"
+},
+{
+"src": "CB",
+"src_id": "skill:copula-avoidance-uncovered",
+"name": "Copula avoidance verbs without a detector pattern",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:presents, L:weak:represents",
+"note": "regex branches 2/2 caught; examples 2/2 caught; words: covered 2, lexicon:weak 3"
+},
+{
+"src": "CB",
+"src_id": "skill:hit-differently",
+"name": "\"hit differently / hits different\"",
+"kind": "regex",
+"status": "pattern",
+"where": "V06",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 2"
+},
+{
+"src": "CB",
+"src_id": "skill:keen-intensifier",
+"name": "\"keen\" (as intensifier)",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:conditional:keen",
+"note": "examples 1/1 caught; words: lexicon:conditional 1"
+},
+{
+"src": "CB",
+"src_id": "skill:domain-term-collision",
+"name": "Audience-fit domain-term collision (\"proof\" in cryptography writing)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR100",
+"note": "reading only"
+},
+{
+"src": "HD",
+"src_id": "rule1/banned-vocabulary",
+"name": "Banned vocabulary",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I01, L:weak:intricate tapestry, L:change:pivotal, L:change:tapestry",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 2, lexicon:change 15, lexicon:conditional 22, lexicon:weak 1"
+},
+{
+"src": "HD",
+"src_id": "rule1/editorializing-openers",
+"name": "Editorializing openers",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (conditional, weak)",
+"note": "regex branches 1/1 caught; words: lexicon:conditional 3, lexicon:weak 2"
+},
+{
+"src": "HD",
+"src_id": "rule1/canned-phrases",
+"name": "Canned phrases",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:change:testament, I01, L:conditional:innovation, L:weak:in today's",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 6, lexicon:conditional 1"
+},
+{
+"src": "HD",
+"src_id": "rule2/fake-significance",
+"name": "Fake significance / legacy / broader-trend padding",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:change:testament, I01, L:conditional:commitment to, L:conditional:enduring",
+"note": "regex branches 4/4 caught; examples 1/1 caught; words: covered 11, lexicon:weak 3"
+},
+{
+"src": "HD",
+"src_id": "rule3/present-participle-padding",
+"name": "Present-participle padding",
+"kind": "regex",
+"status": "pattern",
+"where": "I01, L:conditional:contributing to, I02, L:conditional:dynamic",
+"note": "regex branches 1/1 caught; examples 2/2 caught; words: lexicon:conditional 4, lexicon:weak 1"
+},
+{
+"src": "HD",
+"src_id": "rule4/negative-parallelism",
+"name": "Negative parallelism",
+"kind": "regex",
+"status": "pattern",
+"where": "S04, S01, L:weak:just, S03",
+"note": "regex branches 6/6 caught; examples 2/2 caught; words: covered 6"
+},
+{
+"src": "HD",
+"src_id": "rule5/rule-of-three",
+"name": "Rule-of-three filler",
+"kind": "judgment",
+"status": "rule",
+"where": "JR023",
+"note": "scripts: pattern R03 and measure.py triad_1000"
+},
+{
+"src": "HD",
+"src_id": "rule6/em-dashes",
+"name": "Em dashes",
+"kind": "regex",
+"status": "pattern",
+"where": "L:weak:use, P01",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 1"
+},
+{
+"src": "HD",
+"src_id": "rule6/curly-quotes",
+"name": "Curly/smart quotes",
+"kind": "regex",
+"status": "pattern",
+"where": "lexicon.json ()",
+"note": "regex branches 1/1 caught; words: covered 4"
+},
+{
+"src": "HD",
+"src_id": "rule6/excessive-bold",
+"name": "Excessive boldface for mechanical emphasis",
+"kind": "regex",
+"status": "pattern",
+"where": "F01",
+"note": "regex branches 1/1 caught"
+},
+{
+"src": "HD",
+"src_id": "rule6/title-case-headings",
+"name": "Title Case In Headings",
+"kind": "regex",
+"status": "pattern",
+"where": "F03",
+"note": "regex branches 1/1 caught; examples 1/1 caught"
+},
+{
+"src": "HD",
+"src_id": "rule6/emoji-formatting",
+"name": "Emoji used as bullets or formatting",
+"kind": "regex",
+"status": "pattern",
+"where": "(branch check)",
+"note": "regex branches 1/1 caught, 1 by hand test"
+},
+{
+"src": "HD",
+"src_id": "rule6/inline-header-lists",
+"name": "Inline-header vertical lists",
+"kind": "regex",
+"status": "pattern",
+"where": "F07, L:weak:use, F01, F12",
+"note": "regex branches 1/1 caught; examples 1/1 caught"
+},
+{
+"src": "HD",
+"src_id": "tells/6-skipped-heading-levels",
+"name": "Skipped heading levels",
+"kind": "judgment",
+"status": "rule",
+"where": "JR123",
+"note": "reading only"
+},
+{
+"src": "HD",
+"src_id": "tells/6-horizontal-rules-before-headings",
+"name": "Horizontal rules before headings",
+"kind": "regex",
+"status": "pattern",
+"where": "F05",
+"note": "regex branches 1/1 caught"
+},
+{
+"src": "HD",
+"src_id": "rule7/promotional-tone",
+"name": "Promotional / puffery / press-release tone",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:change:seamless, L:weak:deliver, W10, L:conditional:how",
+"note": "regex branches 5/5 caught; examples 2/2 caught; words: covered 5, lexicon:conditional 4, lexicon:weak 3"
+},
+{
+"src": "HD",
+"src_id": "tells/1-promotional-buzzwords",
+"name": "Promotional buzzwords",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (change, conditional, weak)",
+"note": "regex branches 1/1 caught; words: covered 4, lexicon:change 2, lexicon:conditional 4, lexicon:weak 1"
+},
+{
+"src": "HD",
+"src_id": "rule8/copula-avoidance",
+"name": "Avoidance of plain copulas",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I01, W01",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 3, lexicon:conditional 1, lexicon:weak 6"
+},
+{
+"src": "HD",
+"src_id": "rule9/weasel-attribution",
+"name": "Weasel attribution",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:use, A01",
+"note": "regex branches 2/2 caught; examples 1/1 caught; words: covered 8, lexicon:weak 1"
+},
+{
+"src": "HD",
+"src_id": "tells/5-exaggerated-source-quantity",
+"name": "Exaggerated source quantity",
+"kind": "judgment",
+"status": "rule",
+"where": "JR075",
+"note": "reading only"
+},
+{
+"src": "HD",
+"src_id": "rule9/media-coverage-lists",
+"name": "Notability padding: lists of media the subject appeared in",
+"kind": "judgment",
+"status": "rule",
+"where": "JR076",
+"note": "scripts: pattern A03 (surface forms)"
+},
+{
+"src": "HD",
+"src_id": "rule9/active-social-media-presence",
+"name": "\"Active social media presence\"",
+"kind": "regex",
+"status": "pattern",
+"where": "L:weak:maintains [a], A03, L:weak:maintains, A01",
+"note": "regex branches 1/1 caught; examples 2/2 caught; words: covered 1"
+},
+{
+"src": "HD",
+"src_id": "rule10/hollow-conclusions",
+"name": "Hollow conclusions",
+"kind": "regex",
+"status": "pattern",
+"where": "L:weak:offers [a], S22, L:conditional:offer",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 2, lexicon:conditional 1, lexicon:weak 1"
+},
+{
+"src": "HD",
+"src_id": "rule10/challenges-formula",
+"name": "\"Challenges\" formula and formula sections",
+"kind": "regex",
+"status": "pattern",
+"where": "S21",
+"note": "regex branches 2/2 caught; examples 1/1 caught; words: covered 4"
+},
+{
+"src": "HD",
+"src_id": "rule10/future-speculation",
+"name": "Future/potential speculation",
+"kind": "judgment",
+"status": "rule",
+"where": "JR050",
+"note": "reading only"
+},
+{
+"src": "HD",
+"src_id": "rule11/uniform-rhythm",
+"name": "Uniform sentence rhythm",
+"kind": "judgment",
+"status": "rule",
+"where": "JR027",
+"note": "scripts: measure.py sent_len_cv (strong)"
+},
+{
+"src": "HD",
+"src_id": "rule11/elegant-variation",
+"name": "Elegant variation (synonym cycling)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR107",
+"note": "reading only"
+},
+{
+"src": "HD",
+"src_id": "rule12/copy-paste-artifacts",
+"name": "Markup / technical artifacts (copy-paste leftovers)",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json ()",
+"note": "regex branches 3/3 caught; words: covered 8, in construction 2"
+},
+{
+"src": "HD",
+"src_id": "tells/7-citation-defects",
+"name": "Citation defects (search-query links, invalid DOI/ISBN, no page numbers, unused named refs)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR074",
+"note": "reading only"
+},
+{
+"src": "HD",
+"src_id": "tells/1-ai-vocab-2023-mid-2024",
+"name": "AI vocabulary (2023–mid-2024)",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (change, conditional)",
+"note": "regex branches 1/1 caught; words: lexicon:change 6, lexicon:conditional 5"
+},
+{
+"src": "HD",
+"src_id": "tells/1-ai-vocab-mid-2024-mid-2025",
+"name": "AI vocabulary (mid-2024–mid-2025)",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (change, conditional, weak)",
+"note": "regex branches 1/1 caught; words: covered 1, lexicon:change 1, lexicon:conditional 2, lexicon:weak 2"
+},
+{
+"src": "HD",
+"src_id": "tells/1-ai-vocab-grok-leaning",
+"name": "AI vocabulary (Grok-leaning)",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (change, weak)",
+"note": "regex branches 2/2 caught; words: covered 1, lexicon:change 1, lexicon:weak 3"
+},
+{
+"src": "HD",
+"src_id": "tells/3-superficial-depth",
+"name": "Superficial depth",
+"kind": "judgment",
+"status": "rule",
+"where": "JR061",
+"note": "reading only"
+},
+{
+"src": "HD",
+"src_id": "tells/4-cultural-heritage-overemphasis",
+"name": "Cultural-heritage over-emphasis",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (weak)",
+"note": "regex branches 3/3 caught; words: covered 1, lexicon:weak 2"
+},
+{
+"src": "HD",
+"src_id": "tells/9-historical-fading-tells",
+"name": "Historical / fading tells",
+"kind": "wordlist",
+"status": "pattern",
+"where": "C08",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 1, in construction 4"
+},
+{
+"src": "HD",
+"src_id": "voice/restating-topic",
+"name": "Restating the topic at the start of every section",
+"kind": "judgment",
+"status": "rule",
+"where": "JR005",
+"note": "reading only"
+},
+{
+"src": "HD",
+"src_id": "voice/fake-casualness",
+"name": "Hype or fake slang added to sound human",
+"kind": "judgment",
+"status": "rule",
+"where": "JR082",
+"note": "reading only"
+},
+{
+"src": "HD",
+"src_id": "rewrite/padding-to-length",
+"name": "Padding to hit a length",
+"kind": "judgment",
+"status": "rule",
+"where": "JR116",
+"note": "scripts: guard.py --min-words / --max-words"
+},
+{
+"src": "HP",
+"src_id": "phrases/throat-clearing-openers",
+"name": "Throat-Clearing Openers",
+"kind": "wordlist",
+"status": "pattern",
+"where": "S13, L:weak:build, F12, L:weak:turns",
+"note": "regex branches 9/9 caught; examples 2/2 caught; words: covered 11, lexicon:conditional 1, lexicon:weak 3"
+},
+{
+"src": "HP",
+"src_id": "phrases/emphasis-crutches",
+"name": "Emphasis Crutches",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I06, L:weak:complex, I07, L:weak:matters",
+"note": "regex branches 6/6 caught; examples 2/2 caught; words: covered 5, lexicon:conditional 1"
+},
+{
+"src": "HP",
+"src_id": "phrases/business-jargon",
+"name": "Business Jargon",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:conditional:lean into, L:weak:clarity, L:weak:in today's, L:conditional:navigate",
+"note": "regex branches 11/11 caught; examples 1/1 caught; words: lexicon:change 1, lexicon:conditional 9, lexicon:weak 1"
+},
+{
+"src": "HP",
+"src_id": "phrases/adverbs",
+"name": "Adverbs",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (conditional, weak)",
+"note": "regex branches 1/1 caught; words: covered 9, lexicon:conditional 2, lexicon:weak 4"
+},
+{
+"src": "HP",
+"src_id": "phrases/filler-phrases",
+"name": "Filler phrases (\"Also cut these filler phrases\")",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:conditional:lean into, L:weak:clarity, L:weak:in today's, L:conditional:navigate",
+"note": "regex branches 7/7 caught; examples 1/1 caught; words: covered 4, lexicon:conditional 2, lexicon:weak 1"
+},
+{
+"src": "HP",
+"src_id": "phrases/meta-commentary",
+"name": "Meta-Commentary",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (conditional, weak)",
+"note": "regex branches 10/10 caught; words: covered 7, lexicon:conditional 1, lexicon:weak 4"
+},
+{
+"src": "HP",
+"src_id": "phrases/performative-emphasis",
+"name": "Performative Emphasis",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (conditional)",
+"note": "regex branches 2/2 caught; words: covered 1, lexicon:conditional 2"
+},
+{
+"src": "HP",
+"src_id": "phrases/telling-instead-of-showing",
+"name": "Telling Instead of Showing",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json ()",
+"note": "regex branches 3/3 caught; words: covered 4"
+},
+{
+"src": "HP",
+"src_id": "phrases/vague-declaratives",
+"name": "Vague Declaratives",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I10, L:weak:significant, L:weak:implications",
+"note": "regex branches 5/5 caught; examples 2/2 caught; words: covered 5"
+},
+{
+"src": "HP",
+"src_id": "structures/binary-contrasts",
+"name": "Binary Contrasts",
+"kind": "regex",
+"status": "pattern",
+"where": "S04, L:weak:complex, S05, S46",
+"note": "regex branches 10/10 caught; examples 3/3 caught; words: covered 14"
+},
+{
+"src": "HP",
+"src_id": "structures/negative-listing",
+"name": "Negative Listing",
+"kind": "regex",
+"status": "pattern",
+"where": "S08, S04, S01, S36",
+"note": "regex branches 2/2 caught; examples 2/2 caught; words: covered 2"
+},
+{
+"src": "HP",
+"src_id": "structures/dramatic-fragmentation",
+"name": "Dramatic Fragmentation",
+"kind": "regex",
+"status": "pattern",
+"where": "R02, R01",
+"note": "regex branches 3/3 caught; examples 1/1 caught; words: covered 2, lexicon:conditional 1"
+},
+{
+"src": "HP",
+"src_id": "structures/rhetorical-setups",
+"name": "Rhetorical Setups",
+"kind": "regex",
+"status": "pattern",
+"where": "S16, L:conditional:what, L:conditional:optimize, S13",
+"note": "regex branches 4/4 caught; examples 2/2 caught; words: covered 4"
+},
+{
+"src": "HP",
+"src_id": "structures/formulaic-by-the-time",
+"name": "Formulaic Constructions: \"By the time X, I was Y.\"",
+"kind": "regex",
+"status": "pattern",
+"where": "S37, L:weak:land",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 1"
+},
+{
+"src": "HP",
+"src_id": "structures/formulaic-x-that-isnt-y",
+"name": "Formulaic Constructions: \"X that isn't Y\"",
+"kind": "regex",
+"status": "pattern",
+"where": "S38, S43",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 1"
+},
+{
+"src": "HP",
+"src_id": "structures/false-agency",
+"name": "False Agency",
+"kind": "judgment",
+"status": "rule",
+"where": "JR083",
+"note": "scripts: pattern V04 (surface forms)"
+},
+{
+"src": "HP",
+"src_id": "structures/narrator-from-a-distance",
+"name": "Narrator-from-a-Distance",
+"kind": "judgment",
+"status": "rule",
+"where": "JR085",
+"note": "reading only"
+},
+{
+"src": "HP",
+"src_id": "structures/passive-voice",
+"name": "Passive Voice",
+"kind": "judgment",
+"status": "rule",
+"where": "JR016",
+"note": "reading only"
+},
+{
+"src": "HP",
+"src_id": "structures/wh-sentence-starters",
+"name": "Sentence Starters to Avoid: Wh- words",
+"kind": "regex",
+"status": "pattern",
+"where": "S44, L:conditional:what, S29",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: lexicon:conditional 7"
+},
+{
+"src": "HP",
+"src_id": "structures/so-paragraph-starter",
+"name": "Paragraphs starting with \"So\"",
+"kind": "regex",
+"status": "pattern",
+"where": "lexicon.json ()",
+"note": "regex branches 1/1 caught; words: covered 1"
+},
+{
+"src": "HP",
+"src_id": "structures/look-sentence-starter",
+"name": "Sentences starting with \"Look,\"",
+"kind": "regex",
+"status": "pattern",
+"where": "lexicon.json (conditional)",
+"note": "regex branches 1/1 caught; words: lexicon:conditional 1"
+},
+{
+"src": "HP",
+"src_id": "structures/three-item-lists",
+"name": "Three-item lists",
+"kind": "judgment",
+"status": "rule",
+"where": "JR023",
+"note": "scripts: pattern R03 and measure.py triad_1000"
+},
+{
+"src": "HP",
+"src_id": "structures/questions-answered-immediately",
+"name": "Questions answered immediately",
+"kind": "judgment",
+"status": "rule",
+"where": "JR031",
+"note": "scripts: pattern S15"
+},
+{
+"src": "HP",
+"src_id": "structures/punchy-paragraph-endings",
+"name": "Every paragraph ends punchily",
+"kind": "judgment",
+"status": "rule",
+"where": "JR026",
+"note": "reading only"
+},
+{
+"src": "HP",
+"src_id": "structures/em-dashes",
+"name": "Em-dashes",
+"kind": "regex",
+"status": "pattern",
+"where": "lexicon.json ()",
+"note": "regex branches 1/1 caught; words: covered 1"
+},
+{
+"src": "HP",
+"src_id": "structures/staccato-fragmentation",
+"name": "Staccato fragmentation",
+"kind": "judgment",
+"status": "rule",
+"where": "JR036",
+"note": "scripts: pattern R02"
+},
+{
+"src": "HP",
+"src_id": "structures/hedging-as-reassurance",
+"name": "\"Not always. Not perfectly.\" (hedging disguised as reassurance)",
+"kind": "regex",
+"status": "pattern",
+"where": "S08, W06",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 1"
+},
+{
+"src": "HP",
+"src_id": "skill/sentence-length-uniformity",
+"name": "Matching sentence lengths (metronomic rhythm)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR027",
+"note": "scripts: measure.py sent_len_cv (strong)"
+},
+{
+"src": "HP",
+"src_id": "structures/lazy-extremes",
+"name": "Lazy extremes",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (weak)",
+"note": "regex branches 1/1 caught; words: covered 5, lexicon:weak 1"
+},
+{
+"src": "HP",
+"src_id": "skill/rule-8-cut-quotables",
+"name": "Cut quotables",
+"kind": "judgment",
+"status": "rule",
+"where": "JR014",
+"note": "scripts: patterns S24, I06 (surface forms)"
+},
+{
+"src": "HP",
+"src_id": "skill/rule-7-trust-readers",
+"name": "Trust readers (softening, justification, hand-holding)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR112",
+"note": "reading only"
+},
+{
+"src": "JP",
+"src_id": "pass1/repeated-callouts",
+"name": "Repeated callout patterns",
+"kind": "regex",
+"status": "pattern",
+"where": "S44, S27, L:conditional:what, L:weak:what this means for you",
+"note": "regex branches 1/1 caught; examples 3/3 caught; words: covered 3"
+},
+{
+"src": "JP",
+"src_id": "pass1/formulaic-section",
+"name": "The Formulaic Section (every section ends with a neat takeaway)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR026",
+"note": "reading only"
+},
+{
+"src": "JP",
+"src_id": "pass1/uniform-section-and-list-sizes",
+"name": "Identical paragraph counts per section / every list the same length",
+"kind": "judgment",
+"status": "rule",
+"where": "JR040",
+"note": "scripts: measure.py sent_len_cv (strong)"
+},
+{
+"src": "JP",
+"src_id": "pass1/challenges-future-outlook-formula",
+"name": "\"Despite... faces challenges\" loops and \"Future Outlook\" endings",
+"kind": "regex",
+"status": "pattern",
+"where": "S21",
+"note": "regex branches 3/3 caught; examples 1/1 caught; words: covered 3"
+},
+{
+"src": "JP",
+"src_id": "ai-tells/parallel-list",
+"name": "The Parallel List",
+"kind": "judgment",
+"status": "rule",
+"where": "JR021",
+"note": "reading only"
+},
+{
+"src": "JP",
+"src_id": "ai-tells/tricolon-close",
+"name": "The Tricolon Close",
+"kind": "judgment",
+"status": "rule",
+"where": "JR022",
+"note": "scripts: pattern R03 and measure.py triad_1000"
+},
+{
+"src": "JP",
+"src_id": "ai-tells/balanced-conclusion",
+"name": "The Balanced Conclusion",
+"kind": "judgment",
+"status": "rule",
+"where": "JR096",
+"note": "reading only"
+},
+{
+"src": "JP",
+"src_id": "pass2/significance-inflation",
+"name": "Significance inflation",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I01, L:change:pivotal, L:weak:the evolution of, L:weak:evolution",
+"note": "regex branches 13/13 caught, 1 by hand test; examples 1/1 caught; words: covered 16"
+},
+{
+"src": "JP",
+"src_id": "pass2/promotional-language",
+"name": "Promotional language",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:change:groundbreaking, P01, X05, L:conditional:nestled",
+"note": "regex branches 15/15 caught; examples 1/1 caught; words: covered 5, lexicon:change 2, lexicon:conditional 8, lexicon:weak 1"
+},
+{
+"src": "JP",
+"src_id": "pass3/tier1-vocabulary",
+"name": "AI vocabulary, Tier 1 (immediate red flags)",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:conditional:landscape, L:weak:evolve, L:weak:rapidly-evolving, L:weak:in today's",
+"note": "regex branches 22/22 caught, 1 by hand test; examples 2/2 caught; words: covered 3, lexicon:change 10, lexicon:conditional 9, lexicon:weak 2"
+},
+{
+"src": "JP",
+"src_id": "pass3/tier2-vocabulary",
+"name": "AI vocabulary, Tier 2 (suspicious in clusters)",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:deliver, L:weak:intuitive, L:weak:powerful, L:change:seamless",
+"note": "regex branches 25/25 caught; examples 1/1 caught; words: covered 1, lexicon:change 5, lexicon:conditional 16, lexicon:weak 3"
+},
+{
+"src": "JP",
+"src_id": "pass4/copula-avoidance",
+"name": "Copula avoidance",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I01, L:weak:features, L:weak:features [a], W01",
+"note": "regex branches 6/6 caught; examples 1/1 caught; words: covered 3, lexicon:conditional 1, lexicon:weak 4"
+},
+{
+"src": "JP",
+"src_id": "pass4/superficial-ing-analyses",
+"name": "Superficial -ing analyses",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:highlight, I02, L:conditional:interplay, L:weak:automation",
+"note": "regex branches 1/1 caught; examples 3/3 caught; words: lexicon:change 2, lexicon:conditional 5, lexicon:weak 2"
+},
+{
+"src": "JP",
+"src_id": "pass4/negative-parallelisms",
+"name": "Negative parallelisms",
+"kind": "regex",
+"status": "pattern",
+"where": "L:conditional:unlock, S04, S01, L:weak:just",
+"note": "regex branches 4/4 caught; examples 1/1 caught; words: covered 3"
+},
+{
+"src": "JP",
+"src_id": "pass4/rule-of-three",
+"name": "Rule of three overuse",
+"kind": "judgment",
+"status": "rule",
+"where": "JR023",
+"note": "scripts: pattern R03 and measure.py triad_1000"
+},
+{
+"src": "JP",
+"src_id": "pass4/synonym-cycling",
+"name": "Synonym cycling (elegant variation)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR107",
+"note": "reading only"
+},
+{
+"src": "JP",
+"src_id": "pass4/false-ranges",
+"name": "False ranges",
+"kind": "judgment",
+"status": "rule",
+"where": "JR049",
+"note": "reading only"
+},
+{
+"src": "JP",
+"src_id": "pass5/metronomic-rhythm",
+"name": "Metronomic sentence rhythm",
+"kind": "judgment",
+"status": "rule",
+"where": "JR027",
+"note": "scripts: measure.py sent_len_cv (strong)"
+},
+{
+"src": "JP",
+"src_id": "pass5/monotonous-sentence-openings",
+"name": "Every sentence starting with a noun or \"The\"",
+"kind": "judgment",
+"status": "rule",
+"where": "JR033",
+"note": "scripts: pattern R04 and measure.py starter_pct"
+},
+{
+"src": "JP",
+"src_id": "pass5/em-dash-overuse",
+"name": "Em dash overuse",
+"kind": "regex",
+"status": "pattern",
+"where": "L:weak:design, P01, L:weak:handle",
+"note": "regex branches 2/2 caught, 1 by hand test; examples 1/1 caught; words: covered 2"
+},
+{
+"src": "JP",
+"src_id": "pass5/boldface-overuse",
+"name": "Boldface overuse",
+"kind": "regex",
+"status": "pattern",
+"where": "F01",
+"note": "regex branches 1/1 caught"
+},
+{
+"src": "JP",
+"src_id": "pass5/inline-header-lists",
+"name": "Inline-header lists",
+"kind": "regex",
+"status": "pattern",
+"where": "L:weak:improve, F07, F02, F01",
+"note": "regex branches 1/1 caught; examples 1/1 caught"
+},
+{
+"src": "JP",
+"src_id": "pass5/title-case-headings",
+"name": "Title case in headings",
+"kind": "regex",
+"status": "pattern",
+"where": "F03",
+"note": "regex branches 1/1 caught"
+},
+{
+"src": "JP",
+"src_id": "pass5/emojis",
+"name": "Emojis decorating headings or bullet points",
+"kind": "regex",
+"status": "pattern",
+"where": "(branch check)",
+"note": "regex branches 1/1 caught, 1 by hand test"
+},
+{
+"src": "JP",
+"src_id": "pass5/curly-quotes",
+"name": "Curly quotation marks",
+"kind": "regex",
+"status": "pattern",
+"where": "lexicon.json ()",
+"note": "regex branches 1/1 caught; words: covered 2"
+},
+{
+"src": "JP",
+"src_id": "pass6/hedging",
+"name": "Hedging",
+"kind": "wordlist",
+"status": "pattern",
+"where": "H01, L:weak:potential, W05, W04",
+"note": "regex branches 10/10 caught; examples 2/2 caught; words: covered 5, lexicon:weak 7"
+},
+{
+"src": "JP",
+"src_id": "ai-tells/its-worth-family",
+"name": "\"It's worth...\" family",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (conditional, weak)",
+"note": "regex branches 4/4 caught; words: covered 2, lexicon:conditional 1, lexicon:weak 1"
+},
+{
+"src": "JP",
+"src_id": "ai-tells/in-todays-family",
+"name": "\"In today's...\" family",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json ()",
+"note": "regex branches 2/2 caught; words: covered 4"
+},
+{
+"src": "JP",
+"src_id": "ai-tells/at-its-core-family",
+"name": "\"At its core...\" family",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (conditional)",
+"note": "regex branches 3/3 caught; words: covered 1, lexicon:conditional 2"
+},
+{
+"src": "JP",
+"src_id": "pass6/filler-phrases",
+"name": "Filler phrases (wordy constructions)",
+"kind": "wordlist",
+"status": "pattern",
+"where": "X01, W02, L:weak:note that, L:weak:important",
+"note": "regex branches 6/6 caught; examples 3/3 caught; words: covered 6"
+},
+{
+"src": "JP",
+"src_id": "pass6/vague-attributions",
+"name": "Vague attributions",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I01, A01, L:conditional:crucial, L:conditional:ecosystem",
+"note": "regex branches 3/3 caught; examples 1/1 caught; words: covered 3"
+},
+{
+"src": "JP",
+"src_id": "pass6/chatbot-artifacts",
+"name": "Chatbot artifacts",
+"kind": "wordlist",
+"status": "pattern",
+"where": "C08, C12, C02, C01",
+"note": "regex branches 5/5 caught; examples 2/2 caught; words: covered 6"
+},
+{
+"src": "JP",
+"src_id": "pass6/knowledge-cutoff-disclaimers",
+"name": "Knowledge-cutoff disclaimers",
+"kind": "wordlist",
+"status": "pattern",
+"where": "C03, L:weak:specific details are limited",
+"note": "regex branches 2/2 caught; examples 1/1 caught; words: covered 3"
+},
+{
+"src": "JP",
+"src_id": "pass6/sycophantic-tone",
+"name": "Sycophantic tone",
+"kind": "regex",
+"status": "pattern",
+"where": "L:weak:complex, W04, C12, C02",
+"note": "regex branches 2/2 caught; examples 1/1 caught"
+},
+{
+"src": "JP",
+"src_id": "pass6/generic-positive-conclusions",
+"name": "Generic positive conclusions / AI closers",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:excellence, L:conditional:look, I01, L:conditional:journey",
+"note": "regex branches 5/5 caught; examples 1/1 caught; words: covered 3, lexicon:conditional 1, lexicon:weak 2"
+},
+{
+"src": "JP",
+"src_id": "pass7/connective-tissue",
+"name": "AI's favorite transitions (connective tissue)",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:conditional:additionally, R04",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 3, lexicon:conditional 4, lexicon:weak 3"
+},
+{
+"src": "JP",
+"src_id": "pass8/soulless-writing",
+"name": "Soulless writing / no personality",
+"kind": "judgment",
+"status": "rule",
+"where": "JR093",
+"note": "reading only"
+},
+{
+"src": "JP",
+"src_id": "ai-tells/too-balanced",
+"name": "Too Balanced",
+"kind": "judgment",
+"status": "rule",
+"where": "JR096",
+"note": "reading only"
+},
+{
+"src": "JP",
+"src_id": "ai-tells/too-positive",
+"name": "Too Positive",
+"kind": "judgment",
+"status": "rule",
+"where": "JR097",
+"note": "reading only"
+},
+{
+"src": "JP",
+"src_id": "ai-tells/too-smooth",
+"name": "Too Smooth",
+"kind": "judgment",
+"status": "rule",
+"where": "JR098",
+"note": "reading only"
+},
+{
+"src": "JP",
+"src_id": "skill/read-it-out-loud-test",
+"name": "The \"Read It Out Loud\" Test",
+"kind": "judgment",
+"status": "rule",
+"where": "JR095",
+"note": "reading only"
+},
+{
+"src": "KH",
+"src_id": "phrases/throat-clearing-openers",
+"name": "Throat-Clearing Openers",
+"kind": "wordlist",
+"status": "pattern",
+"where": "S13, L:weak:build, F12, L:weak:turns",
+"note": "regex branches 10/10 caught; examples 2/2 caught; words: covered 13, lexicon:conditional 1, lexicon:weak 3"
+},
+{
+"src": "KH",
+"src_id": "clinerules/conversational-openers",
+"name": "Conversational throat-clearing openers (.clinerules)",
+"kind": "wordlist",
+"status": "pattern",
+"where": "W05, W04, C12, C01",
+"note": "regex branches 3/3 caught; examples 1/1 caught; words: covered 2, lexicon:weak 1"
+},
+{
+"src": "KH",
+"src_id": "phrases/emphasis-crutches",
+"name": "Emphasis Crutches",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I06, L:weak:complex, I07, L:weak:matters",
+"note": "regex branches 6/6 caught; examples 2/2 caught; words: covered 5, lexicon:conditional 1"
+},
+{
+"src": "KH",
+"src_id": "phrases/metaphorical-and-analogical-openers",
+"name": "Metaphorical and Analogical Openers",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:think of, S33",
+"note": "regex branches 13/13 caught; examples 1/1 caught; words: covered 14"
+},
+{
+"src": "KH",
+"src_id": "phrases/business-jargon",
+"name": "Business Jargon",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:conditional:lean into, L:weak:clarity, L:weak:in today's, L:conditional:navigate",
+"note": "regex branches 11/11 caught; examples 1/1 caught; words: lexicon:change 1, lexicon:conditional 9, lexicon:weak 1"
+},
+{
+"src": "KH",
+"src_id": "phrases/adverbs",
+"name": "Adverbs",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (conditional, weak)",
+"note": "regex branches 1/1 caught; words: covered 9, lexicon:conditional 2, lexicon:weak 4"
+},
+{
+"src": "KH",
+"src_id": "phrases/filler-phrases",
+"name": "Filler phrases (\"Also cut these filler phrases\")",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:conditional:lean into, L:weak:clarity, L:weak:in today's, L:conditional:navigate",
+"note": "regex branches 7/7 caught; examples 1/1 caught; words: covered 4, lexicon:conditional 2, lexicon:weak 1"
+},
+{
+"src": "KH",
+"src_id": "phrases/meta-commentary",
+"name": "Meta-Commentary",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (conditional, weak)",
+"note": "regex branches 10/10 caught; words: covered 7, lexicon:conditional 1, lexicon:weak 4"
+},
+{
+"src": "KH",
+"src_id": "phrases/performative-emphasis",
+"name": "Performative Emphasis",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (conditional)",
+"note": "regex branches 2/2 caught; words: covered 1, lexicon:conditional 2"
+},
+{
+"src": "KH",
+"src_id": "phrases/telling-instead-of-showing",
+"name": "Telling Instead of Showing",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json ()",
+"note": "regex branches 3/3 caught; words: covered 4"
+},
+{
+"src": "KH",
+"src_id": "phrases/vague-declaratives",
+"name": "Vague Declaratives",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I10, L:weak:significant, L:weak:implications",
+"note": "regex branches 5/5 caught; examples 2/2 caught; words: covered 5"
+},
+{
+"src": "KH",
+"src_id": "phrases/inflated-claims",
+"name": "Inflated Claims",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (change, conditional, weak)",
+"note": "regex branches 28/28 caught; words: covered 5, lexicon:change 1, lexicon:conditional 6, lexicon:weak 16"
+},
+{
+"src": "KH",
+"src_id": "skill/prose-4-demand-concrete-facts",
+"name": "Demand concrete facts",
+"kind": "judgment",
+"status": "rule",
+"where": "JR055",
+"note": "scripts: diagnose.py layer 4 content questions"
+},
+{
+"src": "KH",
+"src_id": "structures/binary-contrasts",
+"name": "Binary Contrasts",
+"kind": "regex",
+"status": "pattern",
+"where": "S04, L:weak:complex, S05, S46",
+"note": "regex branches 11/11 caught; examples 3/3 caught; words: covered 16"
+},
+{
+"src": "KH",
+"src_id": "structures/negative-listing",
+"name": "Negative Listing",
+"kind": "regex",
+"status": "pattern",
+"where": "S08, S04, S01, S36",
+"note": "regex branches 2/2 caught; examples 2/2 caught; words: covered 2, in construction 1"
+},
+{
+"src": "KH",
+"src_id": "structures/dramatic-fragmentation",
+"name": "Dramatic Fragmentation",
+"kind": "regex",
+"status": "pattern",
+"where": "R02, R01",
+"note": "regex branches 3/3 caught; examples 1/1 caught; words: covered 2, lexicon:conditional 1"
+},
+{
+"src": "KH",
+"src_id": "structures/rhetorical-setups",
+"name": "Rhetorical Setups",
+"kind": "regex",
+"status": "pattern",
+"where": "S16, L:conditional:what, L:conditional:optimize, S13",
+"note": "regex branches 4/4 caught; examples 2/2 caught; words: covered 4"
+},
+{
+"src": "KH",
+"src_id": "structures/formulaic-by-the-time",
+"name": "Formulaic Constructions: \"By the time X, I was Y.\"",
+"kind": "regex",
+"status": "pattern",
+"where": "S37, L:weak:land",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 1"
+},
+{
+"src": "KH",
+"src_id": "structures/formulaic-x-that-isnt-y",
+"name": "Formulaic Constructions: \"X that isn't Y\"",
+"kind": "regex",
+"status": "pattern",
+"where": "S38, S43",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 1"
+},
+{
+"src": "KH",
+"src_id": "structures/metaphors-and-direct-analogies",
+"name": "Metaphors and Direct Analogies (zero-metaphor rule)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR105",
+"note": "reading only"
+},
+{
+"src": "KH",
+"src_id": "structures/false-agency",
+"name": "False Agency",
+"kind": "judgment",
+"status": "rule",
+"where": "JR083",
+"note": "scripts: pattern V04 (surface forms)"
+},
+{
+"src": "KH",
+"src_id": "structures/narrator-from-a-distance",
+"name": "Narrator-from-a-Distance",
+"kind": "judgment",
+"status": "rule",
+"where": "JR085",
+"note": "reading only"
+},
+{
+"src": "KH",
+"src_id": "structures/passive-voice",
+"name": "Passive Voice (strict active-voice mandate)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR016",
+"note": "reading only"
+},
+{
+"src": "KH",
+"src_id": "structures/wh-sentence-starters",
+"name": "Sentence Starters to Avoid: Wh- words",
+"kind": "regex",
+"status": "pattern",
+"where": "S44, L:conditional:what, S29",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: lexicon:conditional 7"
+},
+{
+"src": "KH",
+"src_id": "structures/so-paragraph-starter",
+"name": "Paragraphs starting with \"So\"",
+"kind": "regex",
+"status": "pattern",
+"where": "lexicon.json ()",
+"note": "regex branches 1/1 caught; words: covered 1"
+},
+{
+"src": "KH",
+"src_id": "structures/look-sentence-starter",
+"name": "Sentences starting with \"Look,\"",
+"kind": "regex",
+"status": "pattern",
+"where": "lexicon.json (conditional)",
+"note": "regex branches 1/1 caught; words: lexicon:conditional 1"
+},
+{
+"src": "KH",
+"src_id": "structures/three-item-lists",
+"name": "Three-item lists",
+"kind": "judgment",
+"status": "rule",
+"where": "JR023",
+"note": "scripts: pattern R03 and measure.py triad_1000"
+},
+{
+"src": "KH",
+"src_id": "structures/questions-answered-immediately",
+"name": "Questions answered immediately",
+"kind": "judgment",
+"status": "rule",
+"where": "JR031",
+"note": "scripts: pattern S15"
+},
+{
+"src": "KH",
+"src_id": "structures/punchy-paragraph-endings",
+"name": "Every paragraph ends punchily",
+"kind": "judgment",
+"status": "rule",
+"where": "JR026",
+"note": "reading only"
+},
+{
+"src": "KH",
+"src_id": "structures/connecting-dashes",
+"name": "Dashes joining clauses (em-dash, en-dash, hyphen-as-dash)",
+"kind": "regex",
+"status": "pattern",
+"where": "lexicon.json ()",
+"note": "regex branches 3/3 caught, 1 by hand test; words: covered 2, in construction 1"
+},
+{
+"src": "KH",
+"src_id": "structures/staccato-fragmentation",
+"name": "Staccato fragmentation",
+"kind": "judgment",
+"status": "rule",
+"where": "JR036",
+"note": "scripts: pattern R02"
+},
+{
+"src": "KH",
+"src_id": "structures/hedging-as-reassurance",
+"name": "\"Not always. Not perfectly.\" (hedging disguised as reassurance)",
+"kind": "regex",
+"status": "pattern",
+"where": "S08, W06",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 1"
+},
+{
+"src": "KH",
+"src_id": "skill/prose-5-sentence-length-uniformity",
+"name": "Uniform consecutive sentence lengths",
+"kind": "judgment",
+"status": "rule",
+"where": "JR027",
+"note": "scripts: measure.py sent_len_cv (strong)"
+},
+{
+"src": "KH",
+"src_id": "structures/lazy-extremes",
+"name": "Lazy extremes",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (weak)",
+"note": "regex branches 1/1 caught; words: covered 5, lexicon:weak 1"
+},
+{
+"src": "KH",
+"src_id": "skill/prose-6-decorative-horizontal-rules",
+"name": "Decorative horizontal rules",
+"kind": "regex",
+"status": "pattern",
+"where": "lexicon.json ()",
+"note": "regex branches 1/1 caught; words: covered 1"
+},
+{
+"src": "KH",
+"src_id": "slop-words/tier1/hype-verbs",
+"name": "Tier 1: Hype Verbs",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (change, conditional, weak)",
+"note": "regex branches 40/40 caught; words: lexicon:change 6, lexicon:conditional 20, lexicon:weak 14"
+},
+{
+"src": "KH",
+"src_id": "slop-words/tier1/grand-metaphors-and-abstract-nouns",
+"name": "Tier 1: Grand Metaphors and Abstract Nouns",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (change, conditional, weak)",
+"note": "regex branches 33/33 caught; words: lexicon:change 3, lexicon:conditional 6, lexicon:weak 24"
+},
+{
+"src": "KH",
+"src_id": "slop-words/tier1/inflated-adjectives",
+"name": "Tier 1: Inflated Adjectives",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (change, conditional, weak)",
+"note": "regex branches 27/27 caught; words: covered 7, lexicon:change 5, lexicon:conditional 7, lexicon:weak 8"
+},
+{
+"src": "KH",
+"src_id": "slop-words/tier1/template-intros-and-outros",
+"name": "Tier 1: Template Intros and Outros",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (conditional, weak)",
+"note": "regex branches 50/50 caught; words: covered 21, lexicon:conditional 2, lexicon:weak 27"
+},
+{
+"src": "KH",
+"src_id": "slop-words/tier1/marketing-and-business-cliches",
+"name": "Tier 1: Marketing and Business Clichés",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (change, conditional, weak)",
+"note": "regex branches 54/54 caught; words: covered 7, lexicon:change 1, lexicon:conditional 2, lexicon:weak 44"
+},
+{
+"src": "KH",
+"src_id": "slop-words/tier1/ai-and-saas-buzzwords",
+"name": "Tier 1: AI and SaaS Buzzwords",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (change, conditional, weak)",
+"note": "regex branches 35/35 caught; words: covered 2, lexicon:change 1, lexicon:conditional 1, lexicon:weak 31"
+},
+{
+"src": "KH",
+"src_id": "slop-words/tier1/collocations",
+"name": "Tier 1: Collocations",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (weak)",
+"note": "regex branches 47/47 caught; words: covered 4, lexicon:weak 43"
+},
+{
+"src": "KH",
+"src_id": "slop-words/tier1/poetic-metaphors-and-image-filler",
+"name": "Tier 1: Poetic Metaphors and Image Filler",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (change, weak)",
+"note": "regex branches 45/45 caught; words: covered 2, lexicon:change 1, lexicon:weak 42"
+},
+{
+"src": "KH",
+"src_id": "slop-words/tier1/urgency-and-importance-padding",
+"name": "Tier 1: Urgency and Importance Padding",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (change, conditional, weak)",
+"note": "regex branches 28/28 caught; words: covered 3, lexicon:change 3, lexicon:conditional 3, lexicon:weak 19"
+},
+{
+"src": "KH",
+"src_id": "slop-words/tier1/formulaic-headline-phrases",
+"name": "Tier 1: Formulaic Headline Phrases",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (weak)",
+"note": "regex branches 33/33 caught; words: lexicon:weak 33"
+},
+{
+"src": "KH",
+"src_id": "slop-words/tier1/setup-sentences",
+"name": "Tier 1: Setup Sentences",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (conditional, weak)",
+"note": "regex branches 26/26 caught; words: covered 8, lexicon:conditional 1, lexicon:weak 17"
+},
+{
+"src": "KH",
+"src_id": "slop-words/tier1/generic-audience-phrases",
+"name": "Tier 1: Generic Audience Phrases",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (weak)",
+"note": "regex branches 25/25 caught; words: covered 1, lexicon:weak 24"
+},
+{
+"src": "KH",
+"src_id": "slop-words/tier2/verbs-that-can-be-real-work",
+"name": "Tier 2: Verbs That Can Be Real Work",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (conditional, weak)",
+"note": "words: lexicon:conditional 13, lexicon:weak 27"
+},
+{
+"src": "KH",
+"src_id": "slop-words/tier2/adjectives-that-need-a-number-or-scope",
+"name": "Tier 2: Adjectives That Need a Number or Scope",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:reduce, I15, L:conditional:scalable, L:conditional:robust",
+"note": "examples 2/2 caught; words: covered 1, lexicon:change 2, lexicon:conditional 20, lexicon:weak 34"
+},
+{
+"src": "KH",
+"src_id": "slop-words/tier2/transitions-and-hedges",
+"name": "Tier 2: Transitions and Hedges",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (conditional, weak)",
+"note": "words: covered 2, lexicon:conditional 5, lexicon:weak 33"
+},
+{
+"src": "KH",
+"src_id": "slop-words/tier2/helper-and-instruction-verbs",
+"name": "Tier 2: Helper and Instruction Verbs",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (conditional, weak)",
+"note": "words: covered 3, lexicon:conditional 5, lexicon:weak 38"
+},
+{
+"src": "KH",
+"src_id": "slop-words/tier2/abstract-nouns",
+"name": "Tier 2: Abstract Nouns",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (change, conditional, weak)",
+"note": "words: lexicon:change 1, lexicon:conditional 4, lexicon:weak 40"
+},
+{
+"src": "KH",
+"src_id": "slop-words/tier2/comparative-filler-and-vague-benefits",
+"name": "Tier 2: Comparative Filler and Vague Benefits",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (weak)",
+"note": "words: covered 4, lexicon:weak 44"
+},
+{
+"src": "KH",
+"src_id": "code/1-syntax-restating-comments",
+"name": "Syntax-restating comments (Unacceptable Code Slop)",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about code, not prose"
+},
+{
+"src": "KH",
+"src_id": "code/2-lazy-stub",
+"name": "The Lazy Stub",
+"kind": "regex",
+"status": "excluded",
+"where": "-",
+"note": "about code, not prose"
+},
+{
+"src": "KH",
+"src_id": "code/2-mock-disguised-as-real",
+"name": "The Mock Disguised as Real",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about code, not prose"
+},
+{
+"src": "KH",
+"src_id": "code/2-truncated-code-outputs",
+"name": "Truncated Code Outputs",
+"kind": "regex",
+"status": "excluded",
+"where": "-",
+"note": "about code, not prose"
+},
+{
+"src": "KH",
+"src_id": "code/2-fabricated-tests",
+"name": "Fabricated Tests (tautological assertions)",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about code, not prose"
+},
+{
+"src": "KH",
+"src_id": "code/3-premature-generalization",
+"name": "No Premature Generalization",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about code, not prose"
+},
+{
+"src": "KH",
+"src_id": "code/3-flat-over-nested",
+"name": "Flat Over Nested",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about code, not prose"
+},
+{
+"src": "KH",
+"src_id": "code/3-trivial-third-party-packages",
+"name": "Single-purpose third-party packages for trivial operations",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about code, not prose"
+},
+{
+"src": "KH",
+"src_id": "code/4-hardcoded-secrets",
+"name": "No Hardcoded Secrets",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about code, not prose"
+},
+{
+"src": "KH",
+"src_id": "code/4-bypassed-security-gates",
+"name": "Bypassed authentication, TLS verification, or permission checks",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about code, not prose"
+},
+{
+"src": "KH",
+"src_id": "code/4-unverified-success-claims",
+"name": "Claiming success without verified execution",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about code, not prose"
+},
+{
+"src": "KH",
+"src_id": "artifacts/2-form-does-not-match-job",
+"name": "Generic dashboard for every request (form does not match the reader's job)",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about UI and dashboard design, not prose"
+},
+{
+"src": "KH",
+"src_id": "artifacts/1-unnecessary-artifact",
+"name": "Unnecessary artifact where a short message fits",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about UI and dashboard design, not prose"
+},
+{
+"src": "KH",
+"src_id": "artifacts/3.2-missing-header-metadata",
+"name": "Missing header metadata",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about UI and dashboard design, not prose"
+},
+{
+"src": "KH",
+"src_id": "artifacts/3.8-first-screen-not-standalone",
+"name": "Initial view does not function independently",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about UI and dashboard design, not prose"
+},
+{
+"src": "KH",
+"src_id": "artifacts/3.1-decorative-visuals",
+"name": "Decorative visual elements (fake window controls, bars without values, non-functional buttons)",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about UI and dashboard design, not prose"
+},
+{
+"src": "KH",
+"src_id": "artifacts/3.4-unanchored-metric-deltas",
+"name": "Deltas without comparative baselines",
+"kind": "judgment",
+"status": "rule",
+"where": "JR047",
+"note": "reading only"
+},
+{
+"src": "KH",
+"src_id": "artifacts/3.3-artificial-headings",
+"name": "Artificial headings and dramatic slogans",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about UI and dashboard design, not prose"
+},
+{
+"src": "KH",
+"src_id": "artifacts/3.5-subtitles-and-captions",
+"name": "Secondary subtitles beneath headings or explanatory captions under metric callouts",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about UI and dashboard design, not prose"
+},
+{
+"src": "KH",
+"src_id": "artifacts/4-intro-narrative-before-data",
+"name": "Introductory narrative paragraphs between titles and primary data",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about UI and dashboard design, not prose"
+},
+{
+"src": "KH",
+"src_id": "artifacts/3.7-density-limits",
+"name": "Exceeding structural density limits",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about UI and dashboard design, not prose"
+},
+{
+"src": "KH",
+"src_id": "artifacts/emoji-badges",
+"name": "Emoji badges",
+"kind": "regex",
+"status": "excluded",
+"where": "-",
+"note": "about UI and dashboard design, not prose"
+},
+{
+"src": "KH",
+"src_id": "artifacts/4-cluttered-visual-styling",
+"name": "Gradients, neon accents, floating badge tags",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about UI and dashboard design, not prose"
+},
+{
+"src": "KH",
+"src_id": "artifacts/3.6-non-semantic-color",
+"name": "Color used for decoration rather than state",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about UI and dashboard design, not prose"
+},
+{
+"src": "KH",
+"src_id": "artifacts/4-text-overflow",
+"name": "Text overflow and layout clipping across breakpoints",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about UI and dashboard design, not prose"
+},
+{
+"src": "KH",
+"src_id": "artifacts/3.10-duplicate-representations",
+"name": "Repetitive representations of the same data",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about UI and dashboard design, not prose"
+},
+{
+"src": "KH",
+"src_id": "artifacts/3.2-request-repeated",
+"name": "Request repeated in banners, boxes, and buttons",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about UI and dashboard design, not prose"
+},
+{
+"src": "KH",
+"src_id": "artifacts/3.9-hidden-bloat",
+"name": "Hiding excess copy in accordions or tabs",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about UI and dashboard design, not prose"
+},
+{
+"src": "KH",
+"src_id": "artifacts/4-prose-where-structure-fits",
+"name": "Bullet lists and paragraphs where tables, charts, or metrics fit better",
+"kind": "judgment",
+"status": "excluded",
+"where": "-",
+"note": "about UI and dashboard design, not prose"
+},
+{
+"src": "KH",
+"src_id": "artifacts/3.10-figures-do-not-sum",
+"name": "Component figures that do not sum to reported totals",
+"kind": "judgment",
+"status": "rule",
+"where": "JR045",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "tier-1",
+"name": "Tier 1 vocabulary (always replace)",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:rich, L:weak:evolve, L:change:synergy, I01",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 17, in construction 1, lexicon:change 16, lexicon:conditional 31, lexicon:weak 3"
+},
+{
+"src": "KJ",
+"src_id": "tier-2",
+"name": "Tier 2 vocabulary (flag in clusters)",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (change, conditional, weak)",
+"note": "regex branches 1/1 caught; words: lexicon:change 7, lexicon:conditional 34, lexicon:weak 1"
+},
+{
+"src": "KJ",
+"src_id": "tier-3",
+"name": "Tier 3 vocabulary (flag by density)",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (conditional, weak)",
+"note": "regex branches 1/1 caught; words: covered 3, lexicon:conditional 11, lexicon:weak 5"
+},
+{
+"src": "KJ",
+"src_id": "template-phrases",
+"name": "Template / slot-fill phrases",
+"kind": "regex",
+"status": "pattern",
+"where": "S28, X05, L:weak:whether you're a",
+"note": "regex branches 3/3 caught; examples 3/3 caught"
+},
+{
+"src": "KJ",
+"src_id": "c1",
+"name": "Significance / legacy inflation",
+"kind": "judgment",
+"status": "rule",
+"where": "JR071",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "c2",
+"name": "Notability name-dropping",
+"kind": "judgment",
+"status": "rule",
+"where": "JR076",
+"note": "scripts: pattern A03 (surface forms)"
+},
+{
+"src": "KJ",
+"src_id": "c3",
+"name": "Superficial -ing analyses",
+"kind": "regex",
+"status": "pattern",
+"where": "L:conditional:symbolizing, L:weak:resonates with, L:conditional:reflecting, L:conditional:resonate",
+"note": "regex branches 1/1 caught; examples 1/1 caught"
+},
+{
+"src": "KJ",
+"src_id": "c4",
+"name": "Promotional / tourism-brochure prose",
+"kind": "judgment",
+"status": "rule",
+"where": "JR070",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "c5",
+"name": "Vague attributions / weasel words",
+"kind": "regex",
+"status": "pattern",
+"where": "A01",
+"note": "regex branches 1/1 caught; examples 3/3 caught"
+},
+{
+"src": "KJ",
+"src_id": "c6",
+"name": "Formulaic challenges sections",
+"kind": "regex",
+"status": "pattern",
+"where": "I01, S21",
+"note": "regex branches 1/1 caught; examples 1/1 caught"
+},
+{
+"src": "KJ",
+"src_id": "c7",
+"name": "Copula avoidance",
+"kind": "regex",
+"status": "pattern",
+"where": "I01, W01",
+"note": "regex branches 2/2 caught, 1 with some forms left out: past-tense 'served as' is ordinary biography ('He served as a captain'); W01 keeps serves/serving; examples 1/1 caught; words: covered 2, lexicon:weak 2"
+},
+{
+"src": "KJ",
+"src_id": "binary-contrast",
+"name": "Binary contrasts (the fatal family) / negative parallelism",
+"kind": "regex",
+"status": "pattern",
+"where": "S04, S01, L:weak:just, S05",
+"note": "regex branches 15/15 caught; examples 3/3 caught"
+},
+{
+"src": "KJ",
+"src_id": "tailing-negation",
+"name": "Tailing negation",
+"kind": "regex",
+"status": "pattern",
+"where": "S09, L:weak:no guessing",
+"note": "regex branches 1/1 caught; examples 1/1 caught"
+},
+{
+"src": "KJ",
+"src_id": "c9",
+"name": "Rule-of-three overuse",
+"kind": "judgment",
+"status": "rule",
+"where": "JR023",
+"note": "scripts: pattern R03 and measure.py triad_1000"
+},
+{
+"src": "KJ",
+"src_id": "c10",
+"name": "Synonym cycling (elegant variation)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR107",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "c11",
+"name": "False ranges",
+"kind": "judgment",
+"status": "rule",
+"where": "JR049",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "c12",
+"name": "Novelty inflation",
+"kind": "judgment",
+"status": "rule",
+"where": "JR068",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "c13",
+"name": "Emotional flatline (claiming the feeling)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR081",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "false-agency",
+"name": "False agency (inanimate things doing human verbs)",
+"kind": "regex",
+"status": "pattern",
+"where": "V04",
+"note": "regex branches 6/6 caught; examples 3/3 caught"
+},
+{
+"src": "KJ",
+"src_id": "negative-listing",
+"name": "Negative listing",
+"kind": "regex",
+"status": "pattern",
+"where": "S08",
+"note": "regex branches 1/1 caught; examples 1/1 caught"
+},
+{
+"src": "KJ",
+"src_id": "dramatic-fragmentation",
+"name": "Dramatic fragmentation",
+"kind": "regex",
+"status": "pattern",
+"where": "R02, R01",
+"note": "regex branches 1/1 caught; examples 1/1 caught"
+},
+{
+"src": "KJ",
+"src_id": "rhetorical-setups",
+"name": "Rhetorical setups",
+"kind": "regex",
+"status": "pattern",
+"where": "L:conditional:what, S16, S39, S44",
+"note": "regex branches 4/4 caught; examples 3/3 caught"
+},
+{
+"src": "KJ",
+"src_id": "faux-insight",
+"name": "Faux-insight setups",
+"kind": "regex",
+"status": "pattern",
+"where": "S12, L:conditional:what, W06, S44",
+"note": "regex branches 3/3 caught; examples 3/3 caught"
+},
+{
+"src": "KJ",
+"src_id": "colon-reveal",
+"name": "Colon reveal",
+"kind": "regex",
+"status": "pattern",
+"where": "S14, F12, L:weak:simplicity",
+"note": "regex branches 1/1 caught; examples 2/2 caught"
+},
+{
+"src": "KJ",
+"src_id": "narrator-distance",
+"name": "Narrator-from-a-distance",
+"kind": "judgment",
+"status": "rule",
+"where": "JR085",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "passive-subjectless",
+"name": "Passive voice / subjectless fragments",
+"kind": "judgment",
+"status": "rule",
+"where": "JR016",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "wh-openers",
+"name": "Wh- openers as a crutch",
+"kind": "regex",
+"status": "pattern",
+"where": "S44, L:conditional:what, S29",
+"note": "regex branches 1/1 caught; examples 1/1 caught"
+},
+{
+"src": "KJ",
+"src_id": "length-uniformity",
+"name": "Sentence- and paragraph-length uniformity (the metronome)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR027",
+"note": "scripts: measure.py sent_len_cv (strong)"
+},
+{
+"src": "KJ",
+"src_id": "dense-prose",
+"name": "Dense prose",
+"kind": "judgment",
+"status": "rule",
+"where": "JR025",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "mannered-prose",
+"name": "Mannered prose (metaphor standing in for a statement)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR105",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "chatbot-artifacts",
+"name": "Chatbot artifacts",
+"kind": "regex",
+"status": "pattern",
+"where": "C12, C01, C08, W05",
+"note": "regex branches 5/5 caught; examples 3/3 caught"
+},
+{
+"src": "KJ",
+"src_id": "cutoff-disclaimers",
+"name": "Cutoff disclaimers",
+"kind": "regex",
+"status": "pattern",
+"where": "C03, L:weak:specific details are limited",
+"note": "regex branches 3/3 caught; examples 2/2 caught"
+},
+{
+"src": "KJ",
+"src_id": "sycophancy",
+"name": "Sycophancy",
+"kind": "regex",
+"status": "pattern",
+"where": "C02, W04, C12, L:weak:real",
+"note": "regex branches 2/2 caught; examples 2/2 caught"
+},
+{
+"src": "KJ",
+"src_id": "validation-tails",
+"name": "Validation tails",
+"kind": "regex",
+"status": "pattern",
+"where": "I11, L:weak:pipeline, L:weak:compound, L:weak:land",
+"note": "regex branches 2/2 caught; examples 3/3 caught"
+},
+{
+"src": "KJ",
+"src_id": "acknowledgment-loops",
+"name": "Acknowledgment loops",
+"kind": "regex",
+"status": "pattern",
+"where": "C09, X06",
+"note": "regex branches 2/2 caught; examples 2/2 caught"
+},
+{
+"src": "KJ",
+"src_id": "confidence-adverbs",
+"name": "Confidence-calibration adverbs",
+"kind": "wordlist",
+"status": "pattern",
+"where": "W05, R04, L:weak:important",
+"note": "regex branches 1/1 caught; examples 2/2 caught; words: covered 3, lexicon:weak 2"
+},
+{
+"src": "KJ",
+"src_id": "filler-phrases",
+"name": "Filler phrases",
+"kind": "regex",
+"status": "pattern",
+"where": "X01, L:weak:note that, L:weak:important, X02",
+"note": "regex branches 3/3 caught; examples 3/3 caught"
+},
+{
+"src": "KJ",
+"src_id": "excessive-hedging",
+"name": "Excessive hedging",
+"kind": "regex",
+"status": "pattern",
+"where": "H01, L:weak:potential",
+"note": "regex branches 3/3 caught; examples 1/1 caught"
+},
+{
+"src": "KJ",
+"src_id": "generic-conclusions",
+"name": "Generic positive conclusions",
+"kind": "regex",
+"status": "pattern",
+"where": "I01, S23, L:conditional:look, L:weak:exciting",
+"note": "regex branches 3/3 caught; examples 3/3 caught"
+},
+{
+"src": "KJ",
+"src_id": "fake-profound-kicker",
+"name": "Fake-profound kicker",
+"kind": "judgment",
+"status": "rule",
+"where": "JR014",
+"note": "scripts: patterns S24, I06 (surface forms)"
+},
+{
+"src": "KJ",
+"src_id": "reasoning-chain",
+"name": "Reasoning-chain artifacts",
+"kind": "regex",
+"status": "pattern",
+"where": "C13, C07, L:weak:process",
+"note": "regex branches 4/4 caught; examples 3/3 caught"
+},
+{
+"src": "KJ",
+"src_id": "signposting",
+"name": "Signposting and 'let's' openers",
+"kind": "regex",
+"status": "pattern",
+"where": "S26, L:weak:dive, C01, L:conditional:explore",
+"note": "regex branches 3/3 caught; examples 3/3 caught"
+},
+{
+"src": "KJ",
+"src_id": "em-dash",
+"name": "Em dashes",
+"kind": "regex",
+"status": "pattern",
+"where": "P01",
+"note": "regex branches 2/2 caught"
+},
+{
+"src": "KJ",
+"src_id": "bold-overuse",
+"name": "Boldface overuse",
+"kind": "regex",
+"status": "pattern",
+"where": "F01",
+"note": "regex branches 1/1 caught"
+},
+{
+"src": "KJ",
+"src_id": "inline-header-lists",
+"name": "Inline-header vertical lists",
+"kind": "regex",
+"status": "pattern",
+"where": "L:weak:improve, F12, F10",
+"note": "regex branches 1/1 caught; examples 1/1 caught"
+},
+{
+"src": "KJ",
+"src_id": "title-case-headings",
+"name": "Title case in headings",
+"kind": "regex",
+"status": "pattern",
+"where": "(branch check)",
+"note": "regex branches 1/1 caught, 1 by hand test"
+},
+{
+"src": "KJ",
+"src_id": "emoji-headers",
+"name": "Emoji in headers",
+"kind": "regex",
+"status": "pattern",
+"where": "(branch check)",
+"note": "regex branches 1/1 caught, 1 by hand test"
+},
+{
+"src": "KJ",
+"src_id": "curly-quotes",
+"name": "Curly quotes",
+"kind": "regex",
+"status": "pattern",
+"where": "P02",
+"note": "regex branches 1/1 caught"
+},
+{
+"src": "KJ",
+"src_id": "excessive-bullets",
+"name": "Excessive bullet lists",
+"kind": "judgment",
+"status": "rule",
+"where": "JR118",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "fragmented-headers",
+"name": "Fragmented headers",
+"kind": "judgment",
+"status": "rule",
+"where": "JR005",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "portability",
+"name": "Portability test",
+"kind": "judgment",
+"status": "rule",
+"where": "JR055",
+"note": "scripts: diagnose.py layer 4 content questions"
+},
+{
+"src": "KJ",
+"src_id": "sterile-prose",
+"name": "Sterile is also slop (voiceless, stanceless prose)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR093",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "seam-monotony",
+"name": "Seam monotony / bolted-on transitions",
+"kind": "judgment",
+"status": "rule",
+"where": "JR020",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "anti-em-dash-displacement",
+"name": "Anti-em-dash displacement",
+"kind": "judgment",
+"status": "rule",
+"where": "JR125",
+"note": "scripts: pattern P01 and guard.py colon check"
+},
+{
+"src": "KJ",
+"src_id": "concession-reflex",
+"name": "Concession reflex",
+"kind": "regex",
+"status": "pattern",
+"where": "S30, L:weak:to be fair, L:weak:that said",
+"note": "regex branches 1/1 caught; examples 1/1 caught"
+},
+{
+"src": "KJ",
+"src_id": "second-order-uniformity",
+"name": "Second-order uniformity (consolidation: terminal beats, entry points, sentence cycle, paragraph contour)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR040",
+"note": "scripts: measure.py sent_len_cv (strong)"
+},
+{
+"src": "KJ",
+"src_id": "closed-loop-narrative-economy",
+"name": "Closed-loop narrative / zero-residue argument",
+"kind": "judgment",
+"status": "rule",
+"where": "JR044",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "rhetorical-figure-flourish",
+"name": "Performed literary figures (zeugma, chiasmus, withheld-name reveals)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR017",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "quietly-becoming",
+"name": "'Quietly' as stealth-hype adverb",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:quietly, W09",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 2, lexicon:weak 2"
+},
+{
+"src": "KJ",
+"src_id": "subtext-vacuum",
+"name": "Subtext vacuum (making the implicit explicit)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR060",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "machine-reference-artifacts",
+"name": "Machine citation residue",
+"kind": "regex",
+"status": "pattern",
+"where": "C05, C06",
+"note": "regex branches 5/5 caught; examples 2/2 caught; words: covered 3, in construction 3"
+},
+{
+"src": "KJ",
+"src_id": "markdown-residue",
+"name": "Markdown residue on non-markdown surfaces",
+"kind": "regex",
+"status": "pattern",
+"where": "F01, F07",
+"note": "regex branches 3/3 caught"
+},
+{
+"src": "KJ",
+"src_id": "placeholder-residue",
+"name": "Placeholder residue",
+"kind": "regex",
+"status": "pattern",
+"where": "C04",
+"note": "regex branches 2/2 caught; examples 3/3 caught"
+},
+{
+"src": "KJ",
+"src_id": "ai-native-pitch-vocab",
+"name": "AI-native pitch vocabulary",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:ai-native, L:weak:layer, L:weak:intelligence layer, L:weak:operating system for x",
+"note": "regex branches 4/4 caught; examples 3/3 caught; words: lexicon:weak 4"
+},
+{
+"src": "KJ",
+"src_id": "treadmill-paragraphs",
+"name": "Treadmill paragraphs",
+"kind": "judgment",
+"status": "rule",
+"where": "JR063",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "actorless-scene",
+"name": "Actorless scene (attendance asserted, not remembered)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR041",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "canonical-detail",
+"name": "Canonical detail (retrieved, not observed)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR042",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "scheduled-humility-beat",
+"name": "Scheduled humility beat (incl. self-verdict tag)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR019",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "contraction-register-mismatch",
+"name": "Contraction rate mismatched to register",
+"kind": "judgment",
+"status": "rule",
+"where": "JR080",
+"note": "scripts: guard.py contraction checks"
+},
+{
+"src": "KJ",
+"src_id": "anglo-weight-words",
+"name": "Anglo weight words and importance flags",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I07, L:weak:matters, L:weak:compound",
+"note": "regex branches 10/10 caught; examples 3/3 caught; words: covered 12, lexicon:conditional 1, lexicon:weak 11"
+},
+{
+"src": "KJ",
+"src_id": "register-discontinuity",
+"name": "Register discontinuity between sections",
+"kind": "judgment",
+"status": "rule",
+"where": "JR090",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "flat-syntactic-spine",
+"name": "Flat syntactic spine",
+"kind": "judgment",
+"status": "rule",
+"where": "JR028",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "named-entity-vacuum",
+"name": "Named-entity vacuum (numerically dense, nominally empty)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR053",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "performed-refusal",
+"name": "Performed refusal",
+"kind": "regex",
+"status": "pattern",
+"where": "L:weak:productivity, V05",
+"note": "regex branches 4/4 caught; examples 1/1 caught"
+},
+{
+"src": "KJ",
+"src_id": "one-job-per-paragraph",
+"name": "One job per paragraph (reconstructible outline)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR013",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "discourse-vocabulary-bleed",
+"name": "AI-discourse vocabulary bleed",
+"kind": "wordlist",
+"status": "pattern",
+"where": "W08",
+"note": "regex branches 1/1 caught; examples 2/2 caught; words: covered 9, lexicon:weak 1"
+},
+{
+"src": "KJ",
+"src_id": "citation-integrity",
+"name": "Citation integrity (links and sources that do not resolve)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR074",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "uniform-hedge-per-number",
+"name": "Uniform hedge per number",
+"kind": "regex",
+"status": "pattern",
+"where": "H03",
+"note": "regex branches 1/1 caught; examples 3/3 caught"
+},
+{
+"src": "KJ",
+"src_id": "monotonic-recall-order",
+"name": "Monotonic recall order",
+"kind": "judgment",
+"status": "rule",
+"where": "JR010",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "reply-shaped-registers",
+"name": "Self-contained arc on a reply-shaped surface",
+"kind": "judgment",
+"status": "rule",
+"where": "JR091",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "forced-parable",
+"name": "Forced parable",
+"kind": "judgment",
+"status": "rule",
+"where": "JR003",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "isolated-turn-paragraph",
+"name": "Isolated turn paragraph",
+"kind": "judgment",
+"status": "rule",
+"where": "JR007",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "unsolicited-validation",
+"name": "Unsolicited validation",
+"kind": "regex",
+"status": "pattern",
+"where": "I11",
+"note": "regex branches 3/3 caught; examples 3/3 caught"
+},
+{
+"src": "KJ",
+"src_id": "single-use-character",
+"name": "Single-use character",
+"kind": "judgment",
+"status": "rule",
+"where": "JR057",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "de-bulleted-list",
+"name": "De-bulleted list (list with the bullets filed off)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR002",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "chimera-proper-noun",
+"name": "Chimera proper noun",
+"kind": "judgment",
+"status": "rule",
+"where": "JR043",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "weight-assignment-phrases",
+"name": "Weight-assignment phrases",
+"kind": "regex",
+"status": "pattern",
+"where": "I06, I08",
+"note": "regex branches 13/13 caught; examples 3/3 caught; words: covered 9, in construction 3, lexicon:weak 4"
+},
+{
+"src": "KJ",
+"src_id": "sourcing-apparatus-in-copy",
+"name": "Sourcing apparatus in copy",
+"kind": "judgment",
+"status": "rule",
+"where": "JR134",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "second-person-conditional-premise",
+"name": "Second-person conditional premise",
+"kind": "regex",
+"status": "pattern",
+"where": "S32, L:weak:real, W04",
+"note": "regex branches 3/3 caught; examples 3/3 caught"
+},
+{
+"src": "KJ",
+"src_id": "stance-discharged-at-hook",
+"name": "Stance discharged at the hook",
+"kind": "judgment",
+"status": "rule",
+"where": "JR094",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "quantity-means-implication",
+"name": "Quantity-means-implication frame",
+"kind": "regex",
+"status": "pattern",
+"where": "S41",
+"note": "regex branches 1/1 caught; examples 2/2 caught"
+},
+{
+"src": "KJ",
+"src_id": "affect-vacuum",
+"name": "Affect vacuum",
+"kind": "judgment",
+"status": "rule",
+"where": "JR078",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "instrumentless-precision",
+"name": "Instrumentless precision",
+"kind": "judgment",
+"status": "rule",
+"where": "JR052",
+"note": "reading only"
+},
+{
+"src": "KJ",
+"src_id": "on-page-derivation",
+"name": "On-page derivation of figures",
+"kind": "regex",
+"status": "pattern",
+"where": "S42, H03, W06",
+"note": "regex branches 2/2 caught; examples 3/3 caught"
+},
+{
+"src": "KJ",
+"src_id": "single-axis-humanization",
+"name": "Single-axis humanization (consolidation)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR092",
+"note": "reading only"
+},
+{
+"src": "MS",
+"src_id": "W1",
+"name": "Slop vocabulary",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:conditional:unlock, L:weak:workflow, L:conditional:robust, W04",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 7, lexicon:change 37, lexicon:conditional 64, lexicon:weak 13"
+},
+{
+"src": "MS",
+"src_id": "W2",
+"name": "Slop phrases",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:conditional:at its core, L:weak:in today's [x], S18, L:weak:fast-paced",
+"note": "regex branches 1/1 caught; examples 3/3 caught; words: covered 35, lexicon:change 3, lexicon:conditional 15, lexicon:weak 45"
+},
+{
+"src": "MS",
+"src_id": "W3",
+"name": "Canned sentence opener",
+"kind": "wordlist",
+"status": "pattern",
+"where": "R04, L:conditional:moreover, L:conditional:ultimate, L:weak:in essence",
+"note": "regex branches 1/1 caught, 1 by hand test; examples 3/3 caught; words: covered 11, lexicon:conditional 7, lexicon:weak 13"
+},
+{
+"src": "MS",
+"src_id": "W4",
+"name": "Assistant voice",
+"kind": "wordlist",
+"status": "pattern",
+"where": "C08, C02, C12",
+"note": "regex branches 1/1 caught; examples 3/3 caught; words: covered 31"
+},
+{
+"src": "MS",
+"src_id": "W5",
+"name": "Filler intensifier",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (change, weak)",
+"note": "regex branches 2/2 caught; words: covered 20, lexicon:change 1, lexicon:weak 6"
+},
+{
+"src": "MS",
+"src_id": "W6",
+"name": "Weasel attribution",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:significant, A01",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 20"
+},
+{
+"src": "MS",
+"src_id": "W7",
+"name": "Lazy extreme",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json ()",
+"note": "regex branches 1/1 caught; words: covered 7"
+},
+{
+"src": "MS",
+"src_id": "S1",
+"name": "Negative parallelism",
+"kind": "regex",
+"status": "pattern",
+"where": "S04, S01, L:weak:trust, L:conditional:which",
+"note": "regex branches 8/8 caught; examples 3/3 caught"
+},
+{
+"src": "MS",
+"src_id": "S2",
+"name": "Throat-clearing opener",
+"kind": "regex",
+"status": "pattern",
+"where": "S13",
+"note": "regex branches 8/8 caught; examples 3/3 caught"
+},
+{
+"src": "MS",
+"src_id": "S3",
+"name": "Faux-insight setup",
+"kind": "regex",
+"status": "pattern",
+"where": "S12, W06, S44, L:conditional:what",
+"note": "regex branches 7/7 caught; examples 3/3 caught"
+},
+{
+"src": "MS",
+"src_id": "S4",
+"name": "Rhetorical setup",
+"kind": "regex",
+"status": "pattern",
+"where": "S16, S44, L:conditional:what, L:conditional:think about it",
+"note": "regex branches 8/8 caught; examples 3/3 caught"
+},
+{
+"src": "MS",
+"src_id": "S5",
+"name": "Colon reveal",
+"kind": "regex",
+"status": "pattern",
+"where": "S14, F12",
+"note": "regex branches 1/1 caught; examples 2/2 caught"
+},
+{
+"src": "MS",
+"src_id": "S6",
+"name": "Trailing -ing analysis",
+"kind": "regex",
+"status": "pattern",
+"where": "L:conditional:commitment to, L:weak:workflow, I02, L:weak:highlight",
+"note": "regex branches 1/1 caught; examples 1/1 caught"
+},
+{
+"src": "MS",
+"src_id": "S7",
+"name": "Importance puffery",
+"kind": "regex",
+"status": "pattern",
+"where": "I01, L:weak:marks, L:weak:marks [a], L:change:pivotal",
+"note": "regex branches 7/7 caught; examples 1/1 caught"
+},
+{
+"src": "MS",
+"src_id": "S8",
+"name": "Interpretive metadiscourse",
+"kind": "regex",
+"status": "pattern",
+"where": "S27, L:weak:key",
+"note": "regex branches 9/9 caught; examples 3/3 caught"
+},
+{
+"src": "MS",
+"src_id": "S9",
+"name": "Fake-strong verb",
+"kind": "regex",
+"status": "pattern",
+"where": "I01, W01",
+"note": "regex branches 8/8 caught; examples 1/1 caught"
+},
+{
+"src": "MS",
+"src_id": "S10",
+"name": "False agency",
+"kind": "regex",
+"status": "pattern",
+"where": "V04, L:weak:shift",
+"note": "regex branches 5/5 caught; examples 3/3 caught"
+},
+{
+"src": "MS",
+"src_id": "S11",
+"name": "Dramatic fragmentation",
+"kind": "regex",
+"status": "pattern",
+"where": "R02, R01",
+"note": "regex branches 5/5 caught; examples 1/1 caught"
+},
+{
+"src": "MS",
+"src_id": "S12",
+"name": "Fake-profound kicker",
+"kind": "regex",
+"status": "pattern",
+"where": "S24, S04, I08, L:weak:that's the whole x",
+"note": "regex branches 7/7 caught; examples 3/3 caught"
+},
+{
+"src": "MS",
+"src_id": "S13",
+"name": "Summary-recap ending",
+"kind": "regex",
+"status": "pattern",
+"where": "S22",
+"note": "regex branches 3/3 caught; examples 3/3 caught"
+},
+{
+"src": "MS",
+"src_id": "S14",
+"name": "Vague declarative",
+"kind": "regex",
+"status": "pattern",
+"where": "I10, L:weak:significant, L:weak:implications",
+"note": "regex branches 4/4 caught; examples 2/2 caught"
+},
+{
+"src": "MS",
+"src_id": "S15",
+"name": "Hedge stacking",
+"kind": "regex",
+"status": "pattern",
+"where": "H01, L:weak:potential, L:weak:perhaps, L:weak:generally",
+"note": "regex branches 4/4 caught; examples 3/3 caught"
+},
+{
+"src": "MS",
+"src_id": "F1",
+"name": "Em dash or en dash",
+"kind": "regex",
+"status": "pattern",
+"where": "P01",
+"note": "regex branches 3/3 caught"
+},
+{
+"src": "MS",
+"src_id": "F2",
+"name": "Emoji as structure",
+"kind": "regex",
+"status": "pattern",
+"where": "(branch check)",
+"note": "regex branches 2/2 caught, 2 by hand test"
+},
+{
+"src": "MS",
+"src_id": "F3",
+"name": "Rule of three",
+"kind": "regex",
+"status": "pattern",
+"where": "R03",
+"note": "regex branches 1/1 caught"
+},
+{
+"src": "MS",
+"src_id": "F4",
+"name": "Promotional adjective stack",
+"kind": "regex",
+"status": "pattern",
+"where": "I04, L:weak:powerful, L:weak:intuitive, L:weak:flexible",
+"note": "regex branches 1/1 caught; examples 2/2 caught"
+},
+{
+"src": "MS",
+"src_id": "W8",
+"name": "Vague population",
+"kind": "wordlist",
+"status": "pattern",
+"where": "A02, W06",
+"note": "regex branches 1/1 caught; examples 3/3 caught; words: covered 8"
+},
+{
+"src": "MS",
+"src_id": "S16",
+"name": "Partition template",
+"kind": "regex",
+"status": "pattern",
+"where": "S25, L:weak:strategy",
+"note": "regex branches 5/5 caught; examples 2/2 caught"
+},
+{
+"src": "MS",
+"src_id": "S17",
+"name": "Stilted register",
+"kind": "regex",
+"status": "pattern",
+"where": "L:conditional:when, W11",
+"note": "regex branches 6/6 caught; examples 1/1 caught"
+},
+{
+"src": "MS",
+"src_id": "D1",
+"name": "Contrastive tail",
+"kind": "regex",
+"status": "pattern",
+"where": "R05",
+"note": "regex branches 6/6 caught; examples 1/1 caught"
+},
+{
+"src": "MS",
+"src_id": "D2",
+"name": "Rhetorical question density",
+"kind": "regex",
+"status": "pattern",
+"where": "(branch check)",
+"note": "regex branches 1/1 caught, 1 by hand test"
+},
+{
+"src": "MS",
+"src_id": "U1",
+"name": "Invisible character",
+"kind": "regex",
+"status": "pattern",
+"where": "(branch check)",
+"note": "regex branches 2/2 caught, 2 by hand test"
+},
+{
+"src": "MS",
+"src_id": "SAN-TYPO",
+"name": "Typographic substitutions (sanitizer)",
+"kind": "regex",
+"status": "pattern",
+"where": "P02",
+"note": "regex branches 1/1 caught"
+},
+{
+"src": "MS",
+"src_id": "R1",
+"name": "Metronomic rhythm",
+"kind": "judgment",
+"status": "rule",
+"where": "JR027",
+"note": "scripts: measure.py sent_len_cv (strong)"
+},
+{
+"src": "MS",
+"src_id": "R2",
+"name": "Stacked fragments",
+"kind": "judgment",
+"status": "rule",
+"where": "JR036",
+"note": "scripts: pattern R02"
+},
+{
+"src": "MS",
+"src_id": "F5",
+"name": "Decorative bold",
+"kind": "regex",
+"status": "pattern",
+"where": "F01",
+"note": "regex branches 1/1 caught"
+},
+{
+"src": "MS",
+"src_id": "F6",
+"name": "Heading over a stub",
+"kind": "judgment",
+"status": "rule",
+"where": "JR120",
+"note": "reading only"
+},
+{
+"src": "MS",
+"src_id": "F7",
+"name": "Title Case heading",
+"kind": "regex",
+"status": "pattern",
+"where": "(branch check)",
+"note": "regex branches 1/1 caught, 1 by hand test"
+},
+{
+"src": "MS",
+"src_id": "synonym-cycling",
+"name": "Synonym cycling",
+"kind": "judgment",
+"status": "rule",
+"where": "JR107",
+"note": "reading only"
+},
+{
+"src": "MS",
+"src_id": "abstraction",
+"name": "Abstraction (portability test)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR055",
+"note": "scripts: diagnose.py layer 4 content questions"
+},
+{
+"src": "MS",
+"src_id": "fabrication",
+"name": "Confident fabrication (invented specifics and connective tissue)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR046",
+"note": "reading only"
+},
+{
+"src": "MS",
+"src_id": "meaning-drift",
+"name": "Meaning drift (dropped hedge, reversed or strengthened claim)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR111",
+"note": "scripts: guard.py numbers, hedges, negations, names"
+},
+{
+"src": "MS",
+"src_id": "hollowing",
+"name": "Hollowing out",
+"kind": "judgment",
+"status": "rule",
+"where": "JR051",
+"note": "reading only"
+},
+{
+"src": "MS",
+"src_id": "framing-damage",
+"name": "Framing damage (stripping the diplomacy)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR135",
+"note": "scripts: guard.py numbers, hedges, negations, names"
+},
+{
+"src": "MS",
+"src_id": "terminology-damage",
+"name": "Terminology damage",
+"kind": "judgment",
+"status": "rule",
+"where": "JR108",
+"note": "scripts: guard.py numbers, hedges, negations, names"
+},
+{
+"src": "MS",
+"src_id": "scrubbed-slop",
+"name": "Scrubbed slop (over-correction into flat uniform prose)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR035",
+"note": "reading only"
+},
+{
+"src": "MS",
+"src_id": "paragraph-shape",
+"name": "Uniform paragraph shape",
+"kind": "judgment",
+"status": "rule",
+"where": "JR039",
+"note": "scripts: measure.py para_len_cv"
+},
+{
+"src": "MS",
+"src_id": "device-count",
+"name": "Repeated rhetorical device (template by count)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR018",
+"note": "reading only"
+},
+{
+"src": "MS",
+"src_id": "passive-dodge",
+"name": "Passive voice that dodges a known actor",
+"kind": "judgment",
+"status": "rule",
+"where": "JR016",
+"note": "reading only"
+},
+{
+"src": "MS",
+"src_id": "format-follows-content",
+"name": "Format does not follow content",
+"kind": "judgment",
+"status": "rule",
+"where": "JR118",
+"note": "reading only"
+},
+{
+"src": "MS",
+"src_id": "no-contractions",
+"name": "Missing contractions",
+"kind": "judgment",
+"status": "rule",
+"where": "JR080",
+"note": "scripts: guard.py contraction checks"
+},
+{
+"src": "PG",
+"src_id": "words/banned-outright",
+"name": "Words to cut: banned outright",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (change, conditional, weak)",
+"note": "regex branches 26/26 caught; words: covered 3, lexicon:change 10, lexicon:conditional 11, lexicon:weak 2"
+},
+{
+"src": "PG",
+"src_id": "words/often-empty-adverbs",
+"name": "Words to cut: often-empty adverbs",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (conditional, weak)",
+"note": "regex branches 11/11 caught; words: covered 6, lexicon:conditional 2, lexicon:weak 3"
+},
+{
+"src": "PG",
+"src_id": "words/often-empty-phrases",
+"name": "Words to cut: often-empty phrases",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (conditional, weak)",
+"note": "regex branches 16/16 caught; words: covered 10, lexicon:conditional 4, lexicon:weak 2"
+},
+{
+"src": "PG",
+"src_id": "patterns/binary-contrasts",
+"name": "Binary contrasts",
+"kind": "regex",
+"status": "pattern",
+"where": "S04, S46, S01, S02",
+"note": "regex branches 2/2 caught; examples 3/3 caught; words: covered 3"
+},
+{
+"src": "PG",
+"src_id": "patterns/throat-clearing-openers",
+"name": "Throat-clearing openers",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json ()",
+"note": "regex branches 5/5 caught; words: covered 5"
+},
+{
+"src": "PG",
+"src_id": "patterns/faux-insight-setups",
+"name": "Faux-insight setups",
+"kind": "wordlist",
+"status": "pattern",
+"where": "S14, F12, S12, L:weak:real",
+"note": "regex branches 4/4 caught; examples 1/1 caught; words: covered 4"
+},
+{
+"src": "PG",
+"src_id": "patterns/colon-reveals",
+"name": "Colon reveals",
+"kind": "regex",
+"status": "pattern",
+"where": "S14, F12",
+"note": "regex branches 1/1 caught; examples 2/2 caught"
+},
+{
+"src": "PG",
+"src_id": "patterns/colon-sentence-case",
+"name": "Sentence case after a colon",
+"kind": "regex",
+"status": "pattern",
+"where": "F12",
+"note": "regex branches 1/1 caught"
+},
+{
+"src": "PG",
+"src_id": "patterns/superficial-analysis",
+"name": "Superficial analysis (trailing -ing clauses)",
+"kind": "regex",
+"status": "pattern",
+"where": "L:weak:workflow, L:conditional:commitment to, L:weak:better, L:weak:highlight",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: lexicon:change 2, lexicon:conditional 1, lexicon:weak 1"
+},
+{
+"src": "PG",
+"src_id": "patterns/importance-puffery",
+"name": "Importance puffery",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I01, L:weak:marks, L:weak:marks [a], L:change:pivotal",
+"note": "regex branches 5/5 caught; examples 1/1 caught; words: covered 4, lexicon:weak 1"
+},
+{
+"src": "PG",
+"src_id": "patterns/interpretive-metadiscourse",
+"name": "Interpretive metadiscourse",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (weak)",
+"note": "regex branches 5/5 caught; words: covered 4, lexicon:weak 1"
+},
+{
+"src": "PG",
+"src_id": "patterns/weasel-attribution",
+"name": "Weasel attribution",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json ()",
+"note": "regex branches 5/5 caught; words: covered 5"
+},
+{
+"src": "PG",
+"src_id": "patterns/fake-strong-verbs",
+"name": "Fake-strong verbs",
+"kind": "judgment",
+"status": "rule",
+"where": "JR101",
+"note": "reading only"
+},
+{
+"src": "PG",
+"src_id": "patterns/synonym-cycling",
+"name": "Synonym cycling",
+"kind": "judgment",
+"status": "rule",
+"where": "JR107",
+"note": "reading only"
+},
+{
+"src": "PG",
+"src_id": "patterns/negative-listing",
+"name": "Negative listing",
+"kind": "regex",
+"status": "pattern",
+"where": "S08",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 1"
+},
+{
+"src": "PG",
+"src_id": "patterns/dramatic-fragmentation",
+"name": "Dramatic fragmentation",
+"kind": "regex",
+"status": "pattern",
+"where": "R02, R01, S24, L:weak:that's the whole x",
+"note": "regex branches 2/2 caught; examples 2/2 caught; words: covered 2"
+},
+{
+"src": "PG",
+"src_id": "patterns/robotic-rhythm",
+"name": "Robotic rhythm",
+"kind": "judgment",
+"status": "rule",
+"where": "JR027",
+"note": "scripts: measure.py sent_len_cv (strong)"
+},
+{
+"src": "PG",
+"src_id": "patterns/rhetorical-setups",
+"name": "Rhetorical setups",
+"kind": "regex",
+"status": "pattern",
+"where": "lexicon.json ()",
+"note": "regex branches 3/3 caught; words: covered 3, in construction 1"
+},
+{
+"src": "PG",
+"src_id": "patterns/fake-profound-kickers",
+"name": "Fake-profound kickers",
+"kind": "judgment",
+"status": "rule",
+"where": "JR014",
+"note": "scripts: patterns S24, I06 (surface forms)"
+},
+{
+"src": "PG",
+"src_id": "patterns/summary-recap-endings",
+"name": "Summary-recap endings",
+"kind": "regex",
+"status": "pattern",
+"where": "lexicon.json (conditional, weak)",
+"note": "regex branches 1/1 caught; words: covered 1, lexicon:conditional 1, lexicon:weak 1"
+},
+{
+"src": "PG",
+"src_id": "patterns/formatting-slop-emoji-headings",
+"name": "Formatting slop: emoji in headings",
+"kind": "regex",
+"status": "pattern",
+"where": "(branch check)",
+"note": "regex branches 1/1 caught, 1 by hand test"
+},
+{
+"src": "PG",
+"src_id": "patterns/formatting-slop-mid-sentence-bold",
+"name": "Formatting slop: bold sprinkled mid-sentence for emphasis",
+"kind": "regex",
+"status": "pattern",
+"where": "F01",
+"note": "regex branches 1/1 caught"
+},
+{
+"src": "PG",
+"src_id": "patterns/formatting-slop-bullets-for-prose",
+"name": "Formatting slop: bullet lists where two sentences of prose would read better",
+"kind": "judgment",
+"status": "rule",
+"where": "JR118",
+"note": "reading only"
+},
+{
+"src": "PG",
+"src_id": "patterns/formatting-slop-headers-over-tiny-sections",
+"name": "Formatting slop: headers over two-sentence sections",
+"kind": "judgment",
+"status": "rule",
+"where": "JR120",
+"note": "reading only"
+},
+{
+"src": "PG",
+"src_id": "patterns/em-dashes",
+"name": "Em dashes",
+"kind": "regex",
+"status": "pattern",
+"where": "lexicon.json ()",
+"note": "regex branches 1/1 caught; words: covered 1"
+},
+{
+"src": "PG",
+"src_id": "principles/portability-test",
+"name": "Portability test",
+"kind": "judgment",
+"status": "rule",
+"where": "JR055",
+"note": "scripts: diagnose.py layer 4 content questions"
+},
+{
+"src": "PG",
+"src_id": "principles/show-dont-tell",
+"name": "Telling the reader what to think (labeling a point important, surprising, subtle, or obvious)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR072",
+"note": "reading only"
+},
+{
+"src": "PG",
+"src_id": "principles/be-concrete-and-specific",
+"name": "Abstraction instead of concrete detail",
+"kind": "judgment",
+"status": "rule",
+"where": "JR055",
+"note": "scripts: diagnose.py layer 4 content questions"
+},
+{
+"src": "PG",
+"src_id": "principles/protect-the-specific-fact",
+"name": "Smoothing a useful detail into generic importance",
+"kind": "judgment",
+"status": "rule",
+"where": "JR058",
+"note": "reading only"
+},
+{
+"src": "PG",
+"src_id": "principles/make-verbs-do-the-work",
+"name": "Weak verb phrases",
+"kind": "judgment",
+"status": "rule",
+"where": "JR109",
+"note": "reading only"
+},
+{
+"src": "PG",
+"src_id": "principles/active-voice",
+"name": "Passive voice and inanimate subjects doing human verbs",
+"kind": "judgment",
+"status": "rule",
+"where": "JR016",
+"note": "reading only"
+},
+{
+"src": "PG",
+"src_id": "principles/empty-qualifiers",
+"name": "Empty qualifiers",
+"kind": "judgment",
+"status": "rule",
+"where": "JR110",
+"note": "scripts: pattern H01 and guard.py hedge counts"
+},
+{
+"src": "PG",
+"src_id": "principles/tangled-sentences",
+"name": "Hard-to-read prose: jargon, long sentences, abstract nouns, tangled structure",
+"kind": "judgment",
+"status": "rule",
+"where": "JR004",
+"note": "reading only"
+},
+{
+"src": "SP",
+"src_id": "essay-words",
+"name": "Over-represented words in LLM essays",
+"kind": "wordlist",
+"status": "pattern",
+"where": "lexicon.json (change, conditional, weak)",
+"note": "words: lexicon:change 6, lexicon:conditional 65, lexicon:weak 34"
+},
+{
+"src": "SP",
+"src_id": "essay-phrases",
+"name": "Repeated stock phrases in LLM essays",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I01, L:conditional:crucial, L:conditional:make informed decisions",
+"note": "examples 2/2 caught; words: covered 21, lexicon:conditional 15, lexicon:weak 3"
+},
+{
+"src": "TS",
+"src_id": "1",
+"name": "Undue Emphasis on Significance, Legacy, and Broader Trends",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I01, L:change:pivotal, L:weak:the evolution of, L:weak:evolution",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 15"
+},
+{
+"src": "TS",
+"src_id": "2",
+"name": "Undue Emphasis on Notability and Media Coverage",
+"kind": "wordlist",
+"status": "pattern",
+"where": "A03, L:weak:cited in [a list of outlets], L:weak:maintains [a], A01",
+"note": "regex branches 1/1 caught; examples 2/2 caught; words: covered 4"
+},
+{
+"src": "TS",
+"src_id": "3",
+"name": "Superficial Analyses with -ing Endings",
+"kind": "regex",
+"status": "pattern",
+"where": "L:conditional:symbolizing, L:weak:land, L:weak:diverse, L:conditional:reflecting",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: lexicon:change 2, lexicon:conditional 7, lexicon:weak 2"
+},
+{
+"src": "TS",
+"src_id": "4",
+"name": "Promotional and Advertisement-like Language",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:rich, I01, L:conditional:nestled, L:conditional:vibrant",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 5, lexicon:change 2, lexicon:conditional 8, lexicon:weak 1"
+},
+{
+"src": "TS",
+"src_id": "5",
+"name": "Vague Attributions and Weasel Words",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I01, A01, L:conditional:crucial, L:conditional:ecosystem",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 5"
+},
+{
+"src": "TS",
+"src_id": "6",
+"name": "Outline-like \"Challenges and Future Prospects\" Sections",
+"kind": "wordlist",
+"status": "pattern",
+"where": "S21",
+"note": "regex branches 2/2 caught; examples 1/1 caught; words: covered 4"
+},
+{
+"src": "TS",
+"src_id": "7",
+"name": "Overused \"AI Vocabulary\" Words",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:conditional:additionally, L:weak:x is the y of z, R04, L:change:testament",
+"note": "regex branches 1/1 caught; examples 2/2 caught; words: covered 2, lexicon:change 6, lexicon:conditional 11, lexicon:weak 4"
+},
+{
+"src": "TS",
+"src_id": "8",
+"name": "Avoidance of \"is\"/\"are\" (Copula Avoidance)",
+"kind": "wordlist",
+"status": "pattern",
+"where": "I01, L:weak:features, L:weak:features [a], W01",
+"note": "regex branches 2/2 caught; examples 1/1 caught; words: covered 3, lexicon:weak 4"
+},
+{
+"src": "TS",
+"src_id": "9",
+"name": "Negative Parallelisms and Tailing Negations",
+"kind": "regex",
+"status": "pattern",
+"where": "S04, S01, S09, L:weak:no guessing",
+"note": "regex branches 5/5 caught; examples 2/2 caught; words: covered 1, lexicon:weak 3"
+},
+{
+"src": "TS",
+"src_id": "10",
+"name": "Rule of Three Overuse",
+"kind": "judgment",
+"status": "rule",
+"where": "JR023",
+"note": "scripts: pattern R03 and measure.py triad_1000"
+},
+{
+"src": "TS",
+"src_id": "11",
+"name": "Elegant Variation (Synonym Cycling)",
+"kind": "judgment",
+"status": "rule",
+"where": "JR107",
+"note": "reading only"
+},
+{
+"src": "TS",
+"src_id": "12",
+"name": "False Ranges",
+"kind": "judgment",
+"status": "rule",
+"where": "JR049",
+"note": "reading only"
+},
+{
+"src": "TS",
+"src_id": "13",
+"name": "Passive Voice and Subjectless Fragments",
+"kind": "judgment",
+"status": "rule",
+"where": "JR016",
+"note": "reading only"
+},
+{
+"src": "TS",
+"src_id": "14",
+"name": "Em Dash Overuse",
+"kind": "regex",
+"status": "pattern",
+"where": "P01",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 1"
+},
+{
+"src": "TS",
+"src_id": "15",
+"name": "Overuse of Boldface",
+"kind": "regex",
+"status": "pattern",
+"where": "L:weak:results, F01, F07, L:weak:key",
+"note": "regex branches 1/1 caught; examples 1/1 caught"
+},
+{
+"src": "TS",
+"src_id": "16",
+"name": "Inline-Header Vertical Lists",
+"kind": "regex",
+"status": "pattern",
+"where": "F02, F01, F07, W05",
+"note": "regex branches 1/1 caught; examples 2/2 caught"
+},
+{
+"src": "TS",
+"src_id": "17",
+"name": "Title Case in Headings",
+"kind": "regex",
+"status": "pattern",
+"where": "F03, L:weak:strategic, F07",
+"note": "regex branches 1/1 caught; examples 1/1 caught"
+},
+{
+"src": "TS",
+"src_id": "18",
+"name": "Emojis",
+"kind": "regex",
+"status": "pattern",
+"where": "F04, F07, F01",
+"note": "regex branches 1/1 caught, 1 by hand test; examples 2/2 caught"
+},
+{
+"src": "TS",
+"src_id": "19",
+"name": "Curly Quotation Marks",
+"kind": "regex",
+"status": "pattern",
+"where": "P02",
+"note": "regex branches 1/1 caught, 1 by hand test; examples 1/1 caught; words: covered 2"
+},
+{
+"src": "TS",
+"src_id": "20",
+"name": "Collaborative Communication Artifacts",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:revolution, C01, C08, C12",
+"note": "regex branches 2/2 caught; examples 1/1 caught; words: covered 6, lexicon:conditional 1"
+},
+{
+"src": "TS",
+"src_id": "21",
+"name": "Knowledge-Cutoff Disclaimers",
+"kind": "wordlist",
+"status": "pattern",
+"where": "C03",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 3, in construction 1"
+},
+{
+"src": "TS",
+"src_id": "22",
+"name": "Sycophantic/Servile Tone",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:complex, W04, C12, C02",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 3"
+},
+{
+"src": "TS",
+"src_id": "23",
+"name": "Filler Phrases",
+"kind": "wordlist",
+"status": "pattern",
+"where": "X01, W02, L:weak:note that, L:weak:important",
+"note": "regex branches 1/1 caught; examples 3/3 caught; words: covered 6"
+},
+{
+"src": "TS",
+"src_id": "24",
+"name": "Excessive Hedging",
+"kind": "judgment",
+"status": "rule",
+"where": "JR110",
+"note": "scripts: pattern H01 and guard.py hedge counts"
+},
+{
+"src": "TS",
+"src_id": "25",
+"name": "Generic Positive Conclusions",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:excellence, L:conditional:look, I01, L:conditional:journey",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 4"
+},
+{
+"src": "TS",
+"src_id": "26",
+"name": "Hyphenated Word Pair Overuse",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:weak:deliver, W10",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 8, lexicon:weak 2"
+},
+{
+"src": "TS",
+"src_id": "27",
+"name": "Persuasive Authority Tropes",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:conditional:what, L:weak:matters, W04, L:conditional:at its core",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 3, lexicon:conditional 2, lexicon:weak 2"
+},
+{
+"src": "TS",
+"src_id": "28",
+"name": "Signposting and Announcements",
+"kind": "wordlist",
+"status": "pattern",
+"where": "L:conditional:dive into, L:conditional:what, L:conditional:how, S26",
+"note": "regex branches 1/1 caught; examples 1/1 caught; words: covered 6"
+},
+{
+"src": "TS",
+"src_id": "29",
+"name": "Fragmented Headers",
+"kind": "judgment",
+"status": "rule",
+"where": "JR005",
+"note": "reading only"
+},
+{
+"src": "TS",
+"src_id": "soul-1",
+"name": "Every sentence is the same length and structure",
+"kind": "judgment",
+"status": "rule",
+"where": "JR027",
+"note": "scripts: measure.py sent_len_cv (strong)"
+},
+{
+"src": "TS",
+"src_id": "soul-2",
+"name": "No opinions, just neutral reporting",
+"kind": "judgment",
+"status": "rule",
+"where": "JR088",
+"note": "reading only"
+},
+{
+"src": "TS",
+"src_id": "soul-3",
+"name": "No acknowledgment of uncertainty or mixed feelings",
+"kind": "judgment",
+"status": "rule",
+"where": "JR086",
+"note": "reading only"
+},
+{
+"src": "TS",
+"src_id": "soul-4",
+"name": "No first-person perspective when appropriate",
+"kind": "judgment",
+"status": "rule",
+"where": "JR087",
+"note": "reading only"
+},
+{
+"src": "TS",
+"src_id": "soul-5",
+"name": "No humor, no edge, no personality",
+"kind": "judgment",
+"status": "rule",
+"where": "JR093",
+"note": "reading only"
+},
+{
+"src": "TS",
+"src_id": "soul-6",
+"name": "Reads like a Wikipedia article or press release",
+"kind": "judgment",
+"status": "rule",
+"where": "JR089",
+"note": "reading only"
+}
+]

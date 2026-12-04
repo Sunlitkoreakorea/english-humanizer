@@ -55,7 +55,31 @@ check("catalog: no duplicate ids, all compile", not dup and not bad, "%s %s" % (
 pj = json.load(open(os.path.join(SK, "references", "patterns.json"), encoding="utf-8"))
 check("patterns.json matches catalog.py (run catalog.py --dump)",
       [(p["id"], p["regex"]) for p in pj] == [(p["id"], p["regex"]) for p in catalog.PATTERNS])
-check("catalog size about 100", 90 <= len(catalog.PATTERNS) <= 110, str(len(catalog.PATTERNS)))
+check("catalog size about 123 (full re-merge 2026-12-04)", 115 <= len(catalog.PATTERNS) <= 135, str(len(catalog.PATTERNS)))
+from source_regex import OWN, UNION  # noqa: E402
+check("source_regex: every UNION target is a catalog pattern", all(t in CAT for t, _, _ in UNION),
+      str([t for t, _, _ in UNION if t not in CAT]))
+okr = True
+for _, _, rx in UNION + [(None, None, v) for v in OWN.values()]:
+    try:
+        re.compile(rx, re.I | re.M)
+    except re.error:
+        okr = False
+check("source_regex: all branches compile", okr)
+# 읽어야 아는 규칙: 원본의 판단 항목이 모두 judgment-rules 에 있고, J 요약표의 22개가 모두 규칙으로 이어짐
+JR = json.load(open(os.path.join(SK, "references", "judgment-rules.json"), encoding="utf-8"))["rules"]
+check("judgment-rules: 100+ rules, ids unique", len(JR) >= 100 and len({r["id"] for r in JR}) == len(JR), str(len(JR)))
+MM = json.load(open(os.path.join(SK, "references", "merge-map.json"), encoding="utf-8"))
+jr_ids = {r["id"] for r in JR}
+check("merge map: no item partly merged or missing", all(r["status"] in ("pattern", "rule", "excluded") for r in MM),
+      str([(r["src"], r["src_id"]) for r in MM if r["status"] not in ("pattern", "rule", "excluded")][:5]))
+check("merge map: every judgment item points to a rule", all(r["where"] in jr_ids for r in MM if r["status"] == "rule"))
+check("merge map: excluded items give a reason", all(r["note"] for r in MM if r["status"] == "excluded"))
+links = catalog.judgment_links()
+check("J summary: all 22 checks lead to full rules", len(links) == 22 and all(links.values()),
+      str([k for k, v in links.items() if not v]))
+md = open(os.path.join(SK, "references", "judgment-rules.md"), encoding="utf-8").read()
+check("judgment-rules.md lists every rule", all("%s " % r["id"] in md for r in JR))
 lex = json.load(open(os.path.join(SK, "references", "lexicon.json"), encoding="utf-8"))["entries"]
 okre = True
 for e in lex:
@@ -66,7 +90,9 @@ for e in lex:
     except re.error:
         okre = False
 check("lexicon: all regexes compile", okre)
-check("lexicon: tiers are change/conditional", all(e["tier"] in ("change", "conditional") for e in lex))
+check("lexicon: tiers are change/conditional/weak", all(e["tier"] in ("change", "conditional", "weak") for e in lex))
+check("lexicon: every weak entry says why", all(e.get("why_weak") for e in lex if e["tier"] == "weak"))
+check("lexicon: about 1000 entries after full merge", 900 <= len(lex) <= 1100, str(len(lex)))
 check("lexicon: ids unique", len({e["id"] for e in lex}) == len(lex))
 check("lexicon: 'change' tier stays small (perception only, fp 30/39)", sum(e["tier"] == "change" for e in lex) <= 40)
 
@@ -119,6 +145,38 @@ POS = [
     ("X03", "Here's what caught my eye in the report."),
     ("V03", "The plan was *chef's kiss* perfect."),
     ("V06", "That song hits different at night."),
+    # 2026-12-04 다시 합치기: 처음에 빠졌던 원본 정규식 갈래와 새 패턴
+    ("S43", "This is a fix that isn't a fix."),
+    ("S44", "When you think about it, the plan is simple."),
+    ("S45", "So the plan failed.\n\nSo we tried again."),
+    ("S46", "Less noise, more signal."),
+    ("S46", "It is more than just a tool."),
+    ("S46", "The question isn't whether to act."),
+    ("C12", "Let me know if you'd like me to expand on any section."),
+    ("C13", "Here's my thought process: the cost is too high."),
+    ("F12", "One rule matters: never skip testing."),
+    ("F04", "- " + chr(0x2192) + " Next step"),
+    ("P01", "We tried it - it worked."),
+    ("S04", "Not because of money, but because of time."),
+    ("S04", "It wasn't the budget. It was trust."),
+    ("S04", "Trust isn't the problem, speed is."),
+    ("S08", "No fluff, no filler, just results."),
+    ("S09", "Clean code, no guessing."),
+    ("W01", "The museum boasts a large collection."),
+    ("W01", "The hall is serving as a shelter."),
+    ("I02", "The bridge opened, symbolizing a new era."),
+    ("A01", "It is widely believed that sleep matters."),
+    ("X05", "The project left an indelible mark on the city."),
+    ("R02", "He ran. She hid. They waited."),
+    ("S37", "By the time we landed, I was exhausted."),
+    ("V04", "The data tells us that sales fell."),
+    ("S13", "Let me be clear: we will ship on time."),
+    ("S14", "The catch: it costs more."),
+    ("S33", "Think of it as a bouncer at a nightclub."),
+    ("W12", "We track data in real-time."),
+    ("C03", "I don't have access to real-time data."),
+    ("S21", "Despite its challenges, the town continues to thrive."),
+    ("P02", chr(0x201C) + "Hi," + chr(0x201D) + " she said."),
 ]
 for pid, t in POS:
     check("catches %s: %s" % (pid, t[:40]), hits(pid, t), t)
@@ -155,9 +213,18 @@ NEG = [
     ("W09", "She quietly closed the door."),
     ("F07", "Plain text with no markup at all."),
     ("C10", "Ordinary text with normal spaces."),
+    ("P02", "It's the team's plan."),
+    ("P01", "Pages 4 - 9 are blank."),
+    ("S09", "He came, no doubt about it."),
 ]
 for pid, t in NEG:
     check("no false hit %s: %s" % (pid, t[:40]), not hits(pid, t), t)
+# 사람 글에도 흔한 꼴은 한 번만 나오면 고치라고 하지 않음 (keep, density)
+for pid, t in [("S43", "The door that isn't locked is in the back."), ("S44", "What time is it?"),
+               ("S45", "So we left."), ("F12", "Note: bring water."), ("S46", "The problem isn't solved yet.")]:
+    n = len(CAT[pid]["_re"].findall(t))
+    check("one hit is not 'fix': %s" % pid, diagnose.decide(CAT[pid], {"count": n, "max_para": n, "hits": []}) in ("note", "none"),
+          diagnose.decide(CAT[pid], {"count": n, "max_para": n, "hits": []}))
 
 # ---------------------------------------------------------------- 5. 장르 제외, 인용 제외
 blocks = read_blocks(tmpfile("Let me know if you have questions. Feel free to reach out anytime.\n"))
@@ -186,9 +253,24 @@ check("lexicon: inflections (delved, delving)", len(diagnose.lexical_hits(blocks
 # ---------------------------------------------------------------- 7. 원본 예문 범위
 ex = json.load(open(os.path.join(HERE, "source_examples.json"), encoding="utf-8"))
 lexc = [re.compile(e["regex"], re.I) for e in lex]
-pool = [e for e in ex if e["kind"] != "judgment"]
-got = sum(1 for e in pool if any(p["_re"].search(e["text"]) for p in CAT.values()) or any(r.search(e["text"]) for r in lexc))
-check("source examples caught >= 85%% (%d/%d)" % (got, len(pool)), got >= 0.85 * len(pool))
+pool = [e for e in ex if e["kind"] != "judgment" and "excluded" not in e]
+txt = [e.get("test_text", e["text"]) for e in pool]
+got = sum(1 for t in txt if any(p["_re"].search(t) for p in CAT.values()) or any(r.search(t) for r in lexc))
+check("source examples all caught (%d/%d; slot templates filled)" % (got, len(pool)), got == len(pool))
+check("source examples: slot templates have a filled test_text",
+      all("test_text" in e for e in pool if re.search(r"\[[a-zA-Z ]+\]|\bX\b.*\bY\b", e["text"])
+          and e["src_id"] not in ("ai-placeholder", "placeholder-residue")))
+# weak 등급: 3번 이상 되풀이될 때만 보이고 작업량(route)은 바꾸지 않음
+weak = [e for e in lex if e["tier"] == "weak" and not e.get("tpl") and " " not in e["word"] and e["word"].isalpha()
+        and not e.get("skip_genres")]
+w0 = weak[0]["word"]
+plain = "We met at noon. The room was cold. We talked about the budget for an hour and then left.\n"
+rc, out_a = quiet(diagnose.main, [tmpfile(plain, "w0.md"), "--json", os.path.join(TMP, "w0.json")])
+rc, out_b = quiet(diagnose.main, [tmpfile(plain + ("It was %s. " % w0) * 4 + "\n", "w1.md"), "--json", os.path.join(TMP, "w1.json")])
+ra = json.load(open(os.path.join(TMP, "w0.json"), encoding="utf-8"))["route"]
+rb = json.load(open(os.path.join(TMP, "w1.json"), encoding="utf-8"))["route"]
+check("weak word repeated 4 times is shown as a hint", w0 in out_b and "weak" in out_b.lower(), out_b[-400:])
+check("weak words never change the route", ra == rb, "%s vs %s" % (ra, rb))
 
 # ---------------------------------------------------------------- 8. 1층 측정
 M = measure.measure_blocks(read_blocks(os.path.join(HERE, "uniform_sample.md")))
@@ -206,6 +288,15 @@ M4 = measure.measure_blocks(read_blocks(tmpfile(bl)))
 check("noun-phrase bullet run detected", M4["np_bullet_run"] == 6, str(M4["np_bullet_run"]))
 bl2 = "\n".join("- We %s the main server every single day." % v for v in ("check", "restart", "patch", "test", "log", "watch")) + "\n"
 check("full-sentence bullets are not a noun-phrase run", measure.measure_blocks(read_blocks(tmpfile(bl2)))["np_bullet_run"] == 0)
+# 기능어 3-gram 다양성 (CB, 150 단어 이상에서만)
+check("grammar variety: none under 150 words", M3["fnword_tri_entropy"] is None)
+check("grammar variety: uniform sample measured and not flagged",
+      M["fnword_tri_entropy"] is not None and M["fnword_tri_entropy"] >= 0.82
+      and "fnword_tri_entropy" not in {f["metric"] for f in fl}, str(M["fnword_tri_entropy"]))
+M5 = measure.measure_blocks(read_blocks(tmpfile("\n\n".join(" ".join([("the " * 16).strip().capitalize() + "."] * 5)
+                                                           for _ in range(2)) + "\n")))
+check("grammar variety: one repeated trigram is flagged",
+      "fnword_tri_entropy" in {f["metric"] for f in measure.judge(M5, "essay")[0]}, str(M5["fnword_tri_entropy"]))
 
 # ---------------------------------------------------------------- 9. 문장 나누기
 check("split: abbreviations", len(split_sentences("Dr. Smith went home. He slept at 9.30 p.m. on Monday.")) == 2,

@@ -63,7 +63,9 @@ def main(argv=None):
     fails, checks, info = [], [], []
 
     # 1. 숫자
-    nb, na = Counter(NUMBER.findall(tb)), Counter(NUMBER.findall(ta))
+    # a number followed by a comma ("$75,000, and") is the same number as one followed by a period
+    nb = Counter(n.rstrip(",") for n in NUMBER.findall(tb))
+    na = Counter(n.rstrip(",") for n in NUMBER.findall(ta))
     lost, added = nb - na, na - nb
     if lost:
         fails.append("numbers missing: " + ", ".join(sorted(lost)))

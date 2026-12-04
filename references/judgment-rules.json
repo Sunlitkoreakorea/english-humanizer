@@ -1,0 +1,1387 @@
+{
+ "n_items": 226,
+ "rules": [
+  {
+   "id": "JR001",
+   "name": "Colon into a triple",
+   "category": "structure",
+   "sources": [
+    "CB:skill:colon-into-triple"
+   ],
+   "scripts": [
+    "pattern R03 and measure.py triad_1000"
+   ]
+  },
+  {
+   "id": "JR002",
+   "name": "De-bulleted list (list with the bullets filed off)",
+   "category": "structure",
+   "sources": [
+    "KJ:de-bulleted-list"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR003",
+   "name": "Forced parable",
+   "category": "structure",
+   "sources": [
+    "KJ:forced-parable"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR004",
+   "name": "Hard-to-read prose: jargon, long sentences, abstract nouns, tangled structure",
+   "category": "structure",
+   "sources": [
+    "PG:principles/tangled-sentences"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR005",
+   "name": "Heading restated in the first line",
+   "category": "structure",
+   "sources": [
+    "BL:24",
+    "AD:29",
+    "TS:29",
+    "CB:skill:fragmented-headers",
+    "KJ:fragmented-headers",
+    "HD:voice/restating-topic"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR006",
+   "name": "Invented contrast-pair mirroring",
+   "category": "structure",
+   "sources": [
+    "CB:skill:invented-contrast-pair"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR007",
+   "name": "Isolated turn paragraph",
+   "category": "structure",
+   "sources": [
+    "KJ:isolated-turn-paragraph"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR008",
+   "name": "Launch-copy intros left to judgment (\"Enter X.\", \"Say hello to X\")",
+   "category": "structure",
+   "sources": [
+    "CB:skill:launch-intro-judgment"
+   ],
+   "scripts": [
+    "pattern S20"
+   ]
+  },
+  {
+   "id": "JR009",
+   "name": "Missing bridge sentences",
+   "category": "structure",
+   "sources": [
+    "CB:skill:missing-bridge-sentences"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR010",
+   "name": "Monotonic recall order",
+   "category": "structure",
+   "sources": [
+    "KJ:monotonic-recall-order"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR011",
+   "name": "Negation forms left to judgment (split-sentence, countdown, tailing negation, bare \"rather than\" / \"X, not Y\")",
+   "category": "structure",
+   "sources": [
+    "CB:skill:negation-judgment-forms"
+   ],
+   "scripts": [
+    "patterns S01, S02 (surface forms)"
+   ]
+  },
+  {
+   "id": "JR012",
+   "name": "Numbered list inflation",
+   "category": "structure",
+   "sources": [
+    "CB:skill:numbered-list-inflation"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR013",
+   "name": "One job per paragraph (reconstructible outline)",
+   "category": "structure",
+   "sources": [
+    "KJ:one-job-per-paragraph"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR014",
+   "name": "One-line closers and fake-profound kickers",
+   "category": "structure",
+   "sources": [
+    "BL:2",
+    "PG:patterns/fake-profound-kickers",
+    "KJ:fake-profound-kicker",
+    "HP:skill/rule-8-cut-quotables"
+   ],
+   "scripts": [
+    "patterns S24, I06 (surface forms)"
+   ]
+  },
+  {
+   "id": "JR015",
+   "name": "Paragraph-reshuffle immunity (structure test)",
+   "category": "structure",
+   "sources": [
+    "CB:skill:paragraph-reshuffle-immunity"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR016",
+   "name": "Passive voice and subjectless fragments",
+   "category": "structure",
+   "sources": [
+    "BL:11",
+    "AD:13",
+    "TS:13",
+    "HP:structures/passive-voice",
+    "KH:structures/passive-voice",
+    "KJ:passive-subjectless",
+    "PG:principles/active-voice",
+    "MS:passive-dodge",
+    "CB:skill:subjectless-fragments"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR017",
+   "name": "Performed literary figures (zeugma, chiasmus, withheld-name reveals)",
+   "category": "structure",
+   "sources": [
+    "KJ:rhetorical-figure-flourish"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR018",
+   "name": "Repeated rhetorical device (template by count)",
+   "category": "structure",
+   "sources": [
+    "MS:device-count"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR019",
+   "name": "Scheduled humility beat (incl. self-verdict tag)",
+   "category": "structure",
+   "sources": [
+    "KJ:scheduled-humility-beat"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR020",
+   "name": "Seam monotony / bolted-on transitions",
+   "category": "structure",
+   "sources": [
+    "KJ:seam-monotony"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR021",
+   "name": "The Parallel List",
+   "category": "structure",
+   "sources": [
+    "JP:ai-tells/parallel-list"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR022",
+   "name": "The Tricolon Close",
+   "category": "structure",
+   "sources": [
+    "JP:ai-tells/tricolon-close"
+   ],
+   "scripts": [
+    "pattern R03 and measure.py triad_1000"
+   ]
+  },
+  {
+   "id": "JR023",
+   "name": "Compulsive rule of three",
+   "category": "rhythm",
+   "sources": [
+    "CB:skill:rule-of-three",
+    "BL:6",
+    "AD:10",
+    "TS:10",
+    "JP:pass4/rule-of-three",
+    "HD:rule5/rule-of-three",
+    "KJ:c9",
+    "HP:structures/three-item-lists",
+    "KH:structures/three-item-lists"
+   ],
+   "scripts": [
+    "pattern R03 and measure.py triad_1000"
+   ]
+  },
+  {
+   "id": "JR024",
+   "name": "Cross-paragraph rhythm uniformity",
+   "category": "rhythm",
+   "sources": [
+    "CB:metric:cross-para-burstiness"
+   ],
+   "scripts": [
+    "measure.py burst_cv_sd"
+   ]
+  },
+  {
+   "id": "JR025",
+   "name": "Dense prose",
+   "category": "rhythm",
+   "sources": [
+    "KJ:dense-prose"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR026",
+   "name": "Every paragraph or section ends on a neat takeaway",
+   "category": "rhythm",
+   "sources": [
+    "HP:structures/punchy-paragraph-endings",
+    "KH:structures/punchy-paragraph-endings",
+    "JP:pass1/formulaic-section"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR027",
+   "name": "Every sentence the same length (metronome)",
+   "category": "rhythm",
+   "sources": [
+    "AD:soul-1",
+    "TS:soul-1",
+    "HP:skill/sentence-length-uniformity",
+    "MS:R1",
+    "JP:pass5/metronomic-rhythm",
+    "CB:metric:uniformity-sentence",
+    "KH:skill/prose-5-sentence-length-uniformity",
+    "HD:rule11/uniform-rhythm",
+    "PG:patterns/robotic-rhythm",
+    "KJ:length-uniformity"
+   ],
+   "scripts": [
+    "measure.py sent_len_cv (strong)"
+   ]
+  },
+  {
+   "id": "JR028",
+   "name": "Flat syntactic spine",
+   "category": "rhythm",
+   "sources": [
+    "KJ:flat-syntactic-spine"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR029",
+   "name": "Infomercial engagement hooks and fake-candid openers",
+   "category": "rhythm",
+   "sources": [
+    "CB:skill:infomercial-hooks"
+   ],
+   "scripts": [
+    "pattern S16"
+   ]
+  },
+  {
+   "id": "JR030",
+   "name": "Low function-word trigram entropy (grammar repetition)",
+   "category": "rhythm",
+   "sources": [
+    "CB:metric:fnword-trigram-entropy"
+   ],
+   "scripts": [
+    "measure.py fnword_tri_entropy (shown only)"
+   ]
+  },
+  {
+   "id": "JR031",
+   "name": "Questions answered immediately",
+   "category": "rhythm",
+   "sources": [
+    "HP:structures/questions-answered-immediately",
+    "KH:structures/questions-answered-immediately"
+   ],
+   "scripts": [
+    "pattern S15"
+   ]
+  },
+  {
+   "id": "JR032",
+   "name": "Repeated empty concessions",
+   "category": "rhythm",
+   "sources": [
+    "CB:skill:repeated-empty-concessions"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR033",
+   "name": "Repeated sentence openings",
+   "category": "rhythm",
+   "sources": [
+    "BL:7",
+    "CB:skill:same-opener-runs",
+    "JP:pass5/monotonous-sentence-openings"
+   ],
+   "scripts": [
+    "pattern R04 and measure.py starter_pct"
+   ]
+  },
+  {
+   "id": "JR034",
+   "name": "Repeated setup/reversal punchlines",
+   "category": "rhythm",
+   "sources": [
+    "CB:skill:repeated-setup-reversal"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR035",
+   "name": "Scrubbed slop (over-correction into flat uniform prose)",
+   "category": "rhythm",
+   "sources": [
+    "MS:scrubbed-slop"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR036",
+   "name": "Staccato fragments and manufactured punchlines",
+   "category": "rhythm",
+   "sources": [
+    "HP:structures/staccato-fragmentation",
+    "KH:structures/staccato-fragmentation",
+    "MS:R2",
+    "CB:skill:staccato-drama"
+   ],
+   "scripts": [
+    "pattern R02"
+   ]
+  },
+  {
+   "id": "JR037",
+   "name": "Stacked rhetorical questions",
+   "category": "rhythm",
+   "sources": [
+    "CB:skill:stacked-rhetorical-questions"
+   ],
+   "scripts": [
+    "pattern S17"
+   ]
+  },
+  {
+   "id": "JR038",
+   "name": "Stranded auxiliary contrast",
+   "category": "rhythm",
+   "sources": [
+    "CB:skill:stranded-auxiliary-contrast"
+   ],
+   "scripts": [
+    "patterns S01, S02 (surface forms)"
+   ]
+  },
+  {
+   "id": "JR039",
+   "name": "Uniform paragraph length and shape",
+   "category": "rhythm",
+   "sources": [
+    "CB:metric:uniformity-paragraph",
+    "AD:density-paragraphs",
+    "MS:paragraph-shape"
+   ],
+   "scripts": [
+    "measure.py para_len_cv"
+   ]
+  },
+  {
+   "id": "JR040",
+   "name": "Uniform section and list sizes",
+   "category": "rhythm",
+   "sources": [
+    "KJ:second-order-uniformity",
+    "JP:pass1/uniform-section-and-list-sizes"
+   ],
+   "scripts": [
+    "measure.py sent_len_cv (strong)"
+   ]
+  },
+  {
+   "id": "JR041",
+   "name": "Actorless scene (attendance asserted, not remembered)",
+   "category": "content",
+   "sources": [
+    "KJ:actorless-scene"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR042",
+   "name": "Canonical detail (retrieved, not observed)",
+   "category": "content",
+   "sources": [
+    "KJ:canonical-detail"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR043",
+   "name": "Chimera proper noun",
+   "category": "content",
+   "sources": [
+    "KJ:chimera-proper-noun"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR044",
+   "name": "Closed-loop narrative / zero-residue argument",
+   "category": "content",
+   "sources": [
+    "KJ:closed-loop-narrative-economy"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR045",
+   "name": "Component figures that do not sum to reported totals",
+   "category": "content",
+   "sources": [
+    "KH:artifacts/3.10-figures-do-not-sum"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR046",
+   "name": "Confident fabrication (invented specifics and connective tissue)",
+   "category": "content",
+   "sources": [
+    "MS:fabrication"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR047",
+   "name": "Deltas without comparative baselines",
+   "category": "content",
+   "sources": [
+    "KH:artifacts/3.4-unanchored-metric-deltas"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR048",
+   "name": "Diff-anchored writing",
+   "category": "content",
+   "sources": [
+    "CB:skill:diff-anchored-writing"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR049",
+   "name": "False ranges",
+   "category": "content",
+   "sources": [
+    "CB:skill:false-ranges",
+    "JP:pass4/false-ranges",
+    "KJ:c11",
+    "AD:12",
+    "TS:12"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR050",
+   "name": "Future/potential speculation",
+   "category": "content",
+   "sources": [
+    "HD:rule10/future-speculation"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR051",
+   "name": "Hollowing out",
+   "category": "content",
+   "sources": [
+    "MS:hollowing"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR052",
+   "name": "Instrumentless precision",
+   "category": "content",
+   "sources": [
+    "KJ:instrumentless-precision"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR053",
+   "name": "Named-entity vacuum (numerically dense, nominally empty)",
+   "category": "content",
+   "sources": [
+    "KJ:named-entity-vacuum"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR054",
+   "name": "Ontological slop on assumptions and gratuitous universal quantifiers",
+   "category": "content",
+   "sources": [
+    "CB:skill:ontological-slop-universal-quantifiers"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR055",
+   "name": "Portability test (abstract, could fit any essay)",
+   "category": "content",
+   "sources": [
+    "MS:abstraction",
+    "PG:principles/be-concrete-and-specific",
+    "KJ:portability",
+    "PG:principles/portability-test",
+    "KH:skill/prose-4-demand-concrete-facts"
+   ],
+   "scripts": [
+    "diagnose.py layer 4 content questions"
+   ]
+  },
+  {
+   "id": "JR056",
+   "name": "Re-explaining what the reader knows",
+   "category": "content",
+   "sources": [
+    "BL:26"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR057",
+   "name": "Single-use character",
+   "category": "content",
+   "sources": [
+    "KJ:single-use-character"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR058",
+   "name": "Smoothing a useful detail into generic importance",
+   "category": "content",
+   "sources": [
+    "PG:principles/protect-the-specific-fact"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR059",
+   "name": "Speculative gap-filling",
+   "category": "content",
+   "sources": [
+    "CB:skill:speculative-gap-filling"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR060",
+   "name": "Subtext vacuum (making the implicit explicit)",
+   "category": "content",
+   "sources": [
+    "KJ:subtext-vacuum"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR061",
+   "name": "Superficial -ing analysis",
+   "category": "content",
+   "sources": [
+    "CB:skill:superficial-ing-strings",
+    "HD:tells/3-superficial-depth"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR062",
+   "name": "Transformation crutch (unexplained relabeling)",
+   "category": "content",
+   "sources": [
+    "CB:skill:transformation-crutch"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR063",
+   "name": "Treadmill paragraphs (low information)",
+   "category": "content",
+   "sources": [
+    "CB:skill:treadmill-effect",
+    "KJ:treadmill-paragraphs"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR064",
+   "name": "Writing about the document instead of its subject",
+   "category": "content",
+   "sources": [
+    "BL:25"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR065",
+   "name": "\"batteries included\" (dev-blog slogan, judgment)",
+   "category": "inflation",
+   "sources": [
+    "CB:skill:batteries-included"
+   ],
+   "scripts": [
+    "pattern I12"
+   ]
+  },
+  {
+   "id": "JR066",
+   "name": "Aphorism formulas",
+   "category": "inflation",
+   "sources": [
+    "CB:skill:aphorism-formulas"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR067",
+   "name": "Crowd teaser form (invented lagging crowd without \"while\")",
+   "category": "inflation",
+   "sources": [
+    "CB:skill:crowd-teaser"
+   ],
+   "scripts": [
+    "pattern S31"
+   ]
+  },
+  {
+   "id": "JR068",
+   "name": "Novelty claims",
+   "category": "inflation",
+   "sources": [
+    "CB:skill:novelty-coined-claims",
+    "KJ:c12"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR069",
+   "name": "Performed-insight forms left to judgment",
+   "category": "inflation",
+   "sources": [
+    "CB:skill:performed-insight-judgment"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR070",
+   "name": "Promotional prose",
+   "category": "inflation",
+   "sources": [
+    "KJ:c4",
+    "CB:skill:promotional-language"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR071",
+   "name": "Significance / legacy inflation",
+   "category": "inflation",
+   "sources": [
+    "KJ:c1"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR072",
+   "name": "Telling the reader what is significant",
+   "category": "inflation",
+   "sources": [
+    "CB:skill:self-labeling-significance",
+    "PG:principles/show-dont-tell"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR073",
+   "name": "Tradeoff-free promises with \"without losing / without requiring\"",
+   "category": "inflation",
+   "sources": [
+    "CB:skill:tradeoff-free-judgment"
+   ],
+   "scripts": [
+    "pattern I05"
+   ]
+  },
+  {
+   "id": "JR074",
+   "name": "Citation defects",
+   "category": "authority",
+   "sources": [
+    "HD:tells/7-citation-defects",
+    "KJ:citation-integrity"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR075",
+   "name": "Exaggerated source quantity",
+   "category": "authority",
+   "sources": [
+    "HD:tells/5-exaggerated-source-quantity"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR076",
+   "name": "Notability name-dropping",
+   "category": "authority",
+   "sources": [
+    "KJ:c2",
+    "CB:skill:notability-name-dropping",
+    "HD:rule9/media-coverage-lists"
+   ],
+   "scripts": [
+    "pattern A03 (surface forms)"
+   ]
+  },
+  {
+   "id": "JR077",
+   "name": "Vague third-party validation",
+   "category": "authority",
+   "sources": [
+    "CB:skill:vague-third-party-validation"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR078",
+   "name": "Affect vacuum",
+   "category": "voice",
+   "sources": [
+    "KJ:affect-vacuum"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR079",
+   "name": "Bare \"I keep coming back to X\"",
+   "category": "voice",
+   "sources": [
+    "CB:skill:lingering-attention-bare"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR080",
+   "name": "Contractions missing or wrong for the register",
+   "category": "voice",
+   "sources": [
+    "AD:density-contractions",
+    "MS:no-contractions",
+    "KJ:contraction-register-mismatch"
+   ],
+   "scripts": [
+    "guard.py contraction checks"
+   ]
+  },
+  {
+   "id": "JR081",
+   "name": "Emotional flatline (claiming the feeling)",
+   "category": "voice",
+   "sources": [
+    "KJ:c13"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR082",
+   "name": "Fake-casual register",
+   "category": "voice",
+   "sources": [
+    "CB:skill:fake-casual-judgment",
+    "HD:voice/fake-casualness"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR083",
+   "name": "False agency (things doing what people did)",
+   "category": "voice",
+   "sources": [
+    "HP:structures/false-agency",
+    "KH:structures/false-agency",
+    "CB:skill:false-agency"
+   ],
+   "scripts": [
+    "pattern V04 (surface forms)"
+   ]
+  },
+  {
+   "id": "JR084",
+   "name": "Narrated candor",
+   "category": "voice",
+   "sources": [
+    "CB:skill:narrated-candor"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR085",
+   "name": "Narrator from a distance",
+   "category": "voice",
+   "sources": [
+    "HP:structures/narrator-from-a-distance",
+    "KH:structures/narrator-from-a-distance",
+    "KJ:narrator-distance"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR086",
+   "name": "No acknowledgment of uncertainty or mixed feelings",
+   "category": "voice",
+   "sources": [
+    "AD:soul-3",
+    "TS:soul-3"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR087",
+   "name": "No first-person perspective when appropriate",
+   "category": "voice",
+   "sources": [
+    "AD:soul-4",
+    "TS:soul-4"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR088",
+   "name": "No opinions, just neutral reporting",
+   "category": "voice",
+   "sources": [
+    "AD:soul-2",
+    "TS:soul-2"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR089",
+   "name": "Reads like a Wikipedia article or press release",
+   "category": "voice",
+   "sources": [
+    "AD:soul-6",
+    "TS:soul-6"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR090",
+   "name": "Register discontinuity between sections",
+   "category": "voice",
+   "sources": [
+    "KJ:register-discontinuity"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR091",
+   "name": "Self-contained arc on a reply-shaped surface",
+   "category": "voice",
+   "sources": [
+    "KJ:reply-shaped-registers"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR092",
+   "name": "Single-axis humanization (consolidation)",
+   "category": "voice",
+   "sources": [
+    "KJ:single-axis-humanization"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR093",
+   "name": "Soulless, voiceless prose",
+   "category": "voice",
+   "sources": [
+    "AD:soul-5",
+    "TS:soul-5",
+    "JP:pass8/soulless-writing",
+    "KJ:sterile-prose"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR094",
+   "name": "Stance discharged at the hook",
+   "category": "voice",
+   "sources": [
+    "KJ:stance-discharged-at-hook"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR095",
+   "name": "The \"Read It Out Loud\" Test",
+   "category": "voice",
+   "sources": [
+    "JP:skill/read-it-out-loud-test"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR096",
+   "name": "Too balanced",
+   "category": "voice",
+   "sources": [
+    "JP:ai-tells/too-balanced",
+    "JP:ai-tells/balanced-conclusion"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR097",
+   "name": "Too Positive",
+   "category": "voice",
+   "sources": [
+    "JP:ai-tells/too-positive"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR098",
+   "name": "Too Smooth",
+   "category": "voice",
+   "sources": [
+    "JP:ai-tells/too-smooth"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR099",
+   "name": "Abstract nouns dominate over concrete ones",
+   "category": "word-choice",
+   "sources": [
+    "AD:density-abstract"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR100",
+   "name": "Audience-fit domain-term collision (\"proof\" in cryptography writing)",
+   "category": "word-choice",
+   "sources": [
+    "CB:skill:domain-term-collision"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR101",
+   "name": "Fake-strong verbs",
+   "category": "word-choice",
+   "sources": [
+    "PG:patterns/fake-strong-verbs"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR102",
+   "name": "Hyphenated modifier stacking",
+   "category": "word-choice",
+   "sources": [
+    "CB:skill:hyphenated-modifier-stacking"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR103",
+   "name": "Invented labels and undefined compound labels",
+   "category": "word-choice",
+   "sources": [
+    "CB:skill:invented-labels"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR104",
+   "name": "Low vocabulary diversity (moving-average TTR)",
+   "category": "word-choice",
+   "sources": [
+    "CB:metric:low-ttr"
+   ],
+   "scripts": [
+    "measure.py mattr200"
+   ]
+  },
+  {
+   "id": "JR105",
+   "name": "Mannered prose (a figure instead of the claim)",
+   "category": "word-choice",
+   "sources": [
+    "CB:skill:mannered-prose",
+    "KJ:mannered-prose",
+    "KH:structures/metaphors-and-direct-analogies"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR106",
+   "name": "Moral-adjective category errors",
+   "category": "word-choice",
+   "sources": [
+    "CB:skill:moral-adjective-category-errors"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR107",
+   "name": "Synonym cycling (elegant variation)",
+   "category": "word-choice",
+   "sources": [
+    "AD:11",
+    "TS:11",
+    "HD:rule11/elegant-variation",
+    "CB:skill:synonym-cycling",
+    "MS:synonym-cycling",
+    "PG:patterns/synonym-cycling",
+    "JP:pass4/synonym-cycling",
+    "KJ:c10"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR108",
+   "name": "Terminology damage",
+   "category": "word-choice",
+   "sources": [
+    "MS:terminology-damage"
+   ],
+   "scripts": [
+    "guard.py numbers, hedges, negations, names"
+   ]
+  },
+  {
+   "id": "JR109",
+   "name": "Weak verb phrases",
+   "category": "word-choice",
+   "sources": [
+    "PG:principles/make-verbs-do-the-work"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR110",
+   "name": "Excessive hedging and empty qualifiers",
+   "category": "hedging",
+   "sources": [
+    "AD:24",
+    "TS:24",
+    "PG:principles/empty-qualifiers"
+   ],
+   "scripts": [
+    "pattern H01 and guard.py hedge counts"
+   ]
+  },
+  {
+   "id": "JR111",
+   "name": "Meaning drift (dropped hedge, reversed or strengthened claim)",
+   "category": "hedging",
+   "sources": [
+    "MS:meaning-drift"
+   ],
+   "scripts": [
+    "guard.py numbers, hedges, negations, names"
+   ]
+  },
+  {
+   "id": "JR112",
+   "name": "Trust readers (softening, justification, hand-holding)",
+   "category": "hedging",
+   "sources": [
+    "HP:skill/rule-7-trust-readers"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR113",
+   "name": "Consequence-free \"This matters because\"",
+   "category": "filler",
+   "sources": [
+    "CB:skill:consequence-free-explanation"
+   ],
+   "scripts": [
+    "pattern I07"
+   ]
+  },
+  {
+   "id": "JR114",
+   "name": "Context-dependent hollow intensifiers (\"actually\", \"real\")",
+   "category": "filler",
+   "sources": [
+    "CB:skill:hollow-actually-real"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR115",
+   "name": "Formulaic challenges (beyond \"despite challenges ... thrive\")",
+   "category": "filler",
+   "sources": [
+    "CB:skill:formulaic-challenges"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR116",
+   "name": "Padding to hit a length",
+   "category": "filler",
+   "sources": [
+    "HD:rewrite/padding-to-length"
+   ],
+   "scripts": [
+    "guard.py --min-words / --max-words"
+   ]
+  },
+  {
+   "id": "JR117",
+   "name": "Bullet lists of bare noun phrases",
+   "category": "formatting",
+   "sources": [
+    "CB:metric:bullet-np-list"
+   ],
+   "scripts": [
+    "measure.py np_bullet_run"
+   ]
+  },
+  {
+   "id": "JR118",
+   "name": "Bullets where prose belongs",
+   "category": "formatting",
+   "sources": [
+    "KJ:excessive-bullets",
+    "CB:skill:excessive-bullet-lists",
+    "PG:patterns/formatting-slop-bullets-for-prose",
+    "MS:format-follows-content"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR119",
+   "name": "Hard-wrapped prose run (destination-gated)",
+   "category": "formatting",
+   "sources": [
+    "CB:metric:hard-wrap-artifact"
+   ],
+   "scripts": [
+    "pattern F11"
+   ]
+  },
+  {
+   "id": "JR120",
+   "name": "Headers over stub sections",
+   "category": "formatting",
+   "sources": [
+    "CB:skill:excessive-structure",
+    "PG:patterns/formatting-slop-headers-over-tiny-sections",
+    "MS:F6"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR121",
+   "name": "Immaculate typography in casual registers",
+   "category": "formatting",
+   "sources": [
+    "CB:skill:immaculate-typography"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR122",
+   "name": "Inline-header lists (label repeats itself)",
+   "category": "formatting",
+   "sources": [
+    "CB:skill:inline-header-lists"
+   ],
+   "scripts": [
+    "patterns F02, F10"
+   ]
+  },
+  {
+   "id": "JR123",
+   "name": "Skipped heading levels",
+   "category": "formatting",
+   "sources": [
+    "HD:tells/6-skipped-heading-levels"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR124",
+   "name": "Wall-of-text replies (missing line breaks)",
+   "category": "formatting",
+   "sources": [
+    "CB:skill:wall-of-text-replies"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR125",
+   "name": "Anti-em-dash displacement",
+   "category": "punctuation",
+   "sources": [
+    "KJ:anti-em-dash-displacement"
+   ],
+   "scripts": [
+    "pattern P01 and guard.py colon check"
+   ]
+  },
+  {
+   "id": "JR126",
+   "name": "List-label periods",
+   "category": "punctuation",
+   "sources": [
+    "CB:skill:list-label-periods"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR127",
+   "name": "Smart-punctuation co-occurrence signature",
+   "category": "punctuation",
+   "sources": [
+    "CB:metric:smart-punct-signature"
+   ],
+   "scripts": [
+    "pattern P02"
+   ]
+  },
+  {
+   "id": "JR128",
+   "name": "Uniform punctuation density across paragraphs",
+   "category": "punctuation",
+   "sources": [
+    "CB:metric:punct-distribution"
+   ],
+   "scripts": [
+    "measure.py punct_para_cv"
+   ]
+  },
+  {
+   "id": "JR129",
+   "name": "Acknowledgment loops (restating the prompt)",
+   "category": "chat-residue",
+   "sources": [
+    "CB:skill:acknowledgment-loops"
+   ],
+   "scripts": [
+    "pattern C09"
+   ]
+  },
+  {
+   "id": "JR130",
+   "name": "Cold-outreach flattery asks",
+   "category": "chat-residue",
+   "sources": [
+    "CB:skill:cold-outreach-flattery"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR131",
+   "name": "Email: warmup phrases and sign-off sycophancy",
+   "category": "chat-residue",
+   "sources": [
+    "AD:doctype-email"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR132",
+   "name": "Numbered reasoning steps as internal monologue (\"Step 1:\")",
+   "category": "chat-residue",
+   "sources": [
+    "CB:skill:reasoning-step-monologue"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR133",
+   "name": "Recap-flattery opener",
+   "category": "chat-residue",
+   "sources": [
+    "CB:skill:recap-flattery-opener"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR134",
+   "name": "Sourcing apparatus in copy",
+   "category": "chat-residue",
+   "sources": [
+    "KJ:sourcing-apparatus-in-copy"
+   ],
+   "scripts": []
+  },
+  {
+   "id": "JR135",
+   "name": "Framing damage (stripping the diplomacy)",
+   "category": "other",
+   "sources": [
+    "MS:framing-damage"
+   ],
+   "scripts": [
+    "guard.py numbers, hedges, negations, names"
+   ]
+  }
+ ]
+}

@@ -12,6 +12,7 @@ conorbronsdon/avoid-ai-writing `evals/fp-by-rule/2026-11-29/results.json` (탐�
 | 문단별 문장부호 밀도 균일 | 0 | 24 | 1층 machine-only |
 | 문단 사이 리듬 균일 | 0 | 11 | 1층 machine-only |
 | 낱말 다양성 낮음 (MATTR 200) | 0 | 26 | 1층 machine-only. 기계 쪽 26편 중 21편이 기본 모델이라 요즘 모델에는 약함 |
+| 기능어 3-gram 엔트로피 낮음 (0.82 미만, 150단어 이상) | 0 | 6 | 1층 machine-only. 2026-12-04 다시 합치기에서 추가 (처음에는 공식을 못 찾아 뺐으나 detector 코드에 있었다) |
 | 짧은 명사구 글머리표 | 0 | 9 | 1층 machine-only |
 | 군말 (It is important to note that) | 9 | 44 | X01 바로 고침 |
 | 챗봇 흔적 | 0 | 6 | C01 바로 고침 |
@@ -20,7 +21,7 @@ conorbronsdon/avoid-ai-writing `evals/fp-by-rule/2026-11-29/results.json` (탐�
 | 공허한 강조어 (genuinely, truly) | 12 | 13 | 판별력 없음. W04 keep |
 | 확신 부사 (interestingly, importantly) | 5 | 0 | 오히려 사람 쪽. W05 keep |
 | 긴 줄표 | 38 | 8 | 거꾸로: 사람 글에 더 많음. 그래도 글쓴이 규칙(2026-12-03)으로 하나라도 지운다 (P01) |
-| 둥근 따옴표 + 줄표 + 옥스퍼드 쉼표 조합 | 13 | 1 | 사람 쪽. 패턴에서 뺌 |
+| 둥근 따옴표 + 줄표 + 옥스퍼드 쉼표 조합 | 13 | 1 | 사람 쪽. 처음에는 뺐고, 2026-12-04 다시 합치기에서 서식 항목(P02)으로만 넣었다. 받는 곳이 곧은 따옴표를 쓸 때만 바꾸고 AI 신호로 세지 않는다 |
 
 한계: 기계 글 대부분이 2022년 ChatGPT(HC3)와 RAID 라서, 요즘 Claude 의 버릇("isn't just X, it's Y", "load-bearing", "I keep coming back to")은 양쪽 모두 0으로 나온다. 'unobserved'는 '사람 글에 안 걸렸다'는 뜻이지 '판별력이 확인됐다'는 뜻이 아니다. 같은 저장소의 다른 숫자(HAP-E: 모델 문장 길이 cv 0.40~0.44, 사람 0.65)도 저장소가 인용한 것이고 직접 확인하지 않았다.
 
