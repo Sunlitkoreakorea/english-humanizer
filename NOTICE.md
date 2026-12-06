@@ -34,5 +34,15 @@ MIT 라이선스 본문 (12개 공통):
 | 약자 | 자료 |
 |---|---|
 | W | Wikipedia: Signs of AI writing (WikiProject AI Cleanup 안내서) |
-| R | Reinhart 외, PNAS 2025 / van Nuenen, arXiv 2026 (자세한 내용은 `references/research-basis.md`) |
+| R | Reinhart 외, PNAS 2025 / van Nuenen, arXiv 2026 / Isley, Gaebler, Goel, arXiv 2026 (자세한 내용은 `references/research-basis.md`) |
 | U | 글쓴이 본인 규칙 (doc-review-cycle `style_check.py` 의 EN_RULES) |
+| GR | Graphite, "AI Tells" 와 Opus 5.5, Gemini 4 Argon 갱신 (2026) |
+| LI | Liao 외 2026, Defensive Writing in GPT Models (arXiv 2610.11355) |
+| CH | Chang 2026, over-defensive writing harness (arXiv 2610.36717) |
+| CZ | smixs, Claudisms 2026 field guide |
+| SL | Robitza, slhck.info (2026-06-22) |
+| TY | Tracy Sheen, AI writing tells 2026 (2026-11-22) |
+| CY | Cherryleaf, AI writing indicators (2026-02-13) |
+| UG | 글쓴이의 GPTZero 보고서 (2026-12-06). 문장은 옮기지 않음 |
+
+2026 출처는 인용만 했고 글을 옮기지 않았다. 주소와 쓴 곳은 `references/research-basis.md` 5절에 있다. 패턴은 `scripts/catalog_2026.py`.

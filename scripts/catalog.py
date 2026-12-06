@@ -481,6 +481,34 @@ def _apply_full_merge():
 
 _apply_full_merge()
 
+
+def _apply_2026():
+    """2026-12-06 갱신: catalog_2026.py (2026년 출처: Graphite, Wikipedia, Liao, Chang 등). 적용 방식은 catalog_full 과 같다."""
+    from catalog_2026 import DEMOTE, NEW, RETUNE, WIDEN
+    by = {p["id"]: p for p in PATTERNS}
+    for pid, md, mp, why in RETUNE:          # 사람 글 오탐 때문에 기준을 올린 패턴
+        by[pid]["min_doc"], by[pid]["min_para"] = md, mp
+        by[pid]["evidence"] = (by[pid]["evidence"] + "; " if by[pid]["evidence"] != "observed" else "") + why
+    for pid, branch, to in DEMOTE:          # 사람 글에 흔한 갈래를 fix 패턴에서 빼서 몰림 패턴(to)으로 옮긴다
+        p = by[pid]
+        assert p["regex"].count(branch) == 1, (pid, branch)
+        if ("|" + branch) in p["regex"]:
+            p["regex"] = p["regex"].replace("|" + branch, "", 1)
+        else:
+            p["regex"] = p["regex"].replace(branch + "|", "", 1)
+        if "(some branches -> %s)" % to not in p["src"]:
+            p["src"] = p["src"].rstrip() + " (some branches -> %s)" % to
+    for pid, extra, src in WIDEN:
+        p = by[pid]
+        p["regex"] = "(?:%s)|(?:%s)" % (_bare(p["regex"]), extra)
+        p["src"] = p["src"] + " " + src + "(26)"
+    for q in NEW:
+        last = max(i for i, p in enumerate(PATTERNS) if p["group"] == q["group"])
+        PATTERNS.insert(last + 1, q)
+
+
+_apply_2026()
+
 # 정규식으로는 못 찾고 읽어야 아는 것. 진단 뒤에 이 목록으로 한 번 훑는다.
 JUDGMENT = [
     ("J01", "Synonym cycling", "The same thing gets a new name each time (the city, the metropolis, the urban center). Pick one name.",
@@ -517,6 +545,15 @@ JUDGMENT = [
     ("J21", "Over-correction", "After editing, prose that is flat, voiceless and evenly paced (scrubbed slop). Restore the writer's quirks.",
      "MS KJ CB"),
     ("J22", "Register drift", "One section casual, the next formal. Keep the writer's register throughout.", "KJ"),
+    # 2026-12-06: GPTZero 가 글쓴이 보고서에서 짚은 네 가지와 2026년 자료
+    ("J23", "Every claim qualified", "Most claims carry a condition, doubt or 'should be treated as' disclaimer the "
+     "data do not call for. Keep real limits, once.", "UG LI CH W GR"),
+    ("J24", "Number then its gloss", "Each number is followed by a sentence saying what it means. Join them or trust "
+     "the reader.", "UG CY TY"),
+    ("J25", "A remedy for every limitation", "Limits listed evenly, each with 'a larger sample would' or 'future work "
+     "could'. Keep the ones that matter, most important first.", "UG W CH"),
+    ("J26", "No rough edges", "No aside, contraction, question, fragment or writer-only detail anywhere. Ask for a real "
+     "detail; never add errors.", "UG GR R CY"),
 ]
 
 # J 점검표는 먼저 훑는 짧은 목록이다. 원본 규칙 226개 전체는 references/judgment-rules.md (JR 번호) 에 있고,
@@ -533,6 +570,8 @@ J_TO_RULES = {
     "J17": ["Bullets where prose belongs", "Headers over stub sections", "De-bulleted list"],
     "J18": ["Deltas without comparative baselines"], "J19": ["Component figures that do not sum"],
     "J20": ["Citation defects"], "J21": ["Scrubbed slop"], "J22": ["Register discontinuity"],
+    "J23": ["Ungrounded qualification", "Corrective disclaimer"], "J24": ["Number followed by its own gloss"],
+    "J25": ["Limitations listed evenly"], "J26": ["No rough edges"],
 }
 
 
@@ -602,7 +641,7 @@ def dump():
             p["id"], p["name"].replace("|", "/"), p["sev"], act[p["action"]], crit, fix.replace("|", "/"), p["evidence"], p["src"]))
     links = judgment_links()
     lines += ["", "## J 읽어야 아는 것 (정규식 없음, 먼저 훑는 요약)", "",
-              "진단 스크립트가 못 찾는다. 아래 22개는 자주 나오는 것만 줄인 요약이다. 원본 규칙 전체(JR 번호)는 "
+              "진단 스크립트가 못 찾는다. 아래 %d개는 자주 나오는 것만 줄인 요약이다. 원본 규칙 전체(JR 번호)는 " % len(JUDGMENT) +
               "`references/judgment-rules.md`에 있고, 진단 뒤에 그 파일을 처음부터 끝까지 읽는다.", "",
               "| 번호 | 이름 | 확인 방법 | 전체 규칙 | 출처 |", "|---|---|---|---|---|"]
     for jid, name, test, src in JUDGMENT:

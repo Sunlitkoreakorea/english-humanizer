@@ -55,7 +55,7 @@ check("catalog: no duplicate ids, all compile", not dup and not bad, "%s %s" % (
 pj = json.load(open(os.path.join(SK, "references", "patterns.json"), encoding="utf-8"))
 check("patterns.json matches catalog.py (run catalog.py --dump)",
       [(p["id"], p["regex"]) for p in pj] == [(p["id"], p["regex"]) for p in catalog.PATTERNS])
-check("catalog size about 123 (full re-merge 2026-12-04)", 115 <= len(catalog.PATTERNS) <= 135, str(len(catalog.PATTERNS)))
+check("catalog size about 129 (2026-12-06 update)", 125 <= len(catalog.PATTERNS) <= 140, str(len(catalog.PATTERNS)))
 from source_regex import OWN, UNION  # noqa: E402
 check("source_regex: every UNION target is a catalog pattern", all(t in CAT for t, _, _ in UNION),
       str([t for t, _, _ in UNION if t not in CAT]))
@@ -66,7 +66,7 @@ for _, _, rx in UNION + [(None, None, v) for v in OWN.values()]:
     except re.error:
         okr = False
 check("source_regex: all branches compile", okr)
-# 읽어야 아는 규칙: 원본의 판단 항목이 모두 judgment-rules 에 있고, J 요약표의 22개가 모두 규칙으로 이어짐
+# 읽어야 아는 규칙: 원본의 판단 항목이 모두 judgment-rules 에 있고, J 요약표의 항목이 모두 규칙으로 이어짐
 JR = json.load(open(os.path.join(SK, "references", "judgment-rules.json"), encoding="utf-8"))["rules"]
 check("judgment-rules: 100+ rules, ids unique", len(JR) >= 100 and len({r["id"] for r in JR}) == len(JR), str(len(JR)))
 MM = json.load(open(os.path.join(SK, "references", "merge-map.json"), encoding="utf-8"))
@@ -76,7 +76,7 @@ check("merge map: no item partly merged or missing", all(r["status"] in ("patter
 check("merge map: every judgment item points to a rule", all(r["where"] in jr_ids for r in MM if r["status"] == "rule"))
 check("merge map: excluded items give a reason", all(r["note"] for r in MM if r["status"] == "excluded"))
 links = catalog.judgment_links()
-check("J summary: all 22 checks lead to full rules", len(links) == 22 and all(links.values()),
+check("J summary: all %d checks lead to full rules" % len(catalog.JUDGMENT), len(links) == len(catalog.JUDGMENT) >= 26 and all(links.values()),
       str([k for k, v in links.items() if not v]))
 md = open(os.path.join(SK, "references", "judgment-rules.md"), encoding="utf-8").read()
 check("judgment-rules.md lists every rule", all("%s " % r["id"] in md for r in JR))
@@ -342,6 +342,106 @@ check("diagnose: watch-list cluster shown", "[Cluster]" in out)
 rc, out = quiet(diagnose.main, [os.path.join(HERE, "ai_sample_fixed.md")])
 check("diagnose: fixed sample needs nothing", "nothing to fix" in out or "light" in out, out[-300:])
 check("user rules layer loads", diagnose.load_user_rules() is not None)
+
+# ---------------------------------------------------------------- 12. 2026-12-06 갱신 (GPTZero 이유 네 가지 + 2026 자료)
+POS26 = [
+    ("H04", "These results do not establish that sleep causes better grades."),
+    ("H04", "The ratio should be read as a rough guide rather than a rule."),
+    ("H04", "This should not be confused with recall."),
+    ("H04", "We do not claim the effect is causal."),
+    ("H04", "A high score is not evidence that the model understands."),
+    ("H05", "Noise was a possible source of error."),
+    ("H05", "We cannot rule out a seasonal effect."),
+    ("H05", "A field test would also need to include rain."),
+    ("H05", "Because we sampled only one school, the picture is partial."),
+    ("H05", "The findings may not generalize to adults."),
+    ("S47", "The accuracy of 92% indicates that most labels were right."),
+    ("S47", "Trial 12 illustrates the problem."),
+    ("S47", "Error fell by 14%. This means fewer retakes."),
+    ("S47", "Speed rose 20%, which suggests the cache worked."),
+    ("S48", "Future work could test older readers."),
+    ("S48", "A larger sample would help."),
+    ("S48", "This could be addressed by adding a second camera."),
+    ("S48", "To address this, we added a filter."),
+    ("S48", "We mitigated this by averaging three runs."),
+    ("S49", "It is not only fast but also cheap."),
+    ("S49", "The goal was not profit, but trust."),
+    ("I16", "It scales without requiring new hardware."),
+    ("I07", "The difference matters because cost drives choice."),
+    ("I07", "This distinction matters."),
+    ("S01", "It is more than a tool, it is a habit."),
+    ("S06", "The project is not just about code."),
+    ("S06", "It does not replace the teacher. Instead, it frees time."),
+    ("R04", "Taken together, the data agree."),
+    ("I06", "It is worth stating plainly that the plan failed."),
+    ("I06", "Honest caveat: the sample is small."),
+]
+for pid, t in POS26:
+    check("2026 catches %s: %s" % (pid, t[:40]), hits(pid, t), t)
+NEG26 = [
+    ("H04", "The data establish a clear trend."),
+    ("H04", "Treat the oven with care."),
+    ("H05", "We need to leave by noon."),
+    ("H05", "The source of the river is in the hills."),
+    ("S47", "We tested 40 students in May."),
+    ("S47", "Figure 3 shows the setup."),
+    ("S48", "Future plans include a trip."),
+    ("S48", "We addressed the letter to the principal."),
+    ("I16", "He left without saying goodbye."),
+    ("I07", "It matters to me."),
+    ("I06", "To be honest, I was late."),
+]
+for pid, t in NEG26:
+    check("2026 no false hit %s: %s" % (pid, t[:40]), not hits(pid, t), t)
+# 사람 글에 흔한 상관 대조(not only X but, not X, but)는 S01/S04 에서 빠져 S49(keep)로 감
+for t in ("It is not only fast but also cheap.", "The goal was not profit, but trust.", "It is not just big but loud."):
+    check("correlative no longer S01/S04 fix: %s" % t[:30], not hits("S01", t) and not hits("S04", t), t)
+check("S49 one hit is only a note", diagnose.decide(CAT["S49"], {"count": 1, "max_para": 1, "hits": []}) in ("note", "none"))
+check("S49 is keep 4/3", CAT["S49"]["action"] == "keep" and (CAT["S49"]["min_doc"], CAT["S49"]["min_para"]) == (4, 3))
+check("S01 still fixes the reveal", hits("S01", "This isn't a tooling problem. It's a trust problem."))
+check("R04 retuned to 4/3", (CAT["R04"]["min_doc"], CAT["R04"]["min_para"]) == (4, 3))
+for pid in ("H04", "H05", "S47", "S48", "I16"):
+    check("2026 %s is density, not fix" % pid, CAT[pid]["action"] == "density" and CAT[pid]["min_doc"] >= 2)
+    check("2026 %s one hit is only a note" % pid,
+          diagnose.decide(CAT[pid], {"count": 1, "max_para": 1, "hits": []}) in ("note", "none"))
+
+# 1층 새 지표: 조건 붙은 문장 비율, 거친 곳, 8~20 단어 문장 몰림
+hedged = " ".join("Result %d may not hold outside the lab because we tested only one batch of samples." % i
+                  for i in range(12)) + "\n"
+Mq = measure.measure_blocks(read_blocks(tmpfile(hedged, "q26.md")))
+check("qualified_sent_pct counted", Mq["qualified_sent_pct"] > 90, str(Mq["qualified_sent_pct"]))
+check("qualified_sent_pct hint in report", "qualified_sent_pct" in {f["metric"] for f in measure.judge(Mq, "report")[0]})
+check("band_8_20_pct hint on same-length sentences", "band_8_20_pct" in {f["metric"] for f in measure.judge(Mq, "report")[0]})
+smooth = " ".join("The team reviewed the plan carefully and agreed on the next clear step for the project."
+                  for _ in range(16)) + "\n"
+Ms = measure.measure_blocks(read_blocks(tmpfile(smooth, "s26.md")))
+check("rough_edges hint on smooth essay", "rough_edges_1000" in {f["metric"] for f in measure.judge(Ms, "essay")[0]},
+      str(Ms["rough_edges_1000"]))
+check("rough_edges not judged in papers", "rough_edges_1000" not in {f["metric"] for f in measure.judge(Ms, "paper")[0]})
+rough = ("I didn't plan it. Honestly? We got lucky (the bus was late). It's odd; I still think about it. "
+         "My favourite part was the rain. Wow! ") * 6 + "\n"
+Mr = measure.measure_blocks(read_blocks(tmpfile(rough, "r26.md")))
+check("rough text has many rough edges", Mr["rough_edges_1000"] >= 10, str(Mr["rough_edges_1000"]))
+
+# 낱말 목록: 2026 항목은 근거가 있고, weak 에서 올린 8개는 conditional
+new26 = [e for e in lex if e.get("added") == "2026-12-06"]
+check("lexicon: 30 entries added on 2026-12-06", len(new26) == 30, str(len(new26)))
+check("lexicon: every 2026 entry has evidence", all(e.get("evidence") for e in new26))
+up = {e["id"]: e for e in lex if e.get("updated") == "2026-12-06"}
+check("lexicon: 8 entries raised to conditional with evidence",
+      len(up) == 8 and all(e["tier"] == "conditional" and e.get("evidence") for e in up.values()), str(sorted(up)))
+blocks = read_blocks(tmpfile("The method is deliberate. Looking at what comes next, it adds another layer.\n", "lx26.md"))
+lh26 = diagnose.lexical_hits(blocks, LEX, "essay")
+check("lexicon: 2026 words found (deliberate, what comes next)",
+      any(k.startswith("L-deliberate") for k in lh26) and any(k.startswith("L-what-comes-next") for k in lh26), str(sorted(lh26)))
+
+# 읽어야 아는 규칙: JR136~JR145
+jr26 = [r for r in JR if r.get("category") == "update-2026"]
+check("judgment-rules: JR136-JR145 present", [r["id"] for r in jr26] == ["JR%d" % i for i in range(136, 146)],
+      str([r["id"] for r in jr26]))
+check("judgment-rules.md has the 2026 section", "## 2026 갱신 (2026-12-06)" in md)
+rc, out = quiet(diagnose.main, [os.path.join(HERE, "ai_sample.md")])
+check("diagnose 'Next:' gives the real rule count", ("%d rules" % len(JR)) in out, out[-300:])
 
 # ---------------------------------------------------------------- 결과
 fails = [r for r in RESULTS if not r[1]]

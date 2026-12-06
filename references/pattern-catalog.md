@@ -12,12 +12,12 @@
 
 | 번호 | 이름 | 심각도 | 처리 | 기준 | 고치는 방법 | 근거 | 출처 |
 |---|---|---|---|---|---|---|---|
-| S01 | "Not just X, it's Y" reveal | S1 | 바로 고침 | 1 | State Y directly. Drop the X you set up only to knock down. e.g. It isn't just a tool, it's a way of thinking. → The tool changed how we plan the week. 주의: Don't swap it for another frame ("rather than", a colon reveal) | named by 11 of 12 sources; fp unobserved | BL:1 AD:9 TS:9 HP KH KJ MS:S1 PG HD:4 JP CB W JP:pass4/negative-parallelisms(u) |
+| S01 | "Not just X, it's Y" reveal | S1 | 바로 고침 | 1 | State Y directly. Drop the X you set up only to knock down. e.g. It isn't just a tool, it's a way of thinking. → The tool changed how we plan the week. 주의: Don't swap it for another frame ("rather than", a colon reveal) | named by 11 of 12 sources; fp unobserved | BL:1 AD:9 TS:9 HP KH KJ MS:S1 PG HD:4 JP CB W JP:pass4/negative-parallelisms(u) (some branches -> S49) GR(26) |
 | S02 | "Isn't X. It's Y" plain contrast | S2 | 몰리면 고침 | 문서 2 | Keep one only if the contrast is real and someone actually holds X. Otherwise say Y | CB reports it only when a second frame is present | CB KJ MS:S1 HP KH |
 | S03 | "not only X but (also) Y" | S3 | 몰리면 고침 | 문서 2 | Normal English once. When it repeats, write "X and Y" | the writer's own rule (style_check not_only, LOW) | AD:9 MS:S1 U |
-| S04 | "The problem isn't X" / "It's not about X, it's about Y" | S2 | 바로 고침 | 1 | Name the real problem in the first sentence. e.g. The problem isn't the budget. It's trust. → The team doesn't trust the forecast. | observed | MS:S1 HP KH KJ HD:rule4/negative-parallelism(u) HP:structures/binary-contrasts(u) KH:structures/binary-contrasts(u) KJ:binary-contrast(u) MS:S1(u) |
+| S04 | "The problem isn't X" / "It's not about X, it's about Y" | S2 | 바로 고침 | 1 | Name the real problem in the first sentence. e.g. The problem isn't the budget. It's trust. → The team doesn't trust the forecast. | observed | MS:S1 HP KH KJ HD:rule4/negative-parallelism(u) HP:structures/binary-contrasts(u) KH:structures/binary-contrasts(u) KJ:binary-contrast(u) MS:S1(u) (some branches -> S49) |
 | S05 | "Not because X. Because Y" | S1 | 바로 고침 | 1 | Give the reason once | observed | KJ MS:S1 HP |
-| S06 | Minimizer contrast ("rather than merely", "isn't simply") | S2 | 몰리면 고침 | 문서 2 | Drop the minimizer and the strawman | observed | CB |
+| S06 | Minimizer contrast ("rather than merely", "isn't simply") | S2 | 몰리면 고침 | 문서 2 | Drop the minimizer and the strawman | observed | CB GR W(26) |
 | S07 | Negation chain ("No X. No Y. No Z.") | S1 | 바로 고침 | 1 | Say what it does have. One plain sentence. e.g. No setup. No config. No waiting. → It runs as soon as you install it. | fp unobserved | CB HP KH MS PG |
 | S08 | Negative listing ("Not a X. Not a Y.", "Not always. Not perfectly.") | S1 | 바로 고침 | 1 | Say what it is, or give the one real limit | observed | KJ HP KH PG HD:rule4/negative-parallelism(u) HP:structures/hedging-as-reassurance(u) HP:structures/negative-listing(u) KH:structures/hedging-as-reassurance(u) KH:structures/negative-listing(u) |
 | S09 | Tailing negation (", no guessing.") | S2 | 몰리면 고침 | 문서 2 | Fold into the sentence or cut | observed | KJ AD:9 BL:1 AD:9(u) BL:1(u) TS:9(u) |
@@ -58,6 +58,9 @@
 | S44 | Sentences opening with a Wh- word (What, When, Where, Which, Who, Why, How) | S3 | 심하게 몰릴 때만 | 문서 4, 문단 3 | Restructure the pile-up of Wh- openers. Real questions stay. e.g. What makes this hard is the timing. → The timing makes this hard. | HP: restructure any; shown only when 4+ per text (3 in a paragraph) since questions are normal | HP KH |
 | S45 | Paragraph opening with "So" | S3 | 몰리면 고침 | 문서 2 | Start with the point instead of "So". e.g. So we tried again. → We tried again. | observed | HP KH |
 | S46 | Loose contrast frame ("goes beyond", "less X, more Y", "more than just") | S3 | 몰리면 고침 | 문서 2 | State what it is. KJ allows at most one contrast frame per piece. e.g. This goes beyond a simple fix. → This fixes the root cause. | observed | KJ HD |
+| S47 | Number followed by its own gloss ("The coverage of 61% describes how often...", "... This means") | S3 | 몰리면 고침 | 문서 3, 문단 2 | Give the number and its consequence in one sentence, or trust the reader. Keep a gloss only where the reader could not work it out. Leave figure and table call-outs alone. e.g. Recall rose to 0.84. This means the model missed fewer cases. → Recall rose to 0.84, so the model missed 30 fewer pedestrians. | UG (GPTZero reason); CY 'This means' tick; TY 'This shows/This means' openers. Not measured: human results sections also gloss, so only when 3+ per text (2 in a paragraph) | UG CY TY |
+| S48 | Limitation paired with a remedy ("a larger sample would...", "future work could...") | S3 | 몰리면 고침 | 문서 3, 문단 2 | List only the limits that change how to read the result, most important first. Drop the stock remedy unless the writer plans it or it is not obvious. e.g. The sample is small; a larger sample would make the estimate more stable. Weather was dry; future work could test rain. → We tested 40 dry-weather frames. Rain is untested. | UG (GPTZero reason); W 'outline-like conclusions about challenges and future prospects'; CH: GPT-6.1 added 4.7 defensive propositions per 1,000 words vs 0.7 in the source drafts. Human limitation sections pair too, so only when 3+ per text (2 in a paragraph) | UG W CH:D2,D5 |
+| S49 | Correlative contrast ("not only X but also Y", "not X, but Y") | S3 | 심하게 몰릴 때만 | 문서 4, 문단 3 | One of these is normal English. When they pile up, state the point directly. e.g. The tool not only saves time but also cuts cost, and it is not a toy, but a real product. → The tool saves time and cuts cost. People use it at work. | W 3.3.1-3.3.2 lists them as negative parallelisms; TY cites a Washington Post count of 'not just X, but Y' in 6% of ChatGPT chats. Moved from S01 (fix) on 2026-12-06: 8 of 10 human essays and 5 of 118 human abstracts used one | JP:pass4(u) W TY |
 
 ## R Rhythm
 
@@ -66,7 +69,7 @@
 | R01 | Dramatic fragment ("Period.", "Full stop.", "That's it. That's the whole thing.") | S1 | 바로 고침 | 1 | Join it to the sentence before or cut it | observed | MS:S11 BL:2 HP KH KJ PG |
 | R02 | Staccato run (three very short sentences in a row) | S2 | 바로 고침 | 1 | Join into one sentence. e.g. Fast. Cheap. Reliable. → It is fast and cheap, and it is reliable. 주의: Don't replace it with an "X, Y, and Z" triad | observed | HP KH MS:R2 BL:2 PG HP:structures/dramatic-fragmentation(u) KH:structures/dramatic-fragmentation(u) PG:patterns/dramatic-fragmentation(u) |
 | R03 | "X, Y, and Z" triads | S3 | 몰리면 고침 | 문서 4, 문단 2 | Keep the item that matters, or use two | observed | BL:6 AD:10 HP KH MS:F3 JP HD:5 CB |
-| R04 | Sentence-initial transitions (Moreover, Furthermore, Additionally) | S2 | 몰리면 고침 | 문서 3, 문단 2 | Delete when the next sentence follows anyway; use "so" or "because" when it is a reason | transition fp 23/29: no separation alone; flag only pile-ups | CB JP KH MS:W3 U |
+| R04 | Sentence-initial transitions (Moreover, Furthermore, Additionally) | S2 | 몰리면 고침 | 문서 4, 문단 3 | Delete when the next sentence follows anyway; use "so" or "because" when it is a reason | transition fp 23/29: no separation alone; flag only pile-ups; W (2026): transition words in isolation are 'not a strong tell'. At 3/2 the pattern marked 12 of 39 human medical discussions and 7 of 118 abstracts; at 4/3, 6 and 1. The AI sample is still caught | CB JP KH MS:W3 U GR(26) |
 | R05 | Contrastive tails ("rather than", "instead of") piling up | S3 | 몰리면 고침 | 문서 4, 문단 2 | Say what it is; drop most of the contrasts | observed | MS:D1 |
 
 ## W Word choice
@@ -95,8 +98,8 @@
 | I03 | Brochure language ("nestled in", "in the heart of", "breathtaking") | S2 | 바로 고침 | 1 | Describe one concrete thing instead | observed | AD:4 TS:4 BL:16 HD:7 JP KJ:c4 W |
 | I04 | Promotional adjective stack ("powerful and intuitive") | S2 | 바로 고침 | 1 | Keep one adjective, or show the feature | observed | MS:F4 KH |
 | I05 | Tradeoff-free promise ("without sacrificing quality") | S2 | 바로 고침 | 1 | Name the real cost or cut the promise | observed | CB |
-| I06 | Weight assignment ("Let that sink in", "Read that again", "That's not nothing") | S1 | 바로 고침 | 1 | Cut it; the reader decides what matters | KJ's wider list ("you already know", "do the work") left out: ordinary English | KJ CB PG |
-| I07 | "This matters" / "Why X matters" | S2 | 몰리면 고침 | 문서 2 | Show the consequence instead of announcing importance | observed | KJ CB PG HP KH |
+| I06 | Weight assignment ("Let that sink in", "Read that again", "That's not nothing") | S1 | 바로 고침 | 1 | Cut it; the reader decides what matters | KJ's wider list ("you already know", "do the work") left out: ordinary English | KJ CB PG CZ SL(26) |
+| I07 | "This matters" / "Why X matters" | S2 | 몰리면 고침 | 문서 2 | Show the consequence instead of announcing importance | observed | KJ CB PG HP KH GR(26) |
 | I08 | Performed insight ("sit with that", "the real story here is") | S2 | 바로 고침 | 1 | State the insight | observed | CB CB(+) |
 | I09 | Social call-to-action closer ("This one's worth your time", "Thoughts?") | S1 | 바로 고침 | 1 | End on the content | observed | CB |
 | I10 | Vague declarative ("The implications are significant", "The results speak for themselves") | S1 | 바로 고침 | 1 | Say what the implication or result is 주의: Do not invent the missing fact. If the sentence only works with a detail you don't have, ask | observed | MS:S14 HP KH |
@@ -105,6 +108,7 @@
 | I13 | "Poised to" future hype | S2 | 바로 고침 | 1 | State what is planned and when | observed | CB KJ KH |
 | I14 | Vague association ("associated with", "in connection with") | S2 | 질문 | 1 | Name the relationship (founded, conducts, was part of). If the writer does not know it, keep the vague wording (제외 장르: report, paper, docs) | BL. Science and reports use 'associated with' for correlation, so formal genres are exempt | BL:14 BL:14(u) |
 | I15 | Vague benefit with no number ("reduced friction", "improved efficiency") | S3 | 몰리면 고침 | 문서 2 | Give the measured change (load time, minutes, error rate) or cut (제외 장르: report, paper, docs) | observed | KH |
+| I16 | Trade-off denial ("without sacrificing", "without losing", "without requiring") | S3 | 몰리면 고침 | 문서 2 | Say what the cost is, or cut the claim. e.g. The tool runs fast without sacrificing detail. → The tool runs fast; small text gets blurry. | GR: 'without requiring' 70x (GPT-6 Astra), 'without losing' 5-22x, 'without sacrificing' 4-8x, 'without compromising' 2.6-5x | GR |
 
 ## H Hedging
 
@@ -113,6 +117,8 @@
 | H01 | Stacked hedges ("could potentially", "may possibly") | S1 | 바로 고침 | 1 | Keep exactly one hedge. e.g. This could potentially reduce costs. → This could reduce costs. 주의: Keep one hedge. Deleting both makes the claim stronger, and guard.py will fail | hedge-stack fp 3/4 | BL:9 CB MS:S15 KJ JP AD:24 KJ:excessive-hedging(u) |
 | H02 | Parenthetical hedge ("(and increasingly, ...)", "(or more precisely ...)") | S2 | 몰리면 고침 | 문서 2 | Fold into the sentence or cut | observed | CB CB(+) |
 | H03 | Same approximator on every number (about, roughly, around) | S3 | 몰리면 고침 | 문서 4 | Use exact numbers where you have them; leave one approximator where it is true 주의: Never replace an approximate number with an exact one you don't have | observed | KJ |
+| H04 | Corrective disclaimer ("should be treated as X rather than Y", "does not establish") | S2 | 몰리면 고침 | 문서 2, 문단 2 | Cut the disclaimer if the evidence never suggested the stronger claim. If a limit is real, state the scope once, as a plain fact ("We tested two rooms."), not as a warning about how to read the result. e.g. The survey does not establish that the policy caused the drop. The figure should be treated as an estimate rather than a measurement. → The survey shows the drop, not its cause. The figure is an estimate. | W: these phrasings were rare before mid-2026 (around GPT-5.6); GR: GPT-6 Astra 'does not establish' 275x vs Opus 5.5, corrective framing 12x human; LI: GPT-5.4+ add not-shown statements, Claude near 0 | W GR LI CH:D1 |
+| H05 | Defensive scope and doubt qualifiers ("a possible source of", "would also need to") | S3 | 몰리면 고침 | 문서 4, 문단 3 | Keep a qualifier only where the data really are uncertain. Say the limit once where it applies; do not attach a condition to every claim. e.g. Because we tested only one site, the result may not hold elsewhere, and weather was a possible source of error. → We tested one site, in dry weather. | LI: GPT-6 Astra adds ungrounded qualifications to 40-60%+ of result paragraphs, authors' originals 0-0.38 per 100 words; human papers hedge too, so only when 4+ per text (3 in a paragraph) | LI CH:D2-D4 UG |
 
 ## A Authority
 
@@ -188,7 +194,7 @@
 
 ## J 읽어야 아는 것 (정규식 없음, 먼저 훑는 요약)
 
-진단 스크립트가 못 찾는다. 아래 22개는 자주 나오는 것만 줄인 요약이다. 원본 규칙 전체(JR 번호)는 `references/judgment-rules.md`에 있고, 진단 뒤에 그 파일을 처음부터 끝까지 읽는다.
+진단 스크립트가 못 찾는다. 아래 26개는 자주 나오는 것만 줄인 요약이다. 원본 규칙 전체(JR 번호)는 `references/judgment-rules.md`에 있고, 진단 뒤에 그 파일을 처음부터 끝까지 읽는다.
 
 | 번호 | 이름 | 확인 방법 | 전체 규칙 | 출처 |
 |---|---|---|---|---|
@@ -214,3 +220,7 @@
 | J20 | Citation integrity | Links that don't resolve, invalid DOIs, a pile of sources for one plain claim. | JR074 | HD KJ |
 | J21 | Over-correction | After editing, prose that is flat, voiceless and evenly paced (scrubbed slop). Restore the writer's quirks. | JR035 | MS KJ CB |
 | J22 | Register drift | One section casual, the next formal. Keep the writer's register throughout. | JR090 | KJ |
+| J23 | Every claim qualified | Most claims carry a condition, doubt or 'should be treated as' disclaimer the data do not call for. Keep real limits, once. | JR136, JR137 | UG LI CH W GR |
+| J24 | Number then its gloss | Each number is followed by a sentence saying what it means. Join them or trust the reader. | JR138 | UG CY TY |
+| J25 | A remedy for every limitation | Limits listed evenly, each with 'a larger sample would' or 'future work could'. Keep the ones that matter, most important first. | JR139 | UG W CH |
+| J26 | No rough edges | No aside, contraction, question, fragment or writer-only detail anywhere. Ask for a real detail; never add errors. | JR140 | UG GR R CY |

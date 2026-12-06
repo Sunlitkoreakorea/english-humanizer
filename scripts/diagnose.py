@@ -292,8 +292,13 @@ def main(argv=None):
                  len([f for f in flags if f.get("strength") != "hint"]), len({h["name"] for h in user_hits}))
     print("\n" + "=" * 64)
     print("Suggested amount of work: " + hint)
-    print("Next: read references/judgment-rules.md from start to end (135 rules no regex can find; "
-          "rules with a 'Scripts' line are partly measured above, the rest only reading finds).")
+    try:
+        with open(os.path.join(os.path.dirname(CATALOG), "judgment-rules.json"), encoding="utf-8") as f:
+            n_rules = len(json.load(f)["rules"])
+    except (OSError, ValueError, KeyError):
+        n_rules = "all"
+    print("Next: read references/judgment-rules.md from start to end (%s rules no regex can find; "
+          "rules with a 'Scripts' line are partly measured above, the rest only reading finds)." % n_rules)
     if a.json:
         out = {"file": a.file, "genre": a.genre, "metrics": M, "flags": flags, "route": hint,
                "patterns": {pid: {k: v for k, v in c.items()} for pid, c in counts.items()},

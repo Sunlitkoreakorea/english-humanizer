@@ -40,3 +40,37 @@ blader, adelaidasofia, tseltze, haidrrrry 가 이 안내서를 바탕으로 했�
 
 - 고치는 사람이 Claude 면 고친 글이 다시 Claude 쪽으로 흐른다. 한국어 시험에서 단어만 바꾼 경우 분류기 확률이 거의 그대로였다 (0.94 → 0.84). 문장을 다시 쓰고 사실을 살려야 움직였다 (0.53).
 - 한 가지 신호로 판단하지 않는다. 여러 층에서 겹칠 때 고친다.
+
+## 5. 2026 자료 (2026-12-06 갱신)
+
+글쓴이가 GPTZero 에서 받은 이유 네 가지(모든 주장에 조건, 숫자 뒤 해석 문장, 한계마다 대처법, 거친 곳 없음)를 계기로 2026년 자료를 다시 찾았다. 아래 숫자는 각 자료가 밝힌 것이고 직접 재지 않았다. Graphite 의 배수는 따로 적지 않으면 ChatGPT 이전 사람 웹 글과 비교한 값이다.
+
+| 약자 | 자료 | 이 스킬에서 쓴 곳 |
+|---|---|---|
+| GR | Graphite, "AI Tells" (2026-09-16), https://graphite.io/research/ai-tells ; "Opus 5.5 update" (2026-10-01), https://graphite.io/research/ai-tells-opus-5-5-update ; "Gemini 4 Argon update" (2026-10-21), https://graphite.io/research/ai-tells-gemini-4-argon-update | 모델별 버릇("matters because", "does not establish", "without requiring", "together these", "looking ahead"). I07, S01, S06, R04 넓힘, H04, I16, 낱말 30개, JR143~JR145 |
+| W | Wikipedia, "Signs of AI writing" (2026-12-06 에 읽음), https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing | 2026년 중반부터 늘어난 면책 문구, "Y rather than X", 연결어는 혼자서는 약한 신호, 긴 줄표는 예전 신호. H04, R04 문턱 조정, S49 |
+| LI | Liao 외 2026, "Defensive Writing in GPT Models", https://arxiv.org/abs/2610.11355 | GPT-5.4 부터 근거 없는 단서가 늘고 GPT-6 Astra 가 가장 많음. Claude Opus 5.5 는 거의 더하지 않음. H04, H05, JR136 |
+| CH | Chang 2026, "A Harness Reducing over-Defensive Writing in Agents by Isolating Objections", https://arxiv.org/abs/2610.36717 | 방어적 문장 다섯 종류(D1 말하지 않은 주장 부정, D2 근거 없는 의심, D3 범위 되풀이, D4 약화, D5 반론 미리 막기). H04, H05, S48, JR136, JR139 |
+| CZ | smixs, "Claudisms, 2026 field guide", https://github.com/smixs/awesome-claude-output-styles/blob/main/docs/claudisms-2026.md | "worth stating plainly", "honest caveat", 고친 판을 변경 기록처럼 씀, 압축한 명사 덩어리. I06, JR141, JR142 |
+| SL | Robitza, "The One Thing I Hate About Claude" (2026-06-22), https://slhck.info/software/2026/06/22/claudish.html | 같은 Claude 버릇 3단계. I06, JR141, JR142 |
+| TY | Tracy Sheen, "The new AI writing tells: what to scrub in 2026" (2026-11-22), https://tracysheen.com/resources/articles/ai-writing-tells-2026 | "This shows", "This means" 첫머리, 상관 대조. S47, S49 |
+| CY | Cherryleaf, "Indicators that suggest something was written by AI" (2026-02-13), https://www.cherryleaf.com/2026/02/indicators-that-suggest-something-was-written-by-ai/ | "This means" 버릇, 사람 글의 지저분함이 없음. S47, JR138, JR140 |
+| R | van Nuenen 2026, https://arxiv.org/abs/2604.22142 ; Isley, Gaebler, Goel 2026, https://arxiv.org/abs/2609.22549 | AI 로 고친 글은 축약형이 줄고 여러 특징의 분산이 좁아짐, AI 로 표시된 에세이는 기계적으로 더 깨끗함. JR140, 1층 거친 곳 지표 |
+| UG | 글쓴이의 GPTZero 보고서 (2026-12-06) | 네 가지 이유. 보고서 문장은 옮기지 않고 예문을 새로 썼다 |
+
+### 사람 글로 확인한 오탐
+
+2022년 이전에 사람이 쓴 글 245편을 받아 새 패턴과 지표를 대 보았다: PubMed Central 논문 고찰 39편, arXiv 초록 196편(cs.CV 118, stat.ME 78), Paul Graham 에세이 10편. 기계 글은 직접 쓴 표본 5편(보고서 3, 에세이 2)이다.
+
+| 항목 | 사람 글에서 걸린 편수 | 기계 표본 5편 중 |
+|---|---|---|
+| H04 정정 면책 | 0 / 245 | 3 |
+| H05 방어적 단서 | 0 / 245 | 2 |
+| S47 숫자 뒤 해석 | 0 / 245 | 3 |
+| S48 한계와 대처법 | 1 / 245 (논문 고찰 1편) | 3 |
+| 1층 `qualified_sent_pct` | 4 / 245 (논문 고찰 3, stat 초록 1) | 보고서 3편 모두 |
+| 1층 `rough_edges_1000` | 0 (에세이 10편. 논문류는 재지 않음) | 에세이 2편 모두 |
+| 1층 `band_8_20_pct` | 1 / 245 (cv 초록 1) | 3 |
+
+한계: 기계 표본이 작고 직접 쓴 것이라, 걸린다는 것만 보였고 얼마나 잘 가르는지는 모른다. LI 와 GR 의 일부 숫자는 사람 글이 아니라 모델끼리 비교한 값이다.
+

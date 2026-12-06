@@ -1,5 +1,5 @@
 {
- "about": "Merged word and phrase list from all 12 public lists (full merge 2026-12-04). tier 'change' = readers instantly read it as AI (perception, not authorship evidence: avoid-ai-writing tier1 fp 30/377 human vs 39/517 machine docs). tier 'conditional' = named by 2+ lists, normal English, only a cluster matters. tier 'weak' = named by one list, very common in human English, or a slot template; shown only when a word repeats 3+ times and never changes the amount of work. Words a pattern already catches are in lexicon_covered.json. src codes: see NOTICE.md.",
+ "about": "Merged word and phrase list from all 12 public lists (full merge 2026-12-04). tier 'change' = readers instantly read it as AI (perception, not authorship evidence: avoid-ai-writing tier1 fp 30/377 human vs 39/517 machine docs). tier 'conditional' = named by 2+ lists, normal English, only a cluster matters. tier 'weak' = named by one list, very common in human English, or a slot template; shown only when a word repeats 3+ times and never changes the amount of work. Words a pattern already catches are in lexicon_covered.json. src codes: see NOTICE.md. Update 2026-12-06: 2026 sources (GR Graphite, W Wikipedia, CZ Claudisms, SL slhck, TY Tracy Sheen) added 30 entries and moved 8 weak words to conditional; each such entry has an 'evidence' field. src codes: see NOTICE.md.",
  "entries": [
   {
    "id": "L-delve",
@@ -3349,15 +3349,18 @@
    "id": "L-quietly",
    "word": "quietly",
    "regex": "\\bquietly\\b",
-   "tier": "weak",
+   "tier": "conditional",
    "src": [
     "BL",
     "CB",
-    "KJ"
+    "GR",
+    "KJ",
+    "W"
    ],
-   "n_src": 3,
+   "n_src": 5,
    "fix": "plainer word, or say the concrete thing",
-   "why_weak": "too common in human English"
+   "evidence": "GR: 11x (Opus 5.5); W: GPT-6 era word",
+   "updated": "2026-12-06"
   },
   {
    "id": "L-represents",
@@ -3733,14 +3736,18 @@
    "id": "L-practical",
    "word": "practical",
    "regex": "\\bpractical(?:ly)?\\b",
-   "tier": "weak",
+   "tier": "conditional",
    "src": [
     "CB",
-    "KH"
+    "GR",
+    "KH",
+    "TY",
+    "W"
    ],
-   "n_src": 2,
+   "n_src": 5,
    "fix": "plainer word, or say the concrete thing",
-   "why_weak": "too common in human English"
+   "evidence": "GR: 26x (GPT-6 Astra); W: GPT-6 era word; TY: filler",
+   "updated": "2026-12-06"
   },
   {
    "id": "L-presents",
@@ -3793,14 +3800,16 @@
    "id": "L-remarkably",
    "word": "remarkably",
    "regex": "\\bremarkably\\b",
-   "tier": "weak",
+   "tier": "conditional",
    "src": [
     "CB",
+    "GR",
     "MS"
    ],
-   "n_src": 2,
+   "n_src": 3,
    "fix": "plainer word, or say the concrete thing",
-   "why_weak": "too common in human English"
+   "evidence": "GR: 19x (Gemini 3.1 Pro)",
+   "updated": "2026-12-06"
   },
   {
    "id": "L-represents-a",
@@ -5101,13 +5110,16 @@
    "id": "L-clearer",
    "word": "clearer",
    "regex": "\\bclearer(?:s|es|ed|ing|ly)?\\b",
-   "tier": "weak",
+   "tier": "conditional",
    "src": [
-    "CB"
+    "CB",
+    "GR",
+    "W"
    ],
-   "n_src": 1,
+   "n_src": 3,
    "fix": "plainer word, or say the concrete thing",
-   "why_weak": "named by one list"
+   "evidence": "GR: 14x (Opus 5.5); W: GPT-6 era word",
+   "updated": "2026-12-06"
   },
   {
    "id": "L-clearly",
@@ -5689,13 +5701,16 @@
    "id": "L-dependable",
    "word": "dependable",
    "regex": "\\bdependabl(?:e|es|ed|ing|ely)\\b",
-   "tier": "weak",
+   "tier": "conditional",
    "src": [
-    "CB"
+    "CB",
+    "GR",
+    "W"
    ],
-   "n_src": 1,
+   "n_src": 3,
    "fix": "plainer word, or say the concrete thing",
-   "why_weak": "named by one list"
+   "evidence": "GR: 23x (Opus 5.5), 59x (GPT-6 Astra); W: GPT-6 era word",
+   "updated": "2026-12-06"
   },
   {
    "id": "L-deploy",
@@ -8380,13 +8395,15 @@
    "id": "L-meaningful",
    "word": "meaningful",
    "regex": "\\bmeaningful(?:ly)?\\b",
-   "tier": "weak",
+   "tier": "conditional",
    "src": [
+    "GR",
     "KH"
    ],
-   "n_src": 1,
+   "n_src": 2,
    "fix": "plainer word, or say the concrete thing",
-   "why_weak": "named by one list"
+   "evidence": "GR: 8x (Opus 5.5), 13x (GPT-6 Astra)",
+   "updated": "2026-12-06"
   },
   {
    "id": "L-meaningful-impact",
@@ -10556,13 +10573,16 @@
    "id": "L-steady",
    "word": "steady",
    "regex": "\\bstead(?:y|ies|ied|ying)\\b",
-   "tier": "weak",
+   "tier": "conditional",
    "src": [
-    "CB"
+    "CB",
+    "GR",
+    "W"
    ],
-   "n_src": 1,
+   "n_src": 3,
    "fix": "plainer word, or say the concrete thing",
-   "why_weak": "named by one list"
+   "evidence": "GR: 6x (Opus 5), 11x (Opus 5.5); W: GPT-6 era word",
+   "updated": "2026-12-06"
   },
   {
    "id": "L-stepping-stone",
@@ -11588,13 +11608,15 @@
    "id": "L-thoughtful",
    "word": "thoughtful",
    "regex": "\\bthoughtful(?:ly)?\\b",
-   "tier": "weak",
+   "tier": "conditional",
    "src": [
+    "GR",
     "KH"
    ],
-   "n_src": 1,
+   "n_src": 2,
    "fix": "plainer word, or say the concrete thing",
-   "why_weak": "named by one list"
+   "evidence": "GR: 9x (Opus 5.5)",
+   "updated": "2026-12-06"
   },
   {
    "id": "L-threads-of",
@@ -12835,6 +12857,425 @@
    "n_src": 1,
    "fix": "plainer word, or say the concrete thing",
    "why_weak": "named by one list"
+  },
+  {
+   "id": "L-what-comes-next",
+   "word": "what comes next",
+   "regex": "\\bwhat\\s+comes\\s+next\\b",
+   "tier": "conditional",
+   "src": [
+    "GR"
+   ],
+   "n_src": 1,
+   "fix": "say what happens next, or cut",
+   "evidence": "GR: 24x (Opus 5.5), 28x (Opus 5)",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "L-adds-another-layer",
+   "word": "adds another layer",
+   "regex": "\\badd(?:s|ed|ing)?\\s+another\\s+layer\\b",
+   "tier": "conditional",
+   "src": [
+    "GR"
+   ],
+   "n_src": 1,
+   "fix": "say what it adds",
+   "evidence": "GR: 27x (Opus 5.5)",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "L-another-dimension",
+   "word": "another dimension",
+   "regex": "\\banother\\s+dimension\\b",
+   "tier": "conditional",
+   "src": [
+    "GR"
+   ],
+   "n_src": 1,
+   "fix": "say what it adds",
+   "evidence": "GR: 117x (GPT-6 Astra)",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "L-deliberate",
+   "word": "deliberate",
+   "regex": "\\bdeliberate(?:ly)?\\b(?!\\s+(?:on|over|about)\\b)",
+   "tier": "conditional",
+   "src": [
+    "GR"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing",
+   "evidence": "GR: 26x (Opus 5)",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "L-absolutely-essential",
+   "word": "absolutely essential",
+   "regex": "\\babsolutely\\s+(?:essential|critical|crucial|vital)\\b",
+   "tier": "conditional",
+   "src": [
+    "GR"
+   ],
+   "n_src": 1,
+   "fix": "say why it is needed",
+   "evidence": "GR: 32x (Gemini 3.1 Pro)",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "L-in-practice",
+   "word": "in practice",
+   "regex": "\\bin\\s+practice\\b",
+   "tier": "weak",
+   "src": [
+    "GR",
+    "TY"
+   ],
+   "n_src": 2,
+   "fix": "cut, or give the practical case",
+   "evidence": "GR: 7x (Opus 5.5); TY: filler",
+   "added": "2026-12-06",
+   "why_weak": "under 8x the human rate (7x)"
+  },
+  {
+   "id": "L-a-measured",
+   "word": "measured (adjective)",
+   "regex": "\\b(?:a|an|the|more|very|calm|careful)\\s+measured\\b(?!\\s+(?:by|in|at|with|on)\\b)",
+   "tier": "weak",
+   "src": [
+    "GR"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing",
+   "evidence": "GR: 4.2x (Opus 5)",
+   "added": "2026-12-06",
+   "why_weak": "under 8x the human rate (4.2x)"
+  },
+  {
+   "id": "L-may-provide",
+   "word": "may provide / can provide",
+   "regex": "\\b(?:may|can|could|might)\\s+provide\\b",
+   "tier": "weak",
+   "src": [
+    "GR"
+   ],
+   "n_src": 1,
+   "fix": "say what it gives",
+   "evidence": "GR: 'may provide' 36x and 'can provide' 23x for GPT-6 Astra vs Claude Opus 5 (not vs humans)",
+   "added": "2026-12-06",
+   "why_weak": "measured against another model, not human writing"
+  },
+  {
+   "id": "L-enormously",
+   "word": "enormously",
+   "regex": "\\benormously\\b|\\ban\\s+enormous\\s+amount\\b",
+   "tier": "weak",
+   "src": [
+    "GR"
+   ],
+   "n_src": 1,
+   "fix": "give the size",
+   "evidence": "GR: 45x (Opus 5 vs GPT-6 Astra), 'an enormous amount' 8x (Opus 5 vs 5.5); vs models, not humans",
+   "added": "2026-12-06",
+   "why_weak": "measured against another model, not human writing"
+  },
+  {
+   "id": "L-single-most",
+   "word": "single most",
+   "regex": "\\b(?:the|his|her|its|our|their)\\s+single\\s+most\\b",
+   "tier": "weak",
+   "src": [
+    "GR",
+    "SL"
+   ],
+   "n_src": 2,
+   "fix": "cut 'single'",
+   "evidence": "GR: Opus 5 only (0 in GPT-6 Astra); SL: 'the single most important correction'",
+   "added": "2026-12-06",
+   "why_weak": "measured against another model, not human writing"
+  },
+  {
+   "id": "L-every-single",
+   "word": "every single",
+   "regex": "\\bevery\\s+single\\b",
+   "tier": "weak",
+   "src": [
+    "GR"
+   ],
+   "n_src": 1,
+   "fix": "cut 'single'",
+   "evidence": "GR: 112x (Opus 5 vs GPT-6 Astra; not vs humans)",
+   "added": "2026-12-06",
+   "why_weak": "measured against another model, not human writing"
+  },
+  {
+   "id": "L-half-the-battle",
+   "word": "half the battle",
+   "regex": "\\bhalf\\s+the\\s+battle\\b",
+   "tier": "weak",
+   "src": [
+    "GR"
+   ],
+   "n_src": 1,
+   "fix": "say it plainly",
+   "evidence": "GR: 158x (Gemini 4 Argon vs GPT-6 Astra)",
+   "added": "2026-12-06",
+   "why_weak": "measured against another model, not human writing"
+  },
+  {
+   "id": "L-heavy-lifting",
+   "word": "heavy lifting",
+   "regex": "\\b(?:the\\s+)?heavy\\s+lifting\\b",
+   "tier": "weak",
+   "src": [
+    "GR"
+   ],
+   "n_src": 1,
+   "fix": "say what does the work",
+   "evidence": "GR: 14x (Gemini 4 Argon vs GPT-6 Astra)",
+   "added": "2026-12-06",
+   "why_weak": "measured against another model, not human writing"
+  },
+  {
+   "id": "L-gold-standard",
+   "word": "gold standard",
+   "regex": "\\bgold[\\s-]standard\\b",
+   "tier": "weak",
+   "src": [
+    "GR"
+   ],
+   "n_src": 1,
+   "fix": "name the standard",
+   "evidence": "GR: 58x (Gemini 4 Argon vs GPT-6 Astra); normal in medicine ('gold-standard test')",
+   "added": "2026-12-06",
+   "why_weak": "measured against another model, not human writing"
+  },
+  {
+   "id": "L-crystal-clear",
+   "word": "crystal clear",
+   "regex": "\\bcrystal[\\s-]clear\\b",
+   "tier": "weak",
+   "src": [
+    "GR"
+   ],
+   "n_src": 1,
+   "fix": "clear",
+   "evidence": "GR: 223x (Gemini 4 Argon vs GPT-6 Astra)",
+   "added": "2026-12-06",
+   "why_weak": "measured against another model, not human writing"
+  },
+  {
+   "id": "L-incredible",
+   "word": "incredible / fantastic",
+   "regex": "\\b(?:incredible|fantastic)\\b",
+   "tier": "weak",
+   "src": [
+    "GR"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing",
+   "evidence": "GR: 'incredible' 104x, 'fantastic' 111x (Gemini 4 Argon vs GPT-6 Astra)",
+   "added": "2026-12-06",
+   "why_weak": "measured against another model, not human writing"
+  },
+  {
+   "id": "L-drastically",
+   "word": "drastically",
+   "regex": "\\bdrastic(?:ally)?\\b",
+   "tier": "weak",
+   "src": [
+    "GR"
+   ],
+   "n_src": 1,
+   "fix": "give the number",
+   "evidence": "GR: 411x (Gemini 4 Argon vs GPT-6 Astra)",
+   "added": "2026-12-06",
+   "why_weak": "measured against another model, not human writing"
+  },
+  {
+   "id": "L-challenge-noun",
+   "word": "challenge (abstract noun)",
+   "regex": "\\b(?:the|a|key|main|major|biggest|core|real)\\s+challenges?\\b",
+   "tier": "weak",
+   "src": [
+    "W"
+   ],
+   "n_src": 1,
+   "fix": "name the problem",
+   "evidence": "W: GPT-6 era word (one commercial source)",
+   "added": "2026-12-06",
+   "why_weak": "one 2026 list or community guide"
+  },
+  {
+   "id": "L-echoed",
+   "word": "echoed",
+   "regex": "\\becho(?:ed|es|ing)\\b",
+   "tier": "weak",
+   "src": [
+    "W"
+   ],
+   "n_src": 1,
+   "fix": "plainer word, or say the concrete thing",
+   "evidence": "W: GPT-6 era word (one commercial source)",
+   "added": "2026-12-06",
+   "why_weak": "one 2026 list or community guide"
+  },
+  {
+   "id": "L-universally",
+   "word": "universally",
+   "regex": "\\buniversal(?:ly)?\\b",
+   "tier": "weak",
+   "src": [
+    "W"
+   ],
+   "n_src": 1,
+   "fix": "say who",
+   "evidence": "W: GPT-6 era word (one commercial source)",
+   "added": "2026-12-06",
+   "why_weak": "one 2026 list or community guide"
+  },
+  {
+   "id": "L-hand-waving",
+   "word": "hand-waving",
+   "regex": "\\bhand[\\s-]wav(?:y|ing)\\b",
+   "tier": "weak",
+   "src": [
+    "CZ"
+   ],
+   "n_src": 1,
+   "fix": "vague",
+   "evidence": "CZ: Claude Opus 4.8/5 field guide",
+   "added": "2026-12-06",
+   "why_weak": "one 2026 list or community guide"
+  },
+  {
+   "id": "L-carry-the-argument",
+   "word": "carry the argument",
+   "regex": "\\bcarr(?:y|ies|ied)\\s+the\\s+(?:argument|point|weight|claim)\\b",
+   "tier": "weak",
+   "src": [
+    "CZ"
+   ],
+   "n_src": 1,
+   "fix": "say what the evidence shows",
+   "evidence": "CZ: Claude Opus 4.8/5 field guide",
+   "added": "2026-12-06",
+   "why_weak": "one 2026 list or community guide"
+  },
+  {
+   "id": "L-the-right-move",
+   "word": "the right move",
+   "regex": "\\bthe\\s+(?:right|wrong|smart|obvious)\\s+move\\b",
+   "tier": "weak",
+   "src": [
+    "CZ"
+   ],
+   "n_src": 1,
+   "fix": "the right choice, or say what to do",
+   "evidence": "CZ: 'move' as a noun, Claude Opus 4.8/5",
+   "added": "2026-12-06",
+   "why_weak": "one 2026 list or community guide"
+  },
+  {
+   "id": "L-invariants",
+   "word": "invariants (casual)",
+   "regex": "\\binvariants?\\b",
+   "tier": "weak",
+   "src": [
+    "CZ"
+   ],
+   "n_src": 1,
+   "fix": "rule, constant",
+   "evidence": "CZ: technical word in casual prose (normal in maths and code)",
+   "added": "2026-12-06",
+   "why_weak": "one 2026 list or community guide"
+  },
+  {
+   "id": "L-heterogeneous",
+   "word": "heterogeneous (for 'varied')",
+   "regex": "\\bheterogeneous\\b",
+   "tier": "weak",
+   "src": [
+    "CZ"
+   ],
+   "n_src": 1,
+   "fix": "varied, mixed",
+   "evidence": "CZ: for ordinary 'varied' (normal in statistics)",
+   "added": "2026-12-06",
+   "why_weak": "one 2026 list or community guide"
+  },
+  {
+   "id": "L-smoking-gun",
+   "word": "smoking gun",
+   "regex": "\\bsmoking[\\s-]gun\\b",
+   "tier": "weak",
+   "src": [
+    "CZ",
+    "SL"
+   ],
+   "n_src": 2,
+   "fix": "say what the evidence is",
+   "evidence": "CZ, SL: 'here's the smoking gun:'",
+   "added": "2026-12-06",
+   "why_weak": "one 2026 list or community guide"
+  },
+  {
+   "id": "L-one-thing-you-need",
+   "word": "the one thing you need",
+   "regex": "\\bthe\\s+one\\s+thing\\s+(?:you|we)\\s+(?:need|have)\\s+to\\b",
+   "tier": "weak",
+   "src": [
+    "SL"
+   ],
+   "n_src": 1,
+   "fix": "say the thing",
+   "evidence": "SL: Claude sentence formula",
+   "added": "2026-12-06",
+   "why_weak": "one 2026 list or community guide"
+  },
+  {
+   "id": "L-survive-contact",
+   "word": "does not survive contact with",
+   "regex": "\\bsurvives?\\s+contact\\s+with\\b",
+   "tier": "weak",
+   "src": [
+    "SL"
+   ],
+   "n_src": 1,
+   "fix": "is wrong because",
+   "evidence": "SL: Claude revision tone",
+   "added": "2026-12-06",
+   "why_weak": "one 2026 list or community guide"
+  },
+  {
+   "id": "L-runs-the-other-way",
+   "word": "runs the other way",
+   "regex": "\\bruns\\s+the\\s+other\\s+way\\b",
+   "tier": "weak",
+   "src": [
+    "SL"
+   ],
+   "n_src": 1,
+   "fix": "points the other way, or say the direction",
+   "evidence": "SL: Claude revision tone",
+   "added": "2026-12-06",
+   "why_weak": "one 2026 list or community guide"
+  },
+  {
+   "id": "L-this-means-opener",
+   "word": "This means / This shows (sentence opener)",
+   "regex": "(?:^|(?<=[.!?]\\s))This\\s+(?:means|shows|suggests|requires|highlights|underscores|matters)\\b",
+   "tier": "weak",
+   "src": [
+    "CY",
+    "TY"
+   ],
+   "n_src": 2,
+   "fix": "join it to the sentence before, or cut",
+   "evidence": "CY: 'This means' tick ('This means several things'); TY: 'This shows', 'This means' openers",
+   "added": "2026-12-06",
+   "why_weak": "very common in human English; only a run of them matters"
   }
  ]
 }

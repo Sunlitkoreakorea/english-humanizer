@@ -1382,6 +1382,144 @@
    "scripts": [
     "guard.py numbers, hedges, negations, names"
    ]
+  },
+  {
+   "id": "JR136",
+   "name": "Ungrounded qualification on every claim (defensive writing)",
+   "category": "update-2026",
+   "sources": [
+    "UG",
+    "LI:arXiv 2610.11355",
+    "CH:D2-D4 arXiv 2610.36717"
+   ],
+   "scripts": [
+    "patterns H04, H05",
+    "measure.py qualified_sent_pct"
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "JR137",
+   "name": "Corrective disclaimer (\"should be treated as X rather than Y\", \"does not establish\")",
+   "category": "update-2026",
+   "sources": [
+    "W:hedging disclaimers mid-2026",
+    "GR:corrective framing",
+    "LI:not-shown statements",
+    "CH:D1"
+   ],
+   "scripts": [
+    "pattern H04"
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "JR138",
+   "name": "Number followed by its own gloss",
+   "category": "update-2026",
+   "sources": [
+    "UG",
+    "CY:'This means' tick",
+    "TY:'This shows' openers"
+   ],
+   "scripts": [
+    "patterns S47, S41, S27",
+    "lexicon L-this-means-opener"
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "JR139",
+   "name": "Limitations listed evenly, each with a remedy",
+   "category": "update-2026",
+   "sources": [
+    "UG",
+    "W:outline-like conclusions about challenges and future prospects",
+    "CH:D2,D5"
+   ],
+   "scripts": [
+    "pattern S48"
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "JR140",
+   "name": "No rough edges (every sentence smooth)",
+   "category": "update-2026",
+   "sources": [
+    "UG",
+    "GR:human-side tells",
+    "R:van Nuenen 2026 (arXiv 2604.22142)",
+    "R:Isley, Gaebler, Goel 2026 (arXiv 2609.22549)",
+    "CY:missing mess",
+    "W:ineffective indicators"
+   ],
+   "scripts": [
+    "measure.py rough_edges_1000, band_8_20_pct, sent_len_cv"
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "JR141",
+   "name": "Revision written as a changelog",
+   "category": "update-2026",
+   "sources": [
+    "SL:level 3",
+    "CZ:diff-narration"
+   ],
+   "scripts": [],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "JR142",
+   "name": "Compressed noun stacks",
+   "category": "update-2026",
+   "sources": [
+    "SL:level 2",
+    "CZ:density mistaken for concision"
+   ],
+   "scripts": [],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "JR143",
+   "name": "Helpfulness language in text that is not help",
+   "category": "update-2026",
+   "sources": [
+    "GR:Opus 5.5 helpfulness phrases"
+   ],
+   "scripts": [
+    "lexicon weak: can help, helps you, easier, especially"
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "JR144",
+   "name": "Trade-off denial",
+   "category": "update-2026",
+   "sources": [
+    "GR:avoiding tradeoffs"
+   ],
+   "scripts": [
+    "pattern I16"
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "JR145",
+   "name": "2026 model habits come in families",
+   "category": "update-2026",
+   "sources": [
+    "GR",
+    "W",
+    "CZ",
+    "SL"
+   ],
+   "scripts": [
+    "patterns I07, R04, S06, H04; lexicon entries with 'added: 2026-12-06'"
+   ],
+   "added": "2026-12-06"
   }
- ]
+ ],
+ "n_items_2026": 10
 }

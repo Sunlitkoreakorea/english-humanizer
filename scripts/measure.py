@@ -23,9 +23,16 @@ from collections import Counter
 
 from en_text import (CAUSAL, CONTRACTION, FIRST_PERSON, HEDGES, NOMINAL, OBLIGATION, read_blocks, split_sentences,
                      strip_md, words)
+from catalog_2026 import NEW as _NEW26
 
 GENRES = ("essay", "blog", "email", "cover-letter", "report", "paper", "docs", "social", "speech")
 FORMAL = ("report", "paper", "docs")
+# 2026-12-06: 문장마다 조건이 붙었는지 (H04, H05 정규식 + 얼버무림 + 'only', 'not necessarily')
+_DEF = "|".join("(?:%s)" % p["regex"] for p in _NEW26 if p["id"] in ("H04", "H05"))
+QUALIFIED = re.compile(_DEF + "|" + HEDGES.pattern + r"|\bnot\s+necessarily\b|\bonly\b", re.I | re.M)
+# 사람 글의 거친 곳: 축약, 괄호, 물음표, 느낌표, 쌍반점, 3낱말 이하 문장, 말하듯 쓰는 낱말 (Graphite 2026 사람 쪽 표현)
+PERSONABLE = re.compile(r"\b(?:pretty|sort\s+of|kind\s+of|I\s+think|I\s+guess|I\s+mean|my\s+favou?rite|love\s+to|"
+                        r"you\s+can['’]t|we\s+all\s+know|honestly|frankly|anyway|okay|yeah|hmm)\b", re.I)
 
 STARTERS = re.compile(r"^(Moreover|Furthermore|Additionally|In addition|However|Ultimately|Importantly|Notably|"
                       r"Crucially|Consequently|Indeed|Overall|In conclusion|In summary|Therefore|Thus|Nevertheless|"
@@ -59,6 +66,9 @@ METRIC_INFO = [
     ("burst_cv_sd", "spread of rhythm across paragraphs (sd of per-paragraph spread)", 3),
     ("np_bullet_run", "longest run of bare noun-phrase bullets", 0),
     ("fnword_tri_entropy", "grammar variety (function-word trigrams; needs 150+ words)", 3),
+    ("qualified_sent_pct", "sentences carrying a qualifier or scope condition (%)", 1),
+    ("rough_edges_1000", "rough edges per 1,000 words (contractions, brackets, ?, !, ;, short fragments, chatty words)", 1),
+    ("band_8_20_pct", "sentences of 8-20 words (%)", 1),
 ]
 
 # avoid-ai-writing detector 의 기능어 70개 (fnword-trigram-entropy). 나머지 낱말은 '_' 하나로 접는다.
@@ -173,6 +183,12 @@ def measure_blocks(blocks):
     M["np_bullet_run"] = best
     M["fnword_tri_entropy"], M["fnword_tri_distinct"] = fnword_entropy(W)
     M["top_starters"] = Counter(STARTERS.match(s).group(1) for s in sents if STARTERS.match(s)).most_common(5)
+    # 2026-12-06: 조건이 붙은 문장 비율, 거친 곳, 8~20낱말 문장 비율
+    M["qualified_sent_pct"] = 100.0 * sum(1 for s in sents if QUALIFIED.search(s)) / max(1, len(sents))
+    rough = (len(CONTRACTION.findall(text)) + text.count("(") + text.count("?") + text.count("!") + text.count(";") +
+             sum(1 for x in sl if x <= 3) + len(PERSONABLE.findall(text)))
+    M["rough_edges_1000"] = 1000.0 * rough / n
+    M["band_8_20_pct"] = 100.0 * sum(1 for x in sl if 8 <= x <= 20) / max(1, len(sl))
     return M
 
 
@@ -211,8 +227,22 @@ def judge(M, genre="essay"):
         add("triad_1000", M["triad_1000"], "high", "hint", "many 'X, Y, and Z' lists")
     if M["emoji_count"] > 0 and genre != "social":
         add("emoji_count", M["emoji_count"], "high", "hint", "emoji outside social posts")
-    return flags, ("No human baseline for English. Thresholds come from the avoid-ai-writing false-positive study "
-                   "(377 human / 517 machine docs). Em dashes are removed by the writer's rule (pattern P01).")
+    # 2026-12-06 (hint only; 사람 글 245편으로 문턱을 잡았지만 기계 글 표본이 작다. references/lessons.md)
+    if M["qualified_sent_pct"] > (40.0 if formal else 30.0):
+        add("qualified_sent_pct", M["qualified_sent_pct"], "high", "hint",
+            "a condition on most claims (human p95: medical discussions 42%, essays 26%; GPT-5.4+ defensive writing, "
+            "Liao 2026)")
+    if not formal and M["n_words"] >= 200 and M["rough_edges_1000"] < 10.0:
+        add("rough_edges_1000", M["rough_edges_1000"], "low", "hint",
+            "no contraction, aside, question or fragment (human essays p5 32/1,000; Graphite 2026: humans use "
+            "exclamation marks 100x and brackets far more). Never add errors; ask for the writer's own detail")
+    if M["n_sentences"] >= 10 and M["band_8_20_pct"] >= 75.0:
+        add("band_8_20_pct", M["band_8_20_pct"], "high", "hint",
+            "three in four sentences fall in 8-20 words (human p95 59-75%; W: GPT-6 era text keeps to 8-20 words, "
+            "weakly sourced)")
+    return flags, ("No full human baseline for English. Thresholds come from the avoid-ai-writing false-positive study "
+                   "(377 human / 517 machine docs); the 2026 hints from 245 human texts written before 2022 "
+                   "(references/lessons.md). Em dashes are removed by the writer's rule (pattern P01).")
 
 
 def print_report(M, flags, note):

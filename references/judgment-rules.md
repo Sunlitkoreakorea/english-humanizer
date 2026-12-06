@@ -1,6 +1,6 @@
 # 읽어야 아는 규칙 (영어, 전체)
 
-공개 humanizer 12개가 든 '읽고 판단하는' 규칙 226개를 모두 옮겼다. 같은 규칙을 말하는 항목만 하나로 합쳐 135개가 됐다. 2026-12-04 다시 합치기에서 만들었다 (처음 합칠 때는 이 규칙들을 한 줄짜리 점검표 22개로 줄였다).
+공개 humanizer 12개가 든 '읽고 판단하는' 규칙 226개를 모두 옮겼다. 같은 규칙을 말하는 항목만 하나로 합쳐 135개가 됐다. 2026-12-06 갱신에서 2026년 자료(Graphite, Wikipedia, Liao, Chang 등)로 10개(JR136~JR145)를 더해 145개가 됐다. 2026-12-04 다시 합치기에서 만들었다 (처음 합칠 때는 이 규칙들을 한 줄짜리 점검표 22개로 줄였다).
 
 진단 뒤에 이 파일을 **처음부터 끝까지** 읽고, 글에 해당하는 규칙을 찾는다. 규칙마다 원본의 설명, 예문, 고치는 법, 예외를 원문(영어) 그대로 짧게 옮겼다. 'Scripts' 줄이 있으면 진단 스크립트가 그 규칙이나 겉모양 일부를 이미 잰다는 뜻이다. 그 줄이 없는 규칙은 스크립트가 보지 않으니 읽어서 찾아야 한다.
 
@@ -1013,3 +1013,84 @@
 - Fix: When the text is about a real customer, partner, or person, check who looks worse after each cut. Lead with what they built, and put the problem behind it in past tense.
 - Leave it when: The quoted line is the slop frame whose removal causes the damage; the fix is structure, not a cushioning phrase.
 
+
+## 2026 갱신 (2026-12-06)
+
+GPTZero가 글쓴이의 보고서를 최근 모델 문체로 본 이유 네 가지(조건이 모든 주장에 붙음, 숫자 뒤 해석 문장, 한계마다 대처법, 거친 곳 없음)와 2026년 자료에서 온 규칙이다. 출처 약자는 NOTICE.md 와 `scripts/catalog_2026.py` 머리말에 있다. 예문은 새로 썼다 (글쓴이 보고서의 문장은 옮기지 않았다).
+
+### JR136 Ungrounded qualification on every claim (defensive writing)
+- Sources: UG, LI:arXiv 2610.11355, CH:D2-D4 arXiv 2610.36717
+- Scripts: patterns H04, H05; measure.py qualified_sent_pct
+- When it counts: Most claim or result sentences carry a condition, doubt or scope limit that the data do not call for. LI: rises from GPT-5.4, highest in GPT-6 Astra (40-60%+ of result paragraphs); Claude Opus 5.5 adds almost none.
+- Bad: "Because we tested only one site, the result may not hold elsewhere, and weather was a possible source of error."
+- Better: "We tested one site, in dry weather."
+- Fix: For each qualifier ask whether the data show that uncertainty. State the scope once, as a plain fact, where it applies. Cut doubts no evidence raised. Do not soften a claim the data support (LI: GPT-6 Astra softened 38% of the authors' claims).
+- Leave it when: The uncertainty is real and specific (a named confound, a measured error bar). Medical and statistics writing hedges by convention; judge the pile-up, not one hedge.
+
+### JR137 Corrective disclaimer ("should be treated as X rather than Y", "does not establish")
+- Sources: W:hedging disclaimers mid-2026, GR:corrective framing, LI:not-shown statements, CH:D1
+- Scripts: pattern H04
+- When it counts: A sentence warns the reader off a stronger reading nobody proposed. W: rare before mid-2026 (around GPT-5.6); GR: GPT-6 Astra uses 'does not establish' 275x as often as Claude Opus 5.5.
+- Bad: "The figure should be treated as an estimate rather than a measured value."
+- Better: "The figure is an estimate."
+- Fix: Say what the thing is. If a real misreading is likely, name the reason once.
+- Leave it when: A reader would really draw the wrong conclusion and the text says why.
+
+### JR138 Number followed by its own gloss
+- Sources: UG, CY:'This means' tick, TY:'This shows' openers
+- Scripts: patterns S47, S41, S27; lexicon L-this-means-opener
+- When it counts: A number or a numbered case is followed, again and again, by a sentence explaining what the number measures or what the case shows.
+- Bad: "Recall rose to 0.84. This means the model missed fewer cases. Frame 3318 illustrates the trade-off."
+- Better: "Recall rose to 0.84, so the model missed 30 fewer pedestrians."
+- Fix: Join the number and its consequence in one sentence, or trust the reader. Define a metric once, where it first appears, not after each value.
+- Leave it when: The meaning is not obvious (a new metric, a direction that runs against intuition), or a figure or table needs a call-out.
+
+### JR139 Limitations listed evenly, each with a remedy
+- Sources: UG, W:outline-like conclusions about challenges and future prospects, CH:D2,D5
+- Scripts: pattern S48
+- When it counts: A limitations paragraph gives every limit the same weight and pins a stock fix to each ('a larger sample would', 'future work could', 'this could be addressed by'). CH: GPT-6.1 added 4.7 defensive propositions per 1,000 words against 0.7 in the source drafts.
+- Bad: "The sample is small; a larger sample would make the estimate more stable. Weather was dry; future work could test rain."
+- Better: "The main limit is weather: every frame was dry. With 40 frames, the error bars are also wide."
+- Fix: Keep the limits that change how to read the result, most important first. Drop remedies that are obvious or not planned. Ask the writer which limit worried them most.
+- Leave it when: The venue requires a future-work section; keep it short and concrete.
+
+### JR140 No rough edges (every sentence smooth)
+- Sources: UG, GR:human-side tells, R:van Nuenen 2026 (arXiv 2604.22142), R:Isley, Gaebler, Goel 2026 (arXiv 2609.22549), CY:missing mess, W:ineffective indicators
+- Scripts: measure.py rough_edges_1000, band_8_20_pct, sent_len_cv
+- When it counts: An essay, letter or personal piece where no sentence has an aside, a contraction, a question, a fragment or a detail only the writer would know. GR: humans use exclamation marks 100x as often as current models and brackets far more; van Nuenen: LLM rewriting cut contractions by 31% and narrowed variance on most features; Isley et al.: AI-flagged essays are mechanically cleaner.
+- Bad: "Every paragraph: topic sentence, two smooth supports, a tidy close, 12-18 words a sentence."
+- Fix: Never add errors or fake quirks (W: perfect grammar alone proves nothing). Ask the writer for one specific detail per flat paragraph; keep their contractions, asides and odd word choices; let one sentence run long and one stay short where the content allows.
+- Leave it when: Papers and reports are smooth by convention; judge them by H04, H05, S47 and S48 instead.
+
+### JR141 Revision written as a changelog
+- Sources: SL:level 3, CZ:diff-narration
+- When it counts: The new version talks to a reader who saw the old one: 'What holds up / What was wrong', 'the single most important correction', a 'What changed' table at the top.
+- Fix: Write the current version for a first-time reader. Put a change log, if needed, at the end.
+- Leave it when: The document is a changelog or a reply to reviewers.
+
+### JR142 Compressed noun stacks
+- Sources: SL:level 2, CZ:density mistaken for concision
+- When it counts: Asked to be brief, the text drops verbs and stacks nouns into half-sentences.
+- Bad: "Per-scene latency-bounded coverage deltas, two regimes."
+- Better: "Coverage changed in two ways when we capped the time per scene."
+- Fix: Unpack into a sentence with a verb: who did what to what.
+
+### JR143 Helpfulness language in text that is not help
+- Sources: GR:Opus 5.5 helpfulness phrases
+- Scripts: lexicon weak: can help, helps you, easier, especially
+- When it counts: 'is especially helpful', 'can help you', 'makes it easier', 'helps you avoid' in a report or essay (GR: higher in Opus 5.5 than Opus 5).
+- Fix: Say what the reader gets, or cut the reassurance.
+
+### JR144 Trade-off denial
+- Sources: GR:avoiding tradeoffs
+- Scripts: pattern I16
+- When it counts: 'without sacrificing', 'without losing', 'without requiring': a benefit with its cost denied.
+- Fix: Name the cost, or cut the claim.
+- Leave it when: The text measures that nothing was lost.
+
+### JR145 2026 model habits come in families
+- Sources: GR, W, CZ, SL
+- Scripts: patterns I07, R04, S06, H04; lexicon entries with 'added: 2026-12-06'
+- When it counts: GR: 65% of tells belong to one model family. GPT-6 Astra: corrective framing and defensive qualifiers ('not simply', 'rather than relying', 'does not establish', 'may provide'). Claude Opus 5 and 5.5: 'this matters', 'matters because', 'why X matters', 'looking ahead', 'what comes next', 'rather than merely', 'deliberate', 'the single most'. Gemini 3.1 and 4: 'furthermore', 'additionally', 'incredibly', 'profound', stock idioms ('half the battle', 'crystal clear').
+- Fix: Look for the cluster of one family, not single words. The newest models avoid em dashes (GR: Opus 5.5 down 99%), so a text without them proves nothing; the writer's rule still removes any that appear.
+- Leave it when: One word from a list. W: transition words in isolation are not a strong tell.
