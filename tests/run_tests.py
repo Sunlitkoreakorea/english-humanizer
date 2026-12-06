@@ -443,6 +443,40 @@ check("judgment-rules.md has the 2026 section", "## 2026 갱신 (2026-12-06)" in
 rc, out = quiet(diagnose.main, [os.path.join(HERE, "ai_sample.md")])
 check("diagnose 'Next:' gives the real rule count", ("%d rules" % len(JR)) in out, out[-300:])
 
+# ---------------------------------------------------------------- 13. 길이 보정 (2026-12-06)
+check("length_scale: 1.0 up to 800 words", diagnose.length_scale(0) == 1.0 and diagnose.length_scale(800) == 1.0)
+check("length_scale: words / 800 above that", abs(diagnose.length_scale(2400) - 3.0) < 1e-9)
+check("decide: short text keeps min_doc (S44)",
+      diagnose.decide(CAT["S44"], {"count": CAT["S44"]["min_doc"], "max_para": 1, "hits": []}) == "crowded")
+check("decide: long text scales min_doc (S44 at 2,400 words needs 3x)",
+      diagnose.decide(CAT["S44"], {"count": CAT["S44"]["min_doc"], "max_para": 1, "hits": []}, 3.0) == "note")
+check("decide: per-paragraph threshold never scales",
+      diagnose.decide(CAT["S44"], {"count": CAT["S44"]["min_para"], "max_para": CAT["S44"]["min_para"], "hits": []}, 5.0)
+      == "crowded")
+check("decide: 2026 patterns skip length scaling (H05 4 hits at 1,000 words)",
+      CAT["H05"].get("len_scale") is False and
+      diagnose.decide(CAT["H05"], {"count": 4, "max_para": 1, "hits": []}, 1.25) == "crowded")
+check("decide: S49 (from old S01 branches) does scale", CAT["S49"].get("len_scale", True) is True)
+check("decide: fix patterns are not scaled", diagnose.decide(CAT["S01"], {"count": 1, "max_para": 1, "hits": []}, 6.0) == "fix")
+check("route: unchanged for short texts", diagnose.route(2, 2, 0, 0).startswith("medium")
+      and diagnose.route(10, 3, 0, 0).startswith("heavy"))
+check("route: 4 kinds in a 2,400-word text is light", diagnose.route(2, 2, 0, 0, 3.0).startswith("light"),
+      diagnose.route(2, 2, 0, 0, 3.0))
+check("route: 13 kinds in a 4,000-word text is medium, not heavy", diagnose.route(10, 3, 0, 0, 5.0).startswith("medium"))
+check("route: layer-1 flags are not scaled", diagnose.route(1, 0, 2, 0, 5.0).startswith("medium"))
+# 끝에서 끝까지: 긴 보통 글은 보정 배수를 적고, 짧은 AI 표본의 작업량은 그대로
+para = ("We met the bus driver at the depot at seven. He showed us the route map and the timetable for the 14 line, "
+        "then drove us past the school, the clinic and the market. Mrs. Park counted the riders at each stop. ")
+long_plain = "\n\n".join(para * 3 for _ in range(30)) + "\n"
+rc, out = quiet(diagnose.main, [tmpfile(long_plain, "long.md"), "--json", os.path.join(TMP, "long.json")])
+dl = json.load(open(os.path.join(TMP, "long.json"), encoding="utf-8"))
+check("long text: length_scale in json and a note in the report",
+      dl["length_scale"] > 3 and "Long text (" in out, "%s %s" % (dl.get("length_scale"), out[:200]))
+rc, out = quiet(diagnose.main, [os.path.join(HERE, "ai_sample.md"), "--json", os.path.join(TMP, "s.json")])
+ds = json.load(open(os.path.join(TMP, "s.json"), encoding="utf-8"))
+check("short AI sample: no scaling, still medium", ds["length_scale"] == 1.0 and ds["route"].startswith("medium")
+      and "Long text (" not in out, ds["route"])
+
 # ---------------------------------------------------------------- 결과
 fails = [r for r in RESULTS if not r[1]]
 for name, ok, detail in RESULTS:

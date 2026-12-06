@@ -13,6 +13,7 @@
 import argparse
 import importlib.util
 import json
+import math
 import os
 import re
 import sys
@@ -28,6 +29,18 @@ LEXICON = os.path.join(HERE, "..", "references", "lexicon.json")
 _SIBLING = os.path.join(HERE, "..", "..", "doc-review-cycle", "scripts", "style_check.py")
 STYLE_CHECK = _SIBLING if os.path.exists(_SIBLING) else os.path.join(HERE, "style_check.py")
 SEV_ORDER = {"S1": 0, "S2": 1, "S3": 2}
+# 길이 보정 (2026-12-06). 문서 전체 개수 문턱(min_doc)과 작업량 문턱이 개수라서 긴 사람 글이 medium, heavy 로 나왔다
+# (2022년 이전 사람 에세이 10편 중 1,500단어 넘는 7편이 medium 4, heavy 3). 800단어까지는 그대로 두고, 그보다 길면
+# 한 패턴의 개수 문턱은 길이에 비례해(k), 걸린 패턴 종류 수와 감시 낱말 종류 수 문턱은 k**0.75 로 늘린다. 종류 수는
+# 길이에 비례해 늘지 않기 때문이다 (같은 패턴이 되풀이될 뿐). 문단 하나 안의 문턱(min_para)은 그대로 둔다.
+# 사람 글 245편과 AI 글 12편(긴 글 7편 포함)으로 정했다. references/lessons.md
+LEN_BASE = 800
+TYPE_EXP = 0.75
+
+
+def length_scale(n_words):
+    """800단어까지 1.0, 그보다 길면 단어 수 / 800."""
+    return max(1.0, (n_words or 0) / float(LEN_BASE))
 
 ABSTRACT = re.compile(r"\b(journey|growth|passion|resilience|commitment|dedication|impact|potential|values?|meaningful|"
                       r"transformative|insights?|lessons?|learned|perspective|mindset|purpose|excellence|innovation|"
@@ -116,19 +129,24 @@ def count_patterns(blocks, catalog, genre="essay"):
     return res
 
 
-def decide(p, c):
-    """처리: fix(바로 고침) / crowded(몰림) / note(참고) / format(서식) / ask(질문) / none."""
+def decide(p, c, k=1.0):
+    """처리: fix(바로 고침) / crowded(몰림) / note(참고) / format(서식) / ask(질문) / none.
+    k 는 length_scale(): 문서 전체 개수 문턱 min_doc 만 k 배로 늘린다. len_scale 이 False 인 패턴(2026 패턴, 이미 긴
+    사람 글로 문턱을 정함)은 늘리지 않는다."""
     n, mp = c["count"], c["max_para"]
     if n == 0:
         return "none"
     act = p.get("action", "density")
     if act == "fix":
         return "fix"
+    if p.get("len_scale") is False:
+        k = 1.0
+    md = int(math.ceil(p["min_doc"] * k - 1e-9)) if p.get("min_doc") else 0
     if act == "format":
-        return "format" if n >= (p.get("min_doc") or 1) else "note"
+        return "format" if n >= (md or 1) else "note"
     if act == "ask":
         return "ask"
-    crowded = (p.get("min_doc") and n >= p["min_doc"]) or (p.get("min_para") and mp >= p["min_para"])
+    crowded = (md and n >= md) or (p.get("min_para") and mp >= p["min_para"])
     return "crowded" if crowded else "note"
 
 
@@ -168,13 +186,15 @@ def content_candidates(blocks, genre):
     return out
 
 
-def route(n_fix, n_crowded, n_flags, n_user):
+def route(n_fix, n_crowded, n_flags, n_user, k=1.0):
+    """작업량. 걸린 종류 수 문턱(3, 12)은 긴 글에서 k**0.75 배로 늘린다. 1층 flag 는 이미 비율이라 그대로."""
     total = n_fix + n_crowded + n_user
+    kt = k ** TYPE_EXP
     if total == 0 and n_flags == 0:
         return "nothing to fix"
-    if total <= 3 and n_flags <= 1:
+    if total <= 3 * kt and n_flags <= 1:
         return "light (flagged sentences only)"
-    if total <= 12:
+    if total <= 12 * kt:
         return "medium (flagged paragraphs)"
     return "heavy (ask content questions first, get consent)"
 
@@ -197,14 +217,20 @@ def main(argv=None):
     print_report(M, flags, note)
 
     counts = count_patterns(blocks, catalog, a.genre)
+    k = length_scale(M.get("n_words"))
+    kt = k ** TYPE_EXP
     by = {"fix": [], "crowded": [], "format": [], "ask": [], "note": []}
     for p in catalog:
         if p["id"] in counts:
-            d = decide(p, counts[p["id"]])
+            d = decide(p, counts[p["id"]], k)
             if d != "none":
                 by[d].append(p)
     print("\n" + "=" * 64)
     print("Layer 2  patterns (%d in the catalog)" % len(catalog))
+    if k > 1.0:
+        print("Long text (%d words): whole-text thresholds x%.2f, amount-of-work and watch-list cluster thresholds x%.2f "
+              "(texts up to %d words are judged as written; per-paragraph thresholds never change)."
+              % (M["n_words"], k, kt, LEN_BASE))
     titles = (("fix", "Fix now"), ("crowded", "Fix because they cluster"), ("format", "Formatting only"),
               ("ask", "Ask the writer"), ("note", "Once or twice; fine to leave"))
     for key, title in titles:
@@ -245,8 +271,11 @@ def main(argv=None):
         for e in cond:
             print("  %s: %d" % (e["word"], len(lex[e["id"]])))
     cond_words = [e["word"] for e in lexicon if e["id"] in lex and e["tier"] == "conditional"]
-    if n_cond_words >= 6:
-        print("\n[Cluster] %d different watch-list words: %s" % (n_cond_words, ", ".join(cond_words)))
+    cluster_min = int(math.ceil(6 * kt - 1e-9))
+    if n_cond_words >= cluster_min:
+        print("\n[Cluster] %d different watch-list words%s: %s" % (
+            n_cond_words, " (%d+ count in a text this long)" % cluster_min if cluster_min > 6 else "",
+            ", ".join(cond_words)))
         print("  One of these is normal English; this many together is the tell. Replace about half, starting with the vaguest.")
     elif cond_words and not cond:
         print("\n  watch-list words once each (fine): " + ", ".join(cond_words))
@@ -288,8 +317,8 @@ def main(argv=None):
     for c in cc:
         print("  line %s: %s...  -> do not rewrite; ask the writer for the real detail" % (c["line"], c["text"]))
 
-    hint = route(len(by["fix"]), len(by["crowded"]) + len(change) + (1 if n_cond_words >= 6 else 0),
-                 len([f for f in flags if f.get("strength") != "hint"]), len({h["name"] for h in user_hits}))
+    hint = route(len(by["fix"]), len(by["crowded"]) + len(change) + (1 if n_cond_words >= cluster_min else 0),
+                 len([f for f in flags if f.get("strength") != "hint"]), len({h["name"] for h in user_hits}), k)
     print("\n" + "=" * 64)
     print("Suggested amount of work: " + hint)
     try:
@@ -300,9 +329,9 @@ def main(argv=None):
     print("Next: read references/judgment-rules.md from start to end (%s rules no regex can find; "
           "rules with a 'Scripts' line are partly measured above, the rest only reading finds)." % n_rules)
     if a.json:
-        out = {"file": a.file, "genre": a.genre, "metrics": M, "flags": flags, "route": hint,
-               "patterns": {pid: {k: v for k, v in c.items()} for pid, c in counts.items()},
-               "lexicon": {k: v for k, v in lex.items()}, "user_rules": user_hits, "content": cc}
+        out = {"file": a.file, "genre": a.genre, "metrics": M, "flags": flags, "route": hint, "length_scale": k,
+               "patterns": {pid: dict(c) for pid, c in counts.items()},
+               "lexicon": dict(lex), "user_rules": user_hits, "content": cc}
         json.dump(out, open(a.json, "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
     return 0
 

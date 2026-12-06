@@ -86,7 +86,7 @@ Genres: `essay`, `blog`, `email`, `cover-letter`, `report`, `paper`, `docs`, `so
 ## Limits
 
 - Most thresholds were not tuned on human English writing. They come from a public study whose machine texts are mostly from 2022-era models. Only the 1.2.0 additions were checked on human texts, and against just 5 machine samples.
-- Thresholds are counts, not rates, so long human texts score high: 7 human essays over 1,500 words came out as medium (4) or heavy (3).
+- Since 1.2.1 the thresholds scale with length above 800 words: whole-text counts grow with length, and the amount-of-work thresholds grow with length to the power 0.75, because the number of different patterns found grows more slowly than the text. Per-paragraph thresholds and layer 1 metrics do not change. Before this, 7 human essays over 1,500 words came out as medium (4) or heavy (3); now 1 is medium and the rest light. 5 of 6 machine texts over 800 words still come out as medium. Details in [references/lessons.md](references/lessons.md).
 - Some recent Claude habits (contrast frames, "load-bearing", "I keep coming back to") scored zero on both sides of that study, so how well they separate is unknown.
 - Layer 3 rules live in `scripts/style_check.py`. If a `doc-review-cycle` skill sits next to this one, its rules are used first.
 

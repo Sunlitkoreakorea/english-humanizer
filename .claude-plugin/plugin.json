@@ -1,7 +1,7 @@
 {
   "name": "english-humanizer",
   "description": "Edit AI-sounding English so it reads like the writer without changing what it says. Merges all logic of 12 public humanizers and adds 2026 model habits: metrics, 129 patterns, 1,026 words, 145 reading rules, a content check and a post-edit guard.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": { "name": "Sunlitkoreakorea", "url": "https://github.com/Sunlitkoreakorea" },
   "homepage": "https://github.com/Sunlitkoreakorea/english-humanizer",
   "repository": "https://github.com/Sunlitkoreakorea/english-humanizer",

@@ -866,7 +866,8 @@
   "exempt": [],
   "scope": "",
   "before": "Recall rose to 0.84. This means the model missed fewer cases.",
-  "after": "Recall rose to 0.84, so the model missed 30 fewer pedestrians."
+  "after": "Recall rose to 0.84, so the model missed 30 fewer pedestrians.",
+  "len_scale": false
  },
  {
   "id": "S48",
@@ -884,7 +885,8 @@
   "exempt": [],
   "scope": "",
   "before": "The sample is small; a larger sample would make the estimate more stable. Weather was dry; future work could test rain.",
-  "after": "We tested 40 dry-weather frames. Rain is untested."
+  "after": "We tested 40 dry-weather frames. Rain is untested.",
+  "len_scale": false
  },
  {
   "id": "S49",
@@ -1511,7 +1513,8 @@
   "exempt": [],
   "scope": "",
   "before": "The tool runs fast without sacrificing detail.",
-  "after": "The tool runs fast; small text gets blurry."
+  "after": "The tool runs fast; small text gets blurry.",
+  "len_scale": false
  },
  {
   "id": "H01",
@@ -1583,7 +1586,8 @@
   "exempt": [],
   "scope": "",
   "before": "The survey does not establish that the policy caused the drop. The figure should be treated as an estimate rather than a measurement.",
-  "after": "The survey shows the drop, not its cause. The figure is an estimate."
+  "after": "The survey shows the drop, not its cause. The figure is an estimate.",
+  "len_scale": false
  },
  {
   "id": "H05",
@@ -1601,7 +1605,8 @@
   "exempt": [],
   "scope": "",
   "before": "Because we tested only one site, the result may not hold elsewhere, and weather was a possible source of error.",
-  "after": "We tested one site, in dry weather."
+  "after": "We tested one site, in dry weather.",
+  "len_scale": false
  },
  {
   "id": "A01",

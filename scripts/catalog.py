@@ -623,7 +623,9 @@ def dump():
              "`scripts/catalog.py`에서 자동으로 만든 문서다. 고칠 때는 그 파일을 고치고 `python catalog.py --dump`를 돌린다.", "",
              "출처 약자는 catalog.py 머리말과 NOTICE.md 에 있다. 약자 뒤의 번호는 그 목록 안의 번호다.",
              "근거 칸의 'fp a/b'는 avoid-ai-writing 오탐 평가에서 사람 글 377편 중 a편, 기계 글 517편 중 b편에 걸렸다는 뜻이다.", "",
-             "기준 칸의 '문서 3, 문단 2'는 문서 전체에 3번 이상이거나 한 문단에 2번 이상이면 몰린 것으로 본다는 뜻이다.", ""]
+             "기준 칸의 '문서 3, 문단 2'는 문서 전체에 3번 이상이거나 한 문단에 2번 이상이면 몰린 것으로 본다는 뜻이다. "
+             "800단어보다 긴 글에서는 '문서' 기준을 길이에 비례해 늘린다 (diagnose.py 길이 보정). '길이 보정 없음'이 붙은 "
+             "패턴은 이미 긴 사람 글로 문턱을 정해서 늘리지 않는다.", ""]
     group = None
     for p in PATTERNS:
         if p["group"] != group:
@@ -631,7 +633,8 @@ def dump():
             lines += ["", "## " + group, "", "| 번호 | 이름 | 심각도 | 처리 | 기준 | 고치는 방법 | 근거 | 출처 |",
                       "|---|---|---|---|---|---|---|---|"]
         crit = ", ".join(x for x in ("문서 %d" % p["min_doc"] if p["min_doc"] else "",
-                                     "문단 %d" % p["min_para"] if p["min_para"] else "") if x) or "1"
+                                     "문단 %d" % p["min_para"] if p["min_para"] else "",
+                                     "길이 보정 없음" if p.get("len_scale") is False else "") if x) or "1"
         fix = p["fix"] + (". e.g. %s → %s" % (p["before"], p["after"]) if p["before"] else "")
         if p["inject"]:
             fix += " 주의: " + p["inject"]

@@ -32,11 +32,16 @@ NUM = r"\d[\d.,]*\s*(?:%|percent|per\s*cent|points?|pp|ms|s|x)?"
 GLOSS = r"(?:means|suggests|indicates|shows|implies|reflects|tells\s+us|confirms|demonstrates|highlights|signals|captures)"
 
 
+# len_scale=False: diagnose.py 의 길이 보정(긴 글에서 min_doc 을 늘림)을 하지 않는다. 2026 패턴은 문턱을 정할 때
+# 이미 2,137단어까지의 사람 글(논문 고찰)에 대 보았기 때문이다. 늘리면 1,000단어 AI 보고서의 H05 를 놓쳤다.
 def P(pid, group, name, sev, regex, action, fix, src, min_doc=0, min_para=0, evidence="observed", inject="",
-      exempt=(), scope="", before="", after=""):
-    return {"id": pid, "group": group, "name": name, "sev": sev, "regex": regex, "action": action,
+      exempt=(), scope="", before="", after="", len_scale=True):
+    d = {"id": pid, "group": group, "name": name, "sev": sev, "regex": regex, "action": action,
             "min_doc": min_doc, "min_para": min_para, "fix": fix, "src": src, "evidence": evidence,
             "inject": inject, "exempt": list(exempt), "scope": scope, "before": before, "after": after}
+    if not len_scale:
+        d["len_scale"] = False
+    return d
 
 
 # Branches moved out of a "fix" pattern into a density pattern, because the update's human test texts (essays,
@@ -97,7 +102,7 @@ NEW = [
                "vs Opus 5.5, corrective framing 12x human; LI: GPT-5.4+ add not-shown statements, Claude near 0",
       before="The survey does not establish that the policy caused the drop. The figure should be treated as an "
              "estimate rather than a measurement.",
-      after="The survey shows the drop, not its cause. The figure is an estimate."),
+      after="The survey shows the drop, not its cause. The figure is an estimate.", len_scale=False),
     P("H05", H, "Defensive scope and doubt qualifiers (\"a possible source of\", \"would also need to\")", "S3",
       r"\ba\s+(?:possible|potential|likely)\s+source\s+of\b|"
       r"\bmay\s+(?:also\s+)?(?:exist|have\s+(?:influenced|affected|contributed\s+to|biased))\b|"
@@ -117,7 +122,7 @@ NEW = [
                "0-0.38 per 100 words; human papers hedge too, so only when 4+ per text (3 in a paragraph)",
       before="Because we tested only one site, the result may not hold elsewhere, and weather was a possible source "
              "of error.",
-      after="We tested one site, in dry weather."),
+      after="We tested one site, in dry weather.", len_scale=False),
     P("S47", S, "Number followed by its own gloss (\"The coverage of 61% describes how often...\", \"... This means\")",
       "S3",
       r"\b(?:the|this|that|its|our|their)\s+(?:[\w-]+\s+){0,3}(?:of|at|=)\s+" + NUM + r"\s+" + GLOSS[:-1] +
@@ -135,7 +140,7 @@ NEW = [
       evidence="UG (GPTZero reason); CY 'This means' tick; TY 'This shows/This means' openers. Not measured: human "
                "results sections also gloss, so only when 3+ per text (2 in a paragraph)",
       before="Recall rose to 0.84. This means the model missed fewer cases.",
-      after="Recall rose to 0.84, so the model missed 30 fewer pedestrians."),
+      after="Recall rose to 0.84, so the model missed 30 fewer pedestrians.", len_scale=False),
     P("S48", S, "Limitation paired with a remedy (\"a larger sample would...\", \"future work could...\")", "S3",
       r"\bfuture\s+(?:work|studies|research|versions?|iterations?|rounds?)\s+(?:could|should|would|might|will|can|may)\b|"
       r"\ba\s+(?:larger|longer|bigger|broader|wider|more\s+diverse|more\s+varied|follow-up|future|dedicated|controlled|"
@@ -155,7 +160,7 @@ NEW = [
                "sections pair too, so only when 3+ per text (2 in a paragraph)",
       before="The sample is small; a larger sample would make the estimate more stable. Weather was dry; future work "
              "could test rain.",
-      after="We tested 40 dry-weather frames. Rain is untested."),
+      after="We tested 40 dry-weather frames. Rain is untested.", len_scale=False),
     P("S49", S, "Correlative contrast (\"not only X but also Y\", \"not X, but Y\")", "S3",
       "|".join(dict.fromkeys(b for _, b, t in DEMOTE if t == "S49")), "keep",
       "One of these is normal English. When they pile up, state the point directly",
@@ -171,5 +176,6 @@ NEW = [
       "Say what the cost is, or cut the claim", "GR", min_doc=2,
       evidence="GR: 'without requiring' 70x (GPT-6 Astra), 'without losing' 5-22x, 'without sacrificing' 4-8x, "
                "'without compromising' 2.6-5x",
-      before="The tool runs fast without sacrificing detail.", after="The tool runs fast; small text gets blurry."),
+      before="The tool runs fast without sacrificing detail.", after="The tool runs fast; small text gets blurry.",
+      len_scale=False),
 ]
